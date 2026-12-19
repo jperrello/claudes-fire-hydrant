@@ -1,0 +1,57 @@
+{
+ "contract": "C22",
+ "params": {
+  "mask_ao": 0.9,
+  "chip": 0.5,
+  "chip_color": "#5E3A2C",
+  "chip_metal_color": "#8E8E90",
+  "chip_metal": 0.3,
+  "chip_scale": 0.2,
+  "grime": 0.75,
+  "grime_color": "#3A3026",
+  "dust": 0.45,
+  "dust_color": "#A49682",
+  "mud": 0.55,
+  "mud_height": 0.1,
+  "mud_color": "#574A3A",
+  "rust": 0.45,
+  "rust_color": "#5E2C14",
+  "streaks": 0.6,
+  "chip_patch": 0.1,
+  "chip_exposure": 0.3,
+  "decal_wear": 0.55,
+  "sun_fade": 0.5,
+  "sun_fade_side": 0.45,
+  "surf_paint_clean_gloss": {
+   "chip": 0.32
+  },
+  "surf_paint_clean": {
+   "chip": 0.75
+  },
+  "surf_paint_vehicle": {
+   "chip": 0.2,
+   "chip_patch": 0.0,
+   "chip_exposure": 0.0,
+   "rust": 0.2
+  },
+  "surf_rust_metal": {
+   "chip": 0.0,
+   "rust": 0.0,
+   "dust": 0.2
+  }
+ },
+ "bake": {
+  "px": 1024,
+  "texel_mm": 1.3,
+  "coverage": 0.499,
+  "ao_dist": 0.273,
+  "streak_len": 0.15,
+  "edge_width": 0.04,
+  "edge_width_m": 0.015,
+  "edge_falloff": 1.3,
+  "wear_k_parts": 0,
+  "hard_edges": 2848,
+  "ground_z": 0.0,
+  "seconds": 12.3
+ }
+}

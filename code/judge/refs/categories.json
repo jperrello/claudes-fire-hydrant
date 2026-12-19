@@ -1,0 +1,837 @@
+{
+ "_doc": "C23 J1 (lane refs): library surface / variant -> reference material category + PBR class (cls: dielectric | metal | painted; painted = paint over metal or rust: mean metallic < 0.05, paper_pbr-guide M2/M4). category null = no scanned reference exists (reason in `why`). metrics_category = the metrics lane's class name (metrics/categories.py), passed to material_stats as cls. Reference stats: refs/stats/<category>.json.",
+ "classes": {
+  "rock": {
+   "cls": "dielectric",
+   "metrics_category": "stone",
+   "note": ""
+  },
+  "asphalt": {
+   "cls": "dielectric",
+   "metrics_category": "asphalt",
+   "note": ""
+  },
+  "ground": {
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "note": ""
+  },
+  "gravel": {
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "note": ""
+  },
+  "concrete": {
+   "cls": "dielectric",
+   "metrics_category": "concrete",
+   "note": ""
+  },
+  "brick": {
+   "cls": "dielectric",
+   "metrics_category": "brick",
+   "note": ""
+  },
+  "corrugated_metal": {
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "note": "galvanised / painted corrugated sheet; cls metal (bare zinc) but several refs are painted"
+  },
+  "painted_metal": {
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "note": ""
+  },
+  "rusted_metal": {
+   "cls": "painted",
+   "metrics_category": "rusted_metal",
+   "note": ""
+  },
+  "metal_plate": {
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "note": ""
+  },
+  "bare_metal": {
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "note": ""
+  },
+  "wood_planks": {
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "note": ""
+  },
+  "wood_painted": {
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "note": ""
+  },
+  "roofing": {
+   "cls": "dielectric",
+   "metrics_category": "roofing",
+   "note": "our shingles are procedural 3-tab asphalt shingles; no CC0 asphalt-shingle scan exists: reference = roofing tiles + thatch (Poly Haven / ambientCG Roofing Tiles). Use band / roughness checks loosely"
+  },
+  "tiles": {
+   "cls": "dielectric",
+   "metrics_category": "ceramic_tiles",
+   "note": ""
+  },
+  "fabric": {
+   "cls": "dielectric",
+   "metrics_category": "fabric",
+   "note": ""
+  },
+  "leather": {
+   "cls": "dielectric",
+   "metrics_category": "leather",
+   "note": ""
+  },
+  "plastic": {
+   "cls": "dielectric",
+   "metrics_category": "plastic",
+   "note": ""
+  },
+  "rubber": {
+   "cls": "dielectric",
+   "metrics_category": "rubber",
+   "note": ""
+  },
+  "cardboard": {
+   "cls": "dielectric",
+   "metrics_category": "cardboard",
+   "note": ""
+  },
+  "bark": {
+   "cls": "dielectric",
+   "metrics_category": "bark",
+   "note": ""
+  },
+  "glass": {
+   "cls": "dielectric",
+   "metrics_category": "glass",
+   "note": "no scanned glass exists (glass is not capturable as an opaque SVBRDF). References = scanned grime / smudge / fingerprint overlays (ambientCG Smear, Fingerprints, SurfaceImperfections): compare the library glass grime mask, roughness and normal bands with them, not albedo"
+  },
+  "polished_stone": {
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "note": "our crystal is procedural sci-fi mineral; nearest scanned class = polished onyx / marble"
+  },
+  "bone": {
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "note": "few scans: ambientCG Ivory + MatSynth bone rows"
+  },
+  "charred": {
+   "cls": "dielectric",
+   "metrics_category": "charred",
+   "note": "no charred-wood scan in Poly Haven / ambientCG; burned ground + MatSynth burnt rows"
+  },
+  "cliff_rock": {
+   "cls": "dielectric",
+   "metrics_category": "stone",
+   "note": "j1-closeout: rock walls / cliff faces / quarry walls (Poly Haven Rock & Cliffs faces + ambientCG photogrammetry cliffs), not riverbed / flat rock or ground: our rock / rock_strata are canyon walls"
+  },
+  "diamond_plate": {
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "note": "j1-closeout: diamond / tread plate only (walkway grates and plain plates dropped)"
+  },
+  "wood_siding": {
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "note": "j1-closeout: lap / clapboard / board siding (ambientCG Wood Siding + Poly Haven Clapboard & Siding + painted plank walls), not loose painted planks"
+  },
+  "fabric_quilted": {
+   "cls": "dielectric",
+   "metrics_category": "fabric",
+   "note": "j1-closeout: quilted / padded fabric (MatSynth CC0 quilted coverlets, padded jackets, padded upholstery); Poly Haven and ambientCG have no quilted scan"
+  },
+  "asphalt_wet": {
+   "cls": "dielectric",
+   "metrics_category": "asphalt",
+   "note": "j1-closeout: wet asphalt (ambientCG Asphalt024C / 025B / 025C, the only CC0 wet-asphalt sets): < 6 refs, distribution checks INFO"
+  },
+  "mud_wet": {
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "note": "j1-closeout: wet mud / damp soil (Poly Haven Wet Mud + Tire-Tracked Mud, ambientCG wet / muddy ground)"
+  }
+ },
+ "surfaces": {
+  "rock": {
+   "category": "cliff_rock",
+   "cls": "dielectric",
+   "metrics_category": "stone",
+   "source": "Rock035",
+   "tile_m": 4.0
+  },
+  "rock_strata": {
+   "category": "cliff_rock",
+   "cls": "dielectric",
+   "metrics_category": "stone",
+   "source": "Rock030",
+   "tile_m": 4.0
+  },
+  "asphalt": {
+   "category": "asphalt",
+   "cls": "dielectric",
+   "metrics_category": "asphalt",
+   "source": "Asphalt031",
+   "tile_m": 2.0
+  },
+  "dirt": {
+   "category": "ground",
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "source": "Ground110",
+   "tile_m": 2.0
+  },
+  "gravel": {
+   "category": "gravel",
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "source": "Gravel043",
+   "tile_m": 2.0
+  },
+  "concrete": {
+   "category": "concrete",
+   "cls": "dielectric",
+   "metrics_category": "concrete",
+   "source": "Concrete034",
+   "tile_m": 2.0
+  },
+  "brick": {
+   "category": "brick",
+   "cls": "dielectric",
+   "metrics_category": "brick",
+   "source": "Bricks097",
+   "tile_m": 2.0
+  },
+  "corrugated": {
+   "category": "corrugated_metal",
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "source": "CorrugatedSteel005",
+   "tile_m": 2.0
+  },
+  "painted_metal": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "source": "Metal064",
+   "tile_m": 2.0
+  },
+  "rust_metal": {
+   "category": "rusted_metal",
+   "cls": "painted",
+   "metrics_category": "rusted_metal",
+   "source": "Rust009",
+   "tile_m": 2.0
+  },
+  "metal_plate": {
+   "category": "diamond_plate",
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "source": "DiamondPlate008C",
+   "tile_m": 0.5
+  },
+  "wood_planks": {
+   "category": "wood_planks",
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "source": "Planks037A",
+   "tile_m": 2.0
+  },
+  "canvas": {
+   "category": "fabric",
+   "cls": "dielectric",
+   "metrics_category": "fabric",
+   "source": "procedural",
+   "tile_m": 1.0
+  },
+  "tiles": {
+   "category": "tiles",
+   "cls": "dielectric",
+   "metrics_category": "ceramic_tiles",
+   "source": "procedural",
+   "tile_m": 1.2
+  },
+  "siding": {
+   "category": "wood_siding",
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "source": "WoodSiding009",
+   "tile_m": 1.6
+  },
+  "shingles": {
+   "category": "roofing",
+   "cls": "dielectric",
+   "metrics_category": "roofing",
+   "source": "procedural",
+   "tile_m": 2.0
+  },
+  "grass_dry": {
+   "category": "ground",
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "source": "Ground013",
+   "tile_m": 2.0
+  },
+  "asphalt_cracked": {
+   "category": "asphalt",
+   "cls": "dielectric",
+   "metrics_category": "asphalt",
+   "source": "Asphalt026A",
+   "tile_m": 4.0
+  },
+  "lab_tiles": {
+   "category": "tiles",
+   "cls": "dielectric",
+   "metrics_category": "ceramic_tiles",
+   "source": "Tiles040",
+   "tile_m": 2.4
+  },
+  "paint": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "source": "PaintedMetal012",
+   "tile_m": 1.0
+  },
+  "plastic": {
+   "category": "plastic",
+   "cls": "dielectric",
+   "metrics_category": "plastic",
+   "source": "Plastic004",
+   "tile_m": 1.5
+  },
+  "rubber": {
+   "category": "rubber",
+   "cls": "dielectric",
+   "metrics_category": "rubber",
+   "source": "Rubber004",
+   "tile_m": 1.0
+  },
+  "steel": {
+   "category": "bare_metal",
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "source": "Metal055A",
+   "tile_m": 1.5
+  },
+  "leather": {
+   "category": "leather",
+   "cls": "dielectric",
+   "metrics_category": "leather",
+   "source": "Leather033A",
+   "tile_m": 0.8
+  },
+  "fabric": {
+   "category": "fabric_quilted",
+   "cls": "dielectric",
+   "metrics_category": "fabric",
+   "source": "Fabric048",
+   "tile_m": 0.9
+  },
+  "crystal": {
+   "category": "polished_stone",
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "source": "procedural",
+   "tile_m": 2.0
+  },
+  "bone": {
+   "category": "bone",
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "source": "procedural",
+   "tile_m": 0.6
+  },
+  "glass": {
+   "category": "glass",
+   "cls": "dielectric",
+   "metrics_category": "glass",
+   "source": "procedural",
+   "tile_m": 2.0
+  },
+  "fluid": {
+   "category": null,
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "source": "procedural",
+   "tile_m": 1.2,
+   "why": "transparent emissive murk: no scanned PBR analogue exists; J1 absolute checks only"
+  },
+  "skin": {
+   "category": null,
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "source": "procedural",
+   "tile_m": 0.5,
+   "why": "no CC0 skin scans in Poly Haven / ambientCG / MatSynth CC0 rows; J1 absolute checks only"
+  },
+  "hair": {
+   "category": null,
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "source": "procedural",
+   "tile_m": 0.4,
+   "why": "no CC0 hair scans in Poly Haven / ambientCG / MatSynth CC0 rows; J1 absolute checks only"
+  },
+  "bark": {
+   "category": "bark",
+   "cls": "dielectric",
+   "metrics_category": "bark",
+   "source": "Bark002",
+   "tile_m": 1.5
+  },
+  "bark_bleached": {
+   "category": "bark",
+   "cls": "dielectric",
+   "metrics_category": "bark",
+   "source": "Bark002",
+   "tile_m": 1.5
+  },
+  "charred": {
+   "category": "charred",
+   "cls": "dielectric",
+   "metrics_category": "charred",
+   "source": "procedural",
+   "tile_m": 1.2
+  },
+  "cardboard": {
+   "category": "cardboard",
+   "cls": "dielectric",
+   "metrics_category": "cardboard",
+   "source": "Cardboard003",
+   "tile_m": 1.0
+  },
+  "paint_clean_hd": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "source": "PaintedMetal012",
+   "tile_m": 1.6
+  },
+  "siding_hd": {
+   "category": "wood_siding",
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "source": "WoodSiding009",
+   "tile_m": 1.6
+  },
+  "paint_clean": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "source": "PaintedMetal012",
+   "tile_m": 1.0
+  }
+ },
+ "variants": {
+  "rock": {
+   "category": "cliff_rock",
+   "cls": "dielectric",
+   "metrics_category": "stone",
+   "tile_m": 4.0,
+   "surface": "rock"
+  },
+  "rock_strata": {
+   "category": "cliff_rock",
+   "cls": "dielectric",
+   "metrics_category": "stone",
+   "tile_m": 4.0,
+   "surface": "rock_strata"
+  },
+  "asphalt": {
+   "category": "asphalt",
+   "cls": "dielectric",
+   "metrics_category": "asphalt",
+   "tile_m": 2.0,
+   "surface": "asphalt"
+  },
+  "asphalt_dirty": {
+   "category": "asphalt",
+   "cls": "dielectric",
+   "metrics_category": "asphalt",
+   "tile_m": 2.0,
+   "surface": "asphalt"
+  },
+  "asphalt_wet": {
+   "category": "asphalt_wet",
+   "cls": "dielectric",
+   "metrics_category": "asphalt",
+   "tile_m": 2.0,
+   "surface": "asphalt",
+   "why_category": "j1-closeout: wet asphalt (ambientCG Asphalt024C / 025B / 025C, the only CC0 wet-asphalt sets): < 6 refs, distribution checks INFO"
+  },
+  "dirt": {
+   "category": "ground",
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "tile_m": 2.0,
+   "surface": "dirt"
+  },
+  "mud": {
+   "category": "mud_wet",
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "tile_m": 2.0,
+   "surface": "dirt",
+   "why_category": "j1-closeout: wet mud / damp soil (Poly Haven Wet Mud + Tire-Tracked Mud, ambientCG wet / muddy ground)"
+  },
+  "gravel": {
+   "category": "gravel",
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "tile_m": 2.0,
+   "surface": "gravel"
+  },
+  "concrete": {
+   "category": "concrete",
+   "cls": "dielectric",
+   "metrics_category": "concrete",
+   "tile_m": 2.0,
+   "surface": "concrete"
+  },
+  "concrete_stained": {
+   "category": "concrete",
+   "cls": "dielectric",
+   "metrics_category": "concrete",
+   "tile_m": 2.0,
+   "surface": "concrete"
+  },
+  "brick": {
+   "category": "brick",
+   "cls": "dielectric",
+   "metrics_category": "brick",
+   "tile_m": 2.0,
+   "surface": "brick"
+  },
+  "brick_sooty": {
+   "category": "brick",
+   "cls": "dielectric",
+   "metrics_category": "brick",
+   "tile_m": 2.0,
+   "surface": "brick"
+  },
+  "corrugated": {
+   "category": "corrugated_metal",
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "tile_m": 2.0,
+   "surface": "corrugated"
+  },
+  "corrugated_rusty": {
+   "category": "corrugated_metal",
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "tile_m": 2.0,
+   "surface": "corrugated"
+  },
+  "painted_metal": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "tile_m": 2.0,
+   "surface": "painted_metal"
+  },
+  "rust_metal": {
+   "category": "rusted_metal",
+   "cls": "painted",
+   "metrics_category": "rusted_metal",
+   "tile_m": 2.0,
+   "surface": "rust_metal"
+  },
+  "metal_plate": {
+   "category": "diamond_plate",
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "tile_m": 0.5,
+   "surface": "metal_plate"
+  },
+  "wood_planks": {
+   "category": "wood_planks",
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "tile_m": 2.0,
+   "surface": "wood_planks"
+  },
+  "wood_weathered": {
+   "category": "wood_planks",
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "tile_m": 2.0,
+   "surface": "wood_planks"
+  },
+  "canvas_olive": {
+   "category": "fabric",
+   "cls": "dielectric",
+   "metrics_category": "fabric",
+   "tile_m": 1.0,
+   "surface": "canvas"
+  },
+  "canvas_tan": {
+   "category": "fabric",
+   "cls": "dielectric",
+   "metrics_category": "fabric",
+   "tile_m": 1.0,
+   "surface": "canvas"
+  },
+  "tiles": {
+   "category": "tiles",
+   "cls": "dielectric",
+   "metrics_category": "ceramic_tiles",
+   "tile_m": 1.2,
+   "surface": "tiles"
+  },
+  "tiles_dirty": {
+   "category": "tiles",
+   "cls": "dielectric",
+   "metrics_category": "ceramic_tiles",
+   "tile_m": 1.2,
+   "surface": "tiles"
+  },
+  "lawn_dead": {
+   "category": "ground",
+   "cls": "dielectric",
+   "metrics_category": "ground",
+   "tile_m": 2.0,
+   "surface": "grass_dry"
+  },
+  "siding": {
+   "category": "wood_siding",
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "tile_m": 1.6,
+   "surface": "siding"
+  },
+  "roof_shingles": {
+   "category": "roofing",
+   "cls": "dielectric",
+   "metrics_category": "roofing",
+   "tile_m": 2.0,
+   "surface": "shingles"
+  },
+  "lab_floor": {
+   "category": "tiles",
+   "cls": "dielectric",
+   "metrics_category": "ceramic_tiles",
+   "tile_m": 2.4,
+   "surface": "lab_tiles"
+  },
+  "asphalt_cracked": {
+   "category": "asphalt",
+   "cls": "dielectric",
+   "metrics_category": "asphalt",
+   "tile_m": 4.0,
+   "surface": "asphalt_cracked"
+  },
+  "asphalt_ash": {
+   "category": "asphalt",
+   "cls": "dielectric",
+   "metrics_category": "asphalt",
+   "tile_m": 4.0,
+   "surface": "asphalt_cracked"
+  },
+  "timber": {
+   "category": "wood_planks",
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "tile_m": 2.0,
+   "surface": "wood_planks"
+  },
+  "rock_ug": {
+   "category": "cliff_rock",
+   "cls": "dielectric",
+   "metrics_category": "stone",
+   "tile_m": 4.0,
+   "surface": "rock_strata"
+  },
+  "paint_worn": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "tile_m": 1.0,
+   "surface": "paint"
+  },
+  "paint_vehicle": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "tile_m": 1.0,
+   "surface": "paint"
+  },
+  "cloth": {
+   "category": "fabric",
+   "cls": "dielectric",
+   "metrics_category": "fabric",
+   "tile_m": 1.0,
+   "surface": "canvas"
+  },
+  "plastic": {
+   "category": "plastic",
+   "cls": "dielectric",
+   "metrics_category": "plastic",
+   "tile_m": 1.5,
+   "surface": "plastic"
+  },
+  "plastic_worn": {
+   "category": "plastic",
+   "cls": "dielectric",
+   "metrics_category": "plastic",
+   "tile_m": 1.5,
+   "surface": "plastic"
+  },
+  "rubber": {
+   "category": "rubber",
+   "cls": "dielectric",
+   "metrics_category": "rubber",
+   "tile_m": 1.0,
+   "surface": "rubber"
+  },
+  "steel": {
+   "category": "bare_metal",
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "tile_m": 1.5,
+   "surface": "steel"
+  },
+  "steel_dirty": {
+   "category": "bare_metal",
+   "cls": "metal",
+   "metrics_category": "bare_metal",
+   "tile_m": 1.5,
+   "surface": "steel"
+  },
+  "leather": {
+   "category": "leather",
+   "cls": "dielectric",
+   "metrics_category": "leather",
+   "tile_m": 0.8,
+   "surface": "leather"
+  },
+  "bone": {
+   "category": "bone",
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "tile_m": 0.6,
+   "surface": "bone"
+  },
+  "crystal": {
+   "category": "polished_stone",
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "tile_m": 2.0,
+   "surface": "crystal"
+  },
+  "crystal_glow": {
+   "category": "polished_stone",
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "tile_m": 2.0,
+   "surface": "crystal"
+  },
+  "glass_dirty": {
+   "category": "glass",
+   "cls": "dielectric",
+   "metrics_category": "glass",
+   "tile_m": 2.0,
+   "surface": "glass"
+  },
+  "fabric": {
+   "category": "fabric_quilted",
+   "cls": "dielectric",
+   "metrics_category": "fabric",
+   "tile_m": 0.9,
+   "surface": "fabric"
+  },
+  "fluid_glow": {
+   "category": null,
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "tile_m": 1.2,
+   "why": "transparent emissive murk: no scanned PBR analogue exists; J1 absolute checks only",
+   "surface": "fluid"
+  },
+  "skin": {
+   "category": null,
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "tile_m": 0.5,
+   "why": "no CC0 skin scans in Poly Haven / ambientCG / MatSynth CC0 rows; J1 absolute checks only",
+   "surface": "skin"
+  },
+  "hair": {
+   "category": null,
+   "cls": "dielectric",
+   "metrics_category": "other",
+   "tile_m": 0.4,
+   "why": "no CC0 hair scans in Poly Haven / ambientCG / MatSynth CC0 rows; J1 absolute checks only",
+   "surface": "hair"
+  },
+  "bark": {
+   "category": "bark",
+   "cls": "dielectric",
+   "metrics_category": "bark",
+   "tile_m": 1.5,
+   "surface": "bark"
+  },
+  "bark_dead": {
+   "category": "bark",
+   "cls": "dielectric",
+   "metrics_category": "bark",
+   "tile_m": 1.5,
+   "surface": "bark_bleached"
+  },
+  "charred": {
+   "category": "charred",
+   "cls": "dielectric",
+   "metrics_category": "charred",
+   "tile_m": 1.2,
+   "surface": "charred"
+  },
+  "cardboard": {
+   "category": "cardboard",
+   "cls": "dielectric",
+   "metrics_category": "cardboard",
+   "tile_m": 1.0,
+   "surface": "cardboard"
+  },
+  "paint_clean": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "tile_m": 1.0,
+   "surface": "paint_clean"
+  },
+  "siding_hd": {
+   "category": "wood_siding",
+   "cls": "dielectric",
+   "metrics_category": "wood",
+   "tile_m": 1.6,
+   "surface": "siding_hd"
+  },
+  "paint_clean_hd": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "tile_m": 1.6,
+   "surface": "paint_clean_hd"
+  },
+  "paint_clean_gloss_hd": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "tile_m": 1.6,
+   "surface": "paint_clean_hd"
+  },
+  "paint_clean_gloss": {
+   "category": "painted_metal",
+   "cls": "painted",
+   "metrics_category": "painted_metal",
+   "tile_m": 1.0,
+   "surface": "paint_clean"
+  }
+ }
+}

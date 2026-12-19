@@ -1,0 +1,176 @@
+{
+ "asset": "hydrant",
+ "kind": "ours",
+ "round": 4,
+ "bench_hash": "603724a208f3e440399886ab445e443345dcfb75",
+ "settings": {
+  "engine": "BLENDER_EEVEE",
+  "raytracing": false,
+  "samples": 64,
+  "normal_samples": 16,
+  "shadow_rays": 2,
+  "shadow_steps": 6,
+  "view_transform": "AgX",
+  "ambient": 0.42,
+  "key_energy": 3.0,
+  "key_angle_deg": 3.0,
+  "key_off_deg": 65.0,
+  "ground": 0.2,
+  "res": 1024,
+  "whole_az": 35.0,
+  "whole_el": 24.0,
+  "far_m": 20.0,
+  "far_eye_m": 1.7,
+  "far_vfov": 62.0,
+  "crop_res": 512,
+  "crop_m_small": 0.25,
+  "crop_small_below_m": 1.5,
+  "crop_views": {
+   "front": [
+    0.0,
+    0.0
+   ],
+   "back": [
+    180.0,
+    0.0
+   ],
+   "left": [
+    -90.0,
+    0.0
+   ],
+   "right": [
+    90.0,
+    0.0
+   ],
+   "top34": [
+    35.0,
+    55.0
+   ],
+   "low34": [
+    215.0,
+    8.0
+   ]
+  },
+  "crop_stride": 0.5,
+  "min_cover": 0.4,
+  "cover_rays": 16,
+  "swatch_res": 1024,
+  "swatch_rake_deg": 60.0,
+  "ladder_version": 2,
+  "knobs": {
+   "albedo": [
+    1,
+    1.189,
+    1.414,
+    2,
+    2.828,
+    4,
+    5.657,
+    8,
+    16,
+    32,
+    64
+   ],
+   "detail": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ],
+   "normal": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ],
+   "rough": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ],
+   "edge": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ],
+   "wear": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ]
+  },
+  "albedo_max_div": 64,
+  "detail_lowpass_div": 64,
+  "rungs": 11,
+  "rung_t": [
+   0.0,
+   0.299,
+   0.375,
+   0.454,
+   0.53,
+   0.599,
+   0.66,
+   0.723,
+   0.788,
+   0.872,
+   1.0
+  ],
+  "seed": 0
+ },
+ "blender": "Blender 5.1.2",
+ "code_sha1": "dc9283d780bfac02b142eb3fb32936d0d52a2e5e",
+ "glb_sha1": "699fde2f3361e0734d272df3ba3e244937839d37",
+ "inputs": {
+  "glb": "godot/assets/gen/props/hydrant.glb",
+  "glb_sha1": "699fde2f3361e0734d272df3ba3e244937839d37",
+  "masks_sha1": "e6e7dc1020f586aa640b7aefc34d9a0526c96b2e",
+  "matlib_sha1": "ca21fa6fa63c429ca07c59a1b12bb3b36b518a19"
+ },
+ "base": {
+  "kind": "ours"
+ },
+ "time": "2026-12-18 19:37:08",
+ "seconds": 36.4,
+ "size_m": [
+  0.3523,
+  0.3637,
+  0.7799
+ ],
+ "tris": 6388,
+ "crop_m": 0.25,
+ "m_per_px": 0.00048828125,
+ "n_crops": 68,
+ "materials": [
+  "pv_kit_cutout|C:\\Users\\jperr\\Documents\\game2\\assetgen\\out\\judge\\hydrant\\_tmp_round_4_32408\\glb\\699fde2f3361e0734d272df3ba3e244937839d37_masks.png",
+  "pv_surf_paint_clean_gloss|C:\\Users\\jperr\\Documents\\game2\\assetgen\\out\\judge\\hydrant\\_tmp_round_4_32408\\glb\\699fde2f3361e0734d272df3ba3e244937839d37_masks.png",
+  "pv_surf_paint_clean|C:\\Users\\jperr\\Documents\\game2\\assetgen\\out\\judge\\hydrant\\_tmp_round_4_32408\\glb\\699fde2f3361e0734d272df3ba3e244937839d37_masks.png",
+  "pv_surf_paint_vehicle|C:\\Users\\jperr\\Documents\\game2\\assetgen\\out\\judge\\hydrant\\_tmp_round_4_32408\\glb\\699fde2f3361e0734d272df3ba3e244937839d37_masks.png",
+  "pv_surf_rust_metal|C:\\Users\\jperr\\Documents\\game2\\assetgen\\out\\judge\\hydrant\\_tmp_round_4_32408\\glb\\699fde2f3361e0734d272df3ba3e244937839d37_masks.png"
+ ],
+ "images": {
+  "albedo": [
+   "detail_albedo.png",
+   "kit_albedo.png",
+   "paint_albedo.jpg",
+   "paint_clean_albedo.jpg",
+   "rust_metal_albedo.jpg"
+  ],
+  "rough": [
+   "kit_orm.png",
+   "paint_clean_orm.jpg",
+   "paint_orm.jpg",
+   "rust_metal_orm.jpg"
+  ],
+  "mask": [
+   "699fde2f3361e0734d272df3ba3e244937839d37_masks.png"
+  ]
+ }
+}

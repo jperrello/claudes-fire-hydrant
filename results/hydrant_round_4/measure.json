@@ -1,0 +1,4445 @@
+{
+ "asset": "props/hydrant",
+ "glb": "godot/assets/gen/props/hydrant.glb",
+ "glb_sha256": "6a0226c98de93a0ba1627f82bdc929679aed273f8cfec372bb4dc89d91c99506",
+ "metrics_version": "j1-1",
+ "masked": true,
+ "materials": [
+  {
+   "material": "surf_paint_clean",
+   "tris": 2604,
+   "area_m2": 0.278,
+   "variant": "paint_clean",
+   "surface": "paint_clean",
+   "category": "painted_metal",
+   "ref_category": "painted_metal",
+   "mapping": "hex",
+   "tile_m": 1.0,
+   "texture_px": 1024,
+   "params": {
+    "tint": "#FFFFFF",
+    "albedo_mul": 1.0,
+    "rough_mul": 1.8,
+    "metal_mul": 1.0,
+    "normal_strength": 1.55,
+    "rough_mid": 0.2601,
+    "rough_spread": 1.0,
+    "detail_strength": 0.6,
+    "detail_normal_k": 0.0659,
+    "wet": 0.0,
+    "dirt": 0.0,
+    "wear": 0.0,
+    "fade": 0.0
+   },
+   "density": {
+    "shader_px_per_m": 1024.0,
+    "uv_px_per_m": {
+     "p5": 862.687,
+     "p10": 891.288,
+     "p50": 986.582,
+     "p95": 1023.95
+    },
+    "basis": "masked twin: object-space triplanar (OBJ_TRIPLANAR) -> px / tile_m",
+    "value": 1024.0
+   },
+   "ref_stats": "assetgen/judge/refs/stats/painted_metal.json",
+   "tints": [
+    {
+     "vertex_colour": "#9C4834",
+     "area_frac": 0.8286,
+     "notes": [
+      "macro (40 m) and dirt patches not modelled; detail albedo nearest-sampled"
+     ],
+     "stats": {
+      "version": "j1-1",
+      "kind": "material",
+      "cls": "painted_metal",
+      "tile_m": 1.0,
+      "px": {
+       "albedo": [
+        1024,
+        1024
+       ],
+       "roughness": [
+        1024,
+        1024
+       ],
+       "metallic": [
+        1024,
+        1024
+       ],
+       "ao": [
+        1024,
+        1024
+       ],
+       "normal": [
+        1024,
+        1024
+       ]
+      },
+      "density": {
+       "albedo_px_per_m": 1024.0,
+       "roughness_px_per_m": 1024.0,
+       "metallic_px_per_m": 1024.0,
+       "ao_px_per_m": 1024.0,
+       "normal_px_per_m": 1024.0
+      },
+      "scalars": {
+       "albedo.lum_p50": 0.07784,
+       "albedo.lum_cv": 0.14867,
+       "normal.total": 0.00558778,
+       "normal.band_1": 1.15972e-06,
+       "normal.band_2": 1.13501e-05,
+       "normal.band_4": 5.89926e-05,
+       "normal.band_8": 0.000206722,
+       "normal.band_16": 0.000510724,
+       "normal.band_32": 0.000888996,
+       "normal.band_64": 0.000939712,
+       "normal.band_128": 0.00102821,
+       "normal.band_256": 0.00121629,
+       "normal.band_512": 0.000715399,
+       "normal.band_1024": 1.02329e-05,
+       "normal.band_2048": 0.0,
+       "roughness.mean": 0.468201,
+       "roughness.std": 0.0438332,
+       "roughness.p50": 0.465882
+      },
+      "albedo": {
+       "lum_lin": {
+        "p1": 0.03635,
+        "p5": 0.05062,
+        "p10": 0.06048,
+        "p50": 0.07784,
+        "p90": 0.08589,
+        "p95": 0.08672,
+        "p99": 0.09064
+       },
+       "lum_srgb": {
+        "p1": 53.5845,
+        "p5": 63.5892,
+        "p10": 69.5631,
+        "p50": 78.8265,
+        "p90": 82.7147,
+        "p95": 83.1012,
+        "p99": 84.91
+       },
+       "mean_linear": [
+        0.209854,
+        0.0404584,
+        0.0216288
+       ],
+       "m3_mean": 0.0904856,
+       "frac_metal_texels": 0.0,
+       "dielectric": {
+        "frac": 1.0,
+        "lt30": 0.0,
+        "lt50": 0.0018549,
+        "gt240": 0.0,
+        "lum_lin": {
+         "p1": 0.03635,
+         "p5": 0.05062,
+         "p10": 0.06048,
+         "p50": 0.07784,
+         "p90": 0.08589,
+         "p95": 0.08672,
+         "p99": 0.09064
+        }
+       },
+       "lum_cv": 0.14867
+      },
+      "metallic": {
+       "mean": 0.00249761,
+       "frac_metal": 0.0,
+       "frac_dielectric": 1.0,
+       "frac_grey": 0.0
+      },
+      "normal": {
+       "unit_err": 0.000804688,
+       "bands": {
+        "1": 1.15972e-06,
+        "2": 1.13501e-05,
+        "4": 5.89926e-05,
+        "8": 0.000206722,
+        "16": 0.000510724,
+        "32": 0.000888996,
+        "64": 0.000939712,
+        "128": 0.00102821,
+        "256": 0.00121629,
+        "512": 0.000715399,
+        "1024": 1.02329e-05,
+        "2048": 0.0
+       },
+       "total": 0.00558778,
+       "nyquist": 512.0,
+       "fundamental": 1.0,
+       "shape": {
+        "2": 1.37222,
+        "4": 1.21788,
+        "8": 1.19095,
+        "16": 1.19136,
+        "32": 1.28324,
+        "64": 0.982888,
+        "128": 0.961759,
+        "256": 1.41814
+       },
+       "bands_base": {
+        "1": 1.15972e-06,
+        "2": 1.13501e-05,
+        "4": 5.89926e-05,
+        "8": 0.000206722,
+        "16": 0.000510724,
+        "32": 0.000888994,
+        "64": 0.000939691,
+        "128": 0.000801173,
+        "256": 0.000963165,
+        "512": 0.00068518,
+        "1024": 1.02329e-05,
+        "2048": 0.0
+       },
+       "bands_detail": {
+        "1": null,
+        "2": 8.87401e-13,
+        "4": 7.06608e-12,
+        "8": 2.71055e-11,
+        "16": 1.60655e-10,
+        "32": 1.65669e-09,
+        "64": 2.0785e-08,
+        "128": 0.000227036,
+        "256": 0.00025312,
+        "512": 3.02194e-05,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "detail_weight": 0.061287
+      },
+      "roughness": {
+       "hist": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.09808e-05,
+        0.000234604,
+        0.00161648,
+        0.0149889,
+        0.0576839,
+        0.128578,
+        0.318666,
+        0.276459,
+        0.132837,
+        0.0419064,
+        0.0188837,
+        0.00487709,
+        0.00191498,
+        0.000907898,
+        0.00026226,
+        0.00011158,
+        2.67029e-05,
+        1.81198e-05,
+        6.67572e-06,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "mean": 0.468201,
+       "std": 0.0438332,
+       "p1": 0.36706,
+       "p5": 0.39529,
+       "p10": 0.40941,
+       "p50": 0.46588,
+       "p90": 0.52235,
+       "p95": 0.54353,
+       "p99": 0.59294
+      },
+      "ao": {
+       "mean": 0.949997,
+       "std": 0.0377604,
+       "p1": 0.81176,
+       "p5": 0.88235,
+       "p10": 0.90588,
+       "p50": 0.95686,
+       "p90": 0.98824,
+       "p95": 0.99608,
+       "p99": 1.0
+      }
+     },
+     "checks": {
+      "albedo.dielectric_range": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "dielectric texels out of 30-240 sRGB: 0.00% < 30, 0.00% > 240; FAIL above 1% (pbr-guide A1/A3)"
+      },
+      "albedo.dielectric_dark": {
+       "value": 0.00185,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.19% dielectric texels < 50 sRGB (pbr-guide A2)"
+      },
+      "albedo.class_band": {
+       "value": 0.07784,
+       "ref_p10": 0.03,
+       "ref_p90": 0.8,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "luminance p50 0.078 linear vs painted_metal band (0.03, 0.8) (pbr-guide req. 5)"
+      },
+      "metallic.binary": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.00% grey metallic texels (0.1-0.92), max 5% (pbr-guide M2)"
+      },
+      "metallic.dielectric_class": {
+       "value": 0.0025,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "painted_metal mean metallic 0.002 < 0.05 (pbr-guide M4)"
+      },
+      "density.albedo": {
+       "value": 1024.0,
+       "ref_p10": 512,
+       "ref_p90": 1024,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "albedo 1024 px/m: floor 512, hero 1024 (C23, paper_vistexres R3)"
+      },
+      "density.normal": {
+       "value": 1024.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "normal 1024 px/m >= 512 (one octave under albedo, vistexres R4)"
+      },
+      "normal.unit_length": {
+       "value": 0.0008,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "mean | |n| - 1 | = 0.001 (< 0.05, pbr-guide N1)"
+      },
+      "albedo.lum_cv": {
+       "value": 0.14867,
+       "ref_p10": 0.143057,
+       "ref_p90": 0.737422,
+       "noise_floor": 0.04461,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "normal.band_1": {
+       "value": 1.15972e-06,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 1 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_1024": {
+       "value": 1.02329e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (1 < 6): distribution check not counted",
+       "n_refs": 1
+      },
+      "normal.band_128": {
+       "value": 0.00102821,
+       "ref_p10": 8.196e-05,
+       "ref_p90": 0.0335638,
+       "noise_floor": 0.17439,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_16": {
+       "value": 0.000510724,
+       "ref_p10": 5.053e-05,
+       "ref_p90": 0.00594969,
+       "noise_floor": 0.14153,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_2": {
+       "value": 1.13501e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (2 < 6): distribution check not counted",
+       "n_refs": 2
+      },
+      "normal.band_2048": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 2048 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_256": {
+       "value": 0.00121629,
+       "ref_p10": 6.402e-05,
+       "ref_p90": 0.0636517,
+       "noise_floor": 0.15371,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_32": {
+       "value": 0.000888996,
+       "ref_p10": 0.00020538,
+       "ref_p90": 0.0145325,
+       "noise_floor": 0.14556,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_4": {
+       "value": 5.89926e-05,
+       "ref_p10": 4.63e-06,
+       "ref_p90": 0.0014364,
+       "noise_floor": 0.19924,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_512": {
+       "value": 0.000715399,
+       "ref_p10": 0.00072451,
+       "ref_p90": 0.0594092,
+       "noise_floor": 0.12411,
+       "status": "WARN",
+       "why": "below ref P10-P90 by 0.0055 dex (noise floor 0.124 dex)",
+       "n_refs": 11,
+       "scale": "log10"
+      },
+      "normal.band_64": {
+       "value": 0.000939712,
+       "ref_p10": 0.00017598,
+       "ref_p90": 0.0224701,
+       "noise_floor": 0.18713,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_8": {
+       "value": 0.000206722,
+       "ref_p10": 1.408e-05,
+       "ref_p90": 0.00499301,
+       "noise_floor": 0.20843,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.total": {
+       "value": 0.00556504,
+       "ref_p10": 0.0013577,
+       "ref_p90": 0.246819,
+       "noise_floor": 0.13485,
+       "status": "PASS",
+       "why": "bands 4-512 c/m: inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10",
+       "value_all_bands": 0.00558778
+      },
+      "roughness.p50": {
+       "value": 0.465882,
+       "ref_p10": 0.209412,
+       "ref_p90": 0.623137,
+       "noise_floor": 0.00608,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "roughness.std": {
+       "value": 0.0438332,
+       "ref_p10": 0.0148735,
+       "ref_p90": 0.235899,
+       "noise_floor": 0.00856,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "albedo.ref_p50": {
+       "value": 0.07784,
+       "ref_p10": 0.050945,
+       "ref_p90": 0.356757,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "nearest ref p50 differs by 0.013 linear (<= 0.1, pbr-guide req. 5; tint-dependent: WARN only)"
+      },
+      "roughness.not_flat": {
+       "value": 0.0438332,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "std 0.044 >= 0.25 x ref median std = 0.012 (pbr-guide R2)"
+      },
+      "texstats.albedo": {
+       "value": 0.809159,
+       "ref_p10": 0.576784,
+       "ref_p90": 1.49002,
+       "noise_floor": 1.10997,
+       "status": "PASS",
+       "why": "0.73x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref container_side",
+       "ratio": 0.729,
+       "nearest_ref": "container_side"
+      },
+      "dists.albedo": {
+       "value": 0.355752,
+       "ref_p10": 0.128456,
+       "ref_p90": 0.249644,
+       "noise_floor": 0.242404,
+       "status": "PASS",
+       "why": "1.47x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.468,
+       "nearest_ref": "green_metal_rust"
+      },
+      "swd.albedo": {
+       "value": 0.156564,
+       "ref_p10": 0.006008,
+       "ref_p90": 0.139928,
+       "noise_floor": 0.083382,
+       "status": "WARN",
+       "why": "1.88x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal016",
+       "ratio": 1.878,
+       "nearest_ref": "PaintedMetal016"
+      },
+      "texstats.normal": {
+       "value": 1.03318,
+       "ref_p10": 0.606652,
+       "ref_p90": 1.30137,
+       "noise_floor": 1.11833,
+       "status": "PASS",
+       "why": "0.92x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal006",
+       "ratio": 0.924,
+       "nearest_ref": "PaintedMetal006"
+      },
+      "dists.normal": {
+       "value": 0.268703,
+       "ref_p10": 0.096441,
+       "ref_p90": 0.209754,
+       "noise_floor": 0.180797,
+       "status": "PASS",
+       "why": "1.49x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal004",
+       "ratio": 1.486,
+       "nearest_ref": "PaintedMetal004"
+      },
+      "swd.normal": {
+       "value": 0.021834,
+       "ref_p10": 0.003363,
+       "ref_p90": 0.085525,
+       "noise_floor": 0.054862,
+       "status": "PASS",
+       "why": "0.40x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 0.398,
+       "nearest_ref": "green_metal_rust"
+      },
+      "texstats.roughness": {
+       "value": 0.769243,
+       "ref_p10": 0.540883,
+       "ref_p90": 1.52785,
+       "noise_floor": 1.05668,
+       "status": "PASS",
+       "why": "0.73x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal002",
+       "ratio": 0.728,
+       "nearest_ref": "PaintedMetal002"
+      },
+      "swd.roughness": {
+       "value": 0.045268,
+       "ref_p10": 0.001622,
+       "ref_p90": 0.191053,
+       "noise_floor": 0.037259,
+       "status": "PASS",
+       "why": "1.21x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.215,
+       "nearest_ref": "green_metal_rust"
+      },
+      "roughness.hist_w1": {
+       "value": 0.03599,
+       "ref_p10": 0.000964,
+       "ref_p90": 0.107696,
+       "noise_floor": 0.018134,
+       "status": "WARN",
+       "why": "1.98x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.985,
+       "nearest_ref": "green_metal_rust"
+      },
+      "normal.detail_share": {
+       "value": 0.221,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "shared detail normal (0.6 m 'stucco', weight 0.061) is 22% of the slope variance in band 128 c/m (inside the scan's own resolution): a generic layer should not dominate the scan's relief (code_matlib.md section 3; OURS)"
+      }
+     },
+     "status": "WARN"
+    },
+    {
+     "vertex_colour": "#AD5D4B",
+     "area_frac": 0.1171,
+     "notes": [
+      "macro (40 m) and dirt patches not modelled; detail albedo nearest-sampled"
+     ],
+     "stats": {
+      "version": "j1-1",
+      "kind": "material",
+      "cls": "painted_metal",
+      "tile_m": 1.0,
+      "px": {
+       "albedo": [
+        1024,
+        1024
+       ],
+       "roughness": [
+        1024,
+        1024
+       ],
+       "metallic": [
+        1024,
+        1024
+       ],
+       "ao": [
+        1024,
+        1024
+       ],
+       "normal": [
+        1024,
+        1024
+       ]
+      },
+      "density": {
+       "albedo_px_per_m": 1024.0,
+       "roughness_px_per_m": 1024.0,
+       "metallic_px_per_m": 1024.0,
+       "ao_px_per_m": 1024.0,
+       "normal_px_per_m": 1024.0
+      },
+      "scalars": {
+       "albedo.lum_p50": 0.1121,
+       "albedo.lum_cv": 0.148771,
+       "normal.total": 0.00558778,
+       "normal.band_1": 1.15972e-06,
+       "normal.band_2": 1.13501e-05,
+       "normal.band_4": 5.89926e-05,
+       "normal.band_8": 0.000206722,
+       "normal.band_16": 0.000510724,
+       "normal.band_32": 0.000888996,
+       "normal.band_64": 0.000939712,
+       "normal.band_128": 0.00102821,
+       "normal.band_256": 0.00121629,
+       "normal.band_512": 0.000715399,
+       "normal.band_1024": 1.02329e-05,
+       "normal.band_2048": 0.0,
+       "roughness.mean": 0.468201,
+       "roughness.std": 0.0438332,
+       "roughness.p50": 0.465882
+      },
+      "albedo": {
+       "lum_lin": {
+        "p1": 0.05231,
+        "p5": 0.07334,
+        "p10": 0.0859,
+        "p50": 0.1121,
+        "p90": 0.12342,
+        "p95": 0.12593,
+        "p99": 0.12955
+       },
+       "lum_srgb": {
+        "p1": 64.6553,
+        "p5": 76.551,
+        "p10": 82.72,
+        "p50": 94.0684,
+        "p90": 98.4885,
+        "p95": 99.4368,
+        "p99": 100.785
+       },
+       "mean_linear": [
+        0.262253,
+        0.0688522,
+        0.0440486
+       ],
+       "m3_mean": 0.124824,
+       "frac_metal_texels": 0.0,
+       "dielectric": {
+        "frac": 1.0,
+        "lt30": 0.0,
+        "lt50": 0.0,
+        "gt240": 0.0,
+        "lum_lin": {
+         "p1": 0.05231,
+         "p5": 0.07334,
+         "p10": 0.0859,
+         "p50": 0.1121,
+         "p90": 0.12342,
+         "p95": 0.12593,
+         "p99": 0.12955
+        }
+       },
+       "lum_cv": 0.148771
+      },
+      "metallic": {
+       "mean": 0.00249761,
+       "frac_metal": 0.0,
+       "frac_dielectric": 1.0,
+       "frac_grey": 0.0
+      },
+      "normal": {
+       "unit_err": 0.000804688,
+       "bands": {
+        "1": 1.15972e-06,
+        "2": 1.13501e-05,
+        "4": 5.89926e-05,
+        "8": 0.000206722,
+        "16": 0.000510724,
+        "32": 0.000888996,
+        "64": 0.000939712,
+        "128": 0.00102821,
+        "256": 0.00121629,
+        "512": 0.000715399,
+        "1024": 1.02329e-05,
+        "2048": 0.0
+       },
+       "total": 0.00558778,
+       "nyquist": 512.0,
+       "fundamental": 1.0,
+       "shape": {
+        "2": 1.37222,
+        "4": 1.21788,
+        "8": 1.19095,
+        "16": 1.19136,
+        "32": 1.28324,
+        "64": 0.982888,
+        "128": 0.961759,
+        "256": 1.41814
+       },
+       "bands_base": {
+        "1": 1.15972e-06,
+        "2": 1.13501e-05,
+        "4": 5.89926e-05,
+        "8": 0.000206722,
+        "16": 0.000510724,
+        "32": 0.000888994,
+        "64": 0.000939691,
+        "128": 0.000801173,
+        "256": 0.000963165,
+        "512": 0.00068518,
+        "1024": 1.02329e-05,
+        "2048": 0.0
+       },
+       "bands_detail": {
+        "1": null,
+        "2": 8.87401e-13,
+        "4": 7.06608e-12,
+        "8": 2.71055e-11,
+        "16": 1.60655e-10,
+        "32": 1.65669e-09,
+        "64": 2.0785e-08,
+        "128": 0.000227036,
+        "256": 0.00025312,
+        "512": 3.02194e-05,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "detail_weight": 0.061287
+      },
+      "roughness": {
+       "hist": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        2.09808e-05,
+        0.000234604,
+        0.00161648,
+        0.0149889,
+        0.0576839,
+        0.128578,
+        0.318666,
+        0.276459,
+        0.132837,
+        0.0419064,
+        0.0188837,
+        0.00487709,
+        0.00191498,
+        0.000907898,
+        0.00026226,
+        0.00011158,
+        2.67029e-05,
+        1.81198e-05,
+        6.67572e-06,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "mean": 0.468201,
+       "std": 0.0438332,
+       "p1": 0.36706,
+       "p5": 0.39529,
+       "p10": 0.40941,
+       "p50": 0.46588,
+       "p90": 0.52235,
+       "p95": 0.54353,
+       "p99": 0.59294
+      },
+      "ao": {
+       "mean": 0.949997,
+       "std": 0.0377604,
+       "p1": 0.81176,
+       "p5": 0.88235,
+       "p10": 0.90588,
+       "p50": 0.95686,
+       "p90": 0.98824,
+       "p95": 0.99608,
+       "p99": 1.0
+      }
+     },
+     "checks": {
+      "albedo.dielectric_range": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "dielectric texels out of 30-240 sRGB: 0.00% < 30, 0.00% > 240; FAIL above 1% (pbr-guide A1/A3)"
+      },
+      "albedo.dielectric_dark": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.00% dielectric texels < 50 sRGB (pbr-guide A2)"
+      },
+      "albedo.class_band": {
+       "value": 0.1121,
+       "ref_p10": 0.03,
+       "ref_p90": 0.8,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "luminance p50 0.112 linear vs painted_metal band (0.03, 0.8) (pbr-guide req. 5)"
+      },
+      "metallic.binary": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.00% grey metallic texels (0.1-0.92), max 5% (pbr-guide M2)"
+      },
+      "metallic.dielectric_class": {
+       "value": 0.0025,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "painted_metal mean metallic 0.002 < 0.05 (pbr-guide M4)"
+      },
+      "density.albedo": {
+       "value": 1024.0,
+       "ref_p10": 512,
+       "ref_p90": 1024,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "albedo 1024 px/m: floor 512, hero 1024 (C23, paper_vistexres R3)"
+      },
+      "density.normal": {
+       "value": 1024.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "normal 1024 px/m >= 512 (one octave under albedo, vistexres R4)"
+      },
+      "normal.unit_length": {
+       "value": 0.0008,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "mean | |n| - 1 | = 0.001 (< 0.05, pbr-guide N1)"
+      },
+      "albedo.lum_cv": {
+       "value": 0.148771,
+       "ref_p10": 0.143057,
+       "ref_p90": 0.737422,
+       "noise_floor": 0.04461,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "normal.band_1": {
+       "value": 1.15972e-06,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 1 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_1024": {
+       "value": 1.02329e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (1 < 6): distribution check not counted",
+       "n_refs": 1
+      },
+      "normal.band_128": {
+       "value": 0.00102821,
+       "ref_p10": 8.196e-05,
+       "ref_p90": 0.0335638,
+       "noise_floor": 0.17439,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_16": {
+       "value": 0.000510724,
+       "ref_p10": 5.053e-05,
+       "ref_p90": 0.00594969,
+       "noise_floor": 0.14153,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_2": {
+       "value": 1.13501e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (2 < 6): distribution check not counted",
+       "n_refs": 2
+      },
+      "normal.band_2048": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 2048 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_256": {
+       "value": 0.00121629,
+       "ref_p10": 6.402e-05,
+       "ref_p90": 0.0636517,
+       "noise_floor": 0.15371,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_32": {
+       "value": 0.000888996,
+       "ref_p10": 0.00020538,
+       "ref_p90": 0.0145325,
+       "noise_floor": 0.14556,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_4": {
+       "value": 5.89926e-05,
+       "ref_p10": 4.63e-06,
+       "ref_p90": 0.0014364,
+       "noise_floor": 0.19924,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_512": {
+       "value": 0.000715399,
+       "ref_p10": 0.00072451,
+       "ref_p90": 0.0594092,
+       "noise_floor": 0.12411,
+       "status": "WARN",
+       "why": "below ref P10-P90 by 0.0055 dex (noise floor 0.124 dex)",
+       "n_refs": 11,
+       "scale": "log10"
+      },
+      "normal.band_64": {
+       "value": 0.000939712,
+       "ref_p10": 0.00017598,
+       "ref_p90": 0.0224701,
+       "noise_floor": 0.18713,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_8": {
+       "value": 0.000206722,
+       "ref_p10": 1.408e-05,
+       "ref_p90": 0.00499301,
+       "noise_floor": 0.20843,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.total": {
+       "value": 0.00556504,
+       "ref_p10": 0.0013577,
+       "ref_p90": 0.246819,
+       "noise_floor": 0.13485,
+       "status": "PASS",
+       "why": "bands 4-512 c/m: inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10",
+       "value_all_bands": 0.00558778
+      },
+      "roughness.p50": {
+       "value": 0.465882,
+       "ref_p10": 0.209412,
+       "ref_p90": 0.623137,
+       "noise_floor": 0.00608,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "roughness.std": {
+       "value": 0.0438332,
+       "ref_p10": 0.0148735,
+       "ref_p90": 0.235899,
+       "noise_floor": 0.00856,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "albedo.ref_p50": {
+       "value": 0.1121,
+       "ref_p10": 0.050945,
+       "ref_p90": 0.356757,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "nearest ref p50 differs by 0.027 linear (<= 0.1, pbr-guide req. 5; tint-dependent: WARN only)"
+      },
+      "roughness.not_flat": {
+       "value": 0.0438332,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "std 0.044 >= 0.25 x ref median std = 0.012 (pbr-guide R2)"
+      },
+      "texstats.albedo": {
+       "value": 0.798679,
+       "ref_p10": 0.576784,
+       "ref_p90": 1.49002,
+       "noise_floor": 1.10997,
+       "status": "PASS",
+       "why": "0.72x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref container_side",
+       "ratio": 0.72,
+       "nearest_ref": "container_side"
+      },
+      "dists.albedo": {
+       "value": 0.35699,
+       "ref_p10": 0.128456,
+       "ref_p90": 0.249644,
+       "noise_floor": 0.242404,
+       "status": "PASS",
+       "why": "1.47x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.473,
+       "nearest_ref": "green_metal_rust"
+      },
+      "swd.albedo": {
+       "value": 0.157652,
+       "ref_p10": 0.006008,
+       "ref_p90": 0.139928,
+       "noise_floor": 0.083382,
+       "status": "WARN",
+       "why": "1.89x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref worn_corrugated_iron",
+       "ratio": 1.891,
+       "nearest_ref": "worn_corrugated_iron"
+      },
+      "texstats.normal": {
+       "value": 1.03318,
+       "ref_p10": 0.606652,
+       "ref_p90": 1.30137,
+       "noise_floor": 1.11833,
+       "status": "PASS",
+       "why": "0.92x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal006",
+       "ratio": 0.924,
+       "nearest_ref": "PaintedMetal006"
+      },
+      "dists.normal": {
+       "value": 0.268703,
+       "ref_p10": 0.096441,
+       "ref_p90": 0.209754,
+       "noise_floor": 0.180797,
+       "status": "PASS",
+       "why": "1.49x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal004",
+       "ratio": 1.486,
+       "nearest_ref": "PaintedMetal004"
+      },
+      "swd.normal": {
+       "value": 0.021834,
+       "ref_p10": 0.003363,
+       "ref_p90": 0.085525,
+       "noise_floor": 0.054862,
+       "status": "PASS",
+       "why": "0.40x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 0.398,
+       "nearest_ref": "green_metal_rust"
+      },
+      "texstats.roughness": {
+       "value": 0.769243,
+       "ref_p10": 0.540883,
+       "ref_p90": 1.52785,
+       "noise_floor": 1.05668,
+       "status": "PASS",
+       "why": "0.73x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal002",
+       "ratio": 0.728,
+       "nearest_ref": "PaintedMetal002"
+      },
+      "swd.roughness": {
+       "value": 0.045268,
+       "ref_p10": 0.001622,
+       "ref_p90": 0.191053,
+       "noise_floor": 0.037259,
+       "status": "PASS",
+       "why": "1.21x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.215,
+       "nearest_ref": "green_metal_rust"
+      },
+      "roughness.hist_w1": {
+       "value": 0.03599,
+       "ref_p10": 0.000964,
+       "ref_p90": 0.107696,
+       "noise_floor": 0.018134,
+       "status": "WARN",
+       "why": "1.98x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.985,
+       "nearest_ref": "green_metal_rust"
+      },
+      "normal.detail_share": {
+       "value": 0.221,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "shared detail normal (0.6 m 'stucco', weight 0.061) is 22% of the slope variance in band 128 c/m (inside the scan's own resolution): a generic layer should not dominate the scan's relief (code_matlib.md section 3; OURS)"
+      }
+     },
+     "status": "WARN"
+    }
+   ]
+  },
+  {
+   "material": "surf_paint_clean_gloss",
+   "tris": 1132,
+   "area_m2": 0.5015,
+   "variant": "paint_clean_gloss",
+   "surface": "paint_clean",
+   "category": "painted_metal",
+   "ref_category": "painted_metal",
+   "mapping": "hex",
+   "tile_m": 1.0,
+   "texture_px": 1024,
+   "params": {
+    "tint": "#FFFFFF",
+    "albedo_mul": 1.0,
+    "rough_mul": 1.25,
+    "metal_mul": 1.0,
+    "normal_strength": 1.55,
+    "rough_mid": 0.2601,
+    "rough_spread": 1.0,
+    "detail_strength": 0.6,
+    "detail_normal_k": 0.0659,
+    "wet": 0.0,
+    "dirt": 0.0,
+    "wear": 0.0,
+    "fade": 0.0
+   },
+   "density": {
+    "shader_px_per_m": 1024.0,
+    "uv_px_per_m": {
+     "p5": 892.795,
+     "p10": 892.859,
+     "p50": 984.262,
+     "p95": 1023.91
+    },
+    "basis": "masked twin: object-space triplanar (OBJ_TRIPLANAR) -> px / tile_m",
+    "value": 1024.0
+   },
+   "ref_stats": "assetgen/judge/refs/stats/painted_metal.json",
+   "tints": [
+    {
+     "vertex_colour": "#A13F26",
+     "area_frac": 0.95,
+     "notes": [
+      "macro (40 m) and dirt patches not modelled; detail albedo nearest-sampled"
+     ],
+     "stats": {
+      "version": "j1-1",
+      "kind": "material",
+      "cls": "painted_metal",
+      "tile_m": 1.0,
+      "px": {
+       "albedo": [
+        1024,
+        1024
+       ],
+       "roughness": [
+        1024,
+        1024
+       ],
+       "metallic": [
+        1024,
+        1024
+       ],
+       "ao": [
+        1024,
+        1024
+       ],
+       "normal": [
+        1024,
+        1024
+       ]
+      },
+      "density": {
+       "albedo_px_per_m": 1024.0,
+       "roughness_px_per_m": 1024.0,
+       "metallic_px_per_m": 1024.0,
+       "ao_px_per_m": 1024.0,
+       "normal_px_per_m": 1024.0
+      },
+      "scalars": {
+       "albedo.lum_p50": 0.07444,
+       "albedo.lum_cv": 0.148549,
+       "normal.total": 0.00558778,
+       "normal.band_1": 1.15972e-06,
+       "normal.band_2": 1.13501e-05,
+       "normal.band_4": 5.89926e-05,
+       "normal.band_8": 0.000206722,
+       "normal.band_16": 0.000510724,
+       "normal.band_32": 0.000888996,
+       "normal.band_64": 0.000939712,
+       "normal.band_128": 0.00102821,
+       "normal.band_256": 0.00121629,
+       "normal.band_512": 0.000715399,
+       "normal.band_1024": 1.02329e-05,
+       "normal.band_2048": 0.0,
+       "roughness.mean": 0.32514,
+       "roughness.std": 0.0304397,
+       "roughness.p50": 0.323529
+      },
+      "albedo": {
+       "lum_lin": {
+        "p1": 0.03459,
+        "p5": 0.04828,
+        "p10": 0.05724,
+        "p50": 0.07444,
+        "p90": 0.08136,
+        "p95": 0.0832,
+        "p99": 0.08589
+       },
+       "lum_srgb": {
+        "p1": 52.202,
+        "p5": 62.0692,
+        "p10": 67.6664,
+        "p50": 77.1178,
+        "p90": 80.5535,
+        "p95": 81.4389,
+        "p99": 82.715
+       },
+       "mean_linear": [
+        0.226121,
+        0.0315438,
+        0.0121116
+       ],
+       "m3_mean": 0.0896481,
+       "frac_metal_texels": 0.0,
+       "dielectric": {
+        "frac": 1.0,
+        "lt30": 0.0,
+        "lt50": 0.00369644,
+        "gt240": 0.0,
+        "lum_lin": {
+         "p1": 0.03459,
+         "p5": 0.04828,
+         "p10": 0.05724,
+         "p50": 0.07444,
+         "p90": 0.08136,
+         "p95": 0.0832,
+         "p99": 0.08589
+        }
+       },
+       "lum_cv": 0.148549
+      },
+      "metallic": {
+       "mean": 0.00249761,
+       "frac_metal": 0.0,
+       "frac_dielectric": 1.0,
+       "frac_grey": 0.0
+      },
+      "normal": {
+       "unit_err": 0.000804688,
+       "bands": {
+        "1": 1.15972e-06,
+        "2": 1.13501e-05,
+        "4": 5.89926e-05,
+        "8": 0.000206722,
+        "16": 0.000510724,
+        "32": 0.000888996,
+        "64": 0.000939712,
+        "128": 0.00102821,
+        "256": 0.00121629,
+        "512": 0.000715399,
+        "1024": 1.02329e-05,
+        "2048": 0.0
+       },
+       "total": 0.00558778,
+       "nyquist": 512.0,
+       "fundamental": 1.0,
+       "shape": {
+        "2": 1.37222,
+        "4": 1.21788,
+        "8": 1.19095,
+        "16": 1.19136,
+        "32": 1.28324,
+        "64": 0.982888,
+        "128": 0.961759,
+        "256": 1.41814
+       },
+       "bands_base": {
+        "1": 1.15972e-06,
+        "2": 1.13501e-05,
+        "4": 5.89926e-05,
+        "8": 0.000206722,
+        "16": 0.000510724,
+        "32": 0.000888994,
+        "64": 0.000939691,
+        "128": 0.000801173,
+        "256": 0.000963165,
+        "512": 0.00068518,
+        "1024": 1.02329e-05,
+        "2048": 0.0
+       },
+       "bands_detail": {
+        "1": null,
+        "2": 8.87401e-13,
+        "4": 7.06608e-12,
+        "8": 2.71055e-11,
+        "16": 1.60655e-10,
+        "32": 1.65669e-09,
+        "64": 2.0785e-08,
+        "128": 0.000227036,
+        "256": 0.00025312,
+        "512": 3.02194e-05,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "detail_weight": 0.061287
+      },
+      "roughness": {
+       "hist": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.14441e-05,
+        0.000244141,
+        0.00438404,
+        0.0699053,
+        0.219653,
+        0.504049,
+        0.146726,
+        0.0419569,
+        0.0104723,
+        0.00191116,
+        0.000523567,
+        0.000131607,
+        2.38419e-05,
+        7.62939e-06,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "mean": 0.32514,
+       "std": 0.0304397,
+       "p1": 0.2549,
+       "p5": 0.27451,
+       "p10": 0.28431,
+       "p50": 0.32353,
+       "p90": 0.36275,
+       "p95": 0.37745,
+       "p99": 0.41176
+      },
+      "ao": {
+       "mean": 0.949997,
+       "std": 0.0377604,
+       "p1": 0.81176,
+       "p5": 0.88235,
+       "p10": 0.90588,
+       "p50": 0.95686,
+       "p90": 0.98824,
+       "p95": 0.99608,
+       "p99": 1.0
+      }
+     },
+     "checks": {
+      "albedo.dielectric_range": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "dielectric texels out of 30-240 sRGB: 0.00% < 30, 0.00% > 240; FAIL above 1% (pbr-guide A1/A3)"
+      },
+      "albedo.dielectric_dark": {
+       "value": 0.0037,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.37% dielectric texels < 50 sRGB (pbr-guide A2)"
+      },
+      "albedo.class_band": {
+       "value": 0.07444,
+       "ref_p10": 0.03,
+       "ref_p90": 0.8,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "luminance p50 0.074 linear vs painted_metal band (0.03, 0.8) (pbr-guide req. 5)"
+      },
+      "metallic.binary": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.00% grey metallic texels (0.1-0.92), max 5% (pbr-guide M2)"
+      },
+      "metallic.dielectric_class": {
+       "value": 0.0025,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "painted_metal mean metallic 0.002 < 0.05 (pbr-guide M4)"
+      },
+      "density.albedo": {
+       "value": 1024.0,
+       "ref_p10": 512,
+       "ref_p90": 1024,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "albedo 1024 px/m: floor 512, hero 1024 (C23, paper_vistexres R3)"
+      },
+      "density.normal": {
+       "value": 1024.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "normal 1024 px/m >= 512 (one octave under albedo, vistexres R4)"
+      },
+      "normal.unit_length": {
+       "value": 0.0008,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "mean | |n| - 1 | = 0.001 (< 0.05, pbr-guide N1)"
+      },
+      "albedo.lum_cv": {
+       "value": 0.148549,
+       "ref_p10": 0.143057,
+       "ref_p90": 0.737422,
+       "noise_floor": 0.04461,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "normal.band_1": {
+       "value": 1.15972e-06,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 1 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_1024": {
+       "value": 1.02329e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (1 < 6): distribution check not counted",
+       "n_refs": 1
+      },
+      "normal.band_128": {
+       "value": 0.00102821,
+       "ref_p10": 8.196e-05,
+       "ref_p90": 0.0335638,
+       "noise_floor": 0.17439,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_16": {
+       "value": 0.000510724,
+       "ref_p10": 5.053e-05,
+       "ref_p90": 0.00594969,
+       "noise_floor": 0.14153,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_2": {
+       "value": 1.13501e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (2 < 6): distribution check not counted",
+       "n_refs": 2
+      },
+      "normal.band_2048": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 2048 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_256": {
+       "value": 0.00121629,
+       "ref_p10": 6.402e-05,
+       "ref_p90": 0.0636517,
+       "noise_floor": 0.15371,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_32": {
+       "value": 0.000888996,
+       "ref_p10": 0.00020538,
+       "ref_p90": 0.0145325,
+       "noise_floor": 0.14556,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_4": {
+       "value": 5.89926e-05,
+       "ref_p10": 4.63e-06,
+       "ref_p90": 0.0014364,
+       "noise_floor": 0.19924,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_512": {
+       "value": 0.000715399,
+       "ref_p10": 0.00072451,
+       "ref_p90": 0.0594092,
+       "noise_floor": 0.12411,
+       "status": "WARN",
+       "why": "below ref P10-P90 by 0.0055 dex (noise floor 0.124 dex)",
+       "n_refs": 11,
+       "scale": "log10"
+      },
+      "normal.band_64": {
+       "value": 0.000939712,
+       "ref_p10": 0.00017598,
+       "ref_p90": 0.0224701,
+       "noise_floor": 0.18713,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_8": {
+       "value": 0.000206722,
+       "ref_p10": 1.408e-05,
+       "ref_p90": 0.00499301,
+       "noise_floor": 0.20843,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.total": {
+       "value": 0.00556504,
+       "ref_p10": 0.0013577,
+       "ref_p90": 0.246819,
+       "noise_floor": 0.13485,
+       "status": "PASS",
+       "why": "bands 4-512 c/m: inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10",
+       "value_all_bands": 0.00558778
+      },
+      "roughness.p50": {
+       "value": 0.323529,
+       "ref_p10": 0.209412,
+       "ref_p90": 0.623137,
+       "noise_floor": 0.00608,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "roughness.std": {
+       "value": 0.0304397,
+       "ref_p10": 0.0148735,
+       "ref_p90": 0.235899,
+       "noise_floor": 0.00856,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "albedo.ref_p50": {
+       "value": 0.07444,
+       "ref_p10": 0.050945,
+       "ref_p90": 0.356757,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "nearest ref p50 differs by 0.009 linear (<= 0.1, pbr-guide req. 5; tint-dependent: WARN only)"
+      },
+      "roughness.not_flat": {
+       "value": 0.0304397,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "std 0.030 >= 0.25 x ref median std = 0.012 (pbr-guide R2)"
+      },
+      "texstats.albedo": {
+       "value": 0.810235,
+       "ref_p10": 0.576784,
+       "ref_p90": 1.49002,
+       "noise_floor": 1.10997,
+       "status": "PASS",
+       "why": "0.73x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref container_side",
+       "ratio": 0.73,
+       "nearest_ref": "container_side"
+      },
+      "dists.albedo": {
+       "value": 0.369853,
+       "ref_p10": 0.128456,
+       "ref_p90": 0.249644,
+       "noise_floor": 0.242404,
+       "status": "WARN",
+       "why": "1.53x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.526,
+       "nearest_ref": "green_metal_rust"
+      },
+      "swd.albedo": {
+       "value": 0.156729,
+       "ref_p10": 0.006008,
+       "ref_p90": 0.139928,
+       "noise_floor": 0.083382,
+       "status": "WARN",
+       "why": "1.88x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal016",
+       "ratio": 1.88,
+       "nearest_ref": "PaintedMetal016"
+      },
+      "texstats.normal": {
+       "value": 1.03318,
+       "ref_p10": 0.606652,
+       "ref_p90": 1.30137,
+       "noise_floor": 1.11833,
+       "status": "PASS",
+       "why": "0.92x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal006",
+       "ratio": 0.924,
+       "nearest_ref": "PaintedMetal006"
+      },
+      "dists.normal": {
+       "value": 0.268703,
+       "ref_p10": 0.096441,
+       "ref_p90": 0.209754,
+       "noise_floor": 0.180797,
+       "status": "PASS",
+       "why": "1.49x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal004",
+       "ratio": 1.486,
+       "nearest_ref": "PaintedMetal004"
+      },
+      "swd.normal": {
+       "value": 0.021834,
+       "ref_p10": 0.003363,
+       "ref_p90": 0.085525,
+       "noise_floor": 0.054862,
+       "status": "PASS",
+       "why": "0.40x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 0.398,
+       "nearest_ref": "green_metal_rust"
+      },
+      "texstats.roughness": {
+       "value": 0.718639,
+       "ref_p10": 0.540883,
+       "ref_p90": 1.52785,
+       "noise_floor": 1.05668,
+       "status": "PASS",
+       "why": "0.68x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal002",
+       "ratio": 0.68,
+       "nearest_ref": "PaintedMetal002"
+      },
+      "swd.roughness": {
+       "value": 0.058363,
+       "ref_p10": 0.001622,
+       "ref_p90": 0.191053,
+       "noise_floor": 0.037259,
+       "status": "WARN",
+       "why": "1.57x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref blue_metal_plate",
+       "ratio": 1.566,
+       "nearest_ref": "blue_metal_plate"
+      },
+      "roughness.hist_w1": {
+       "value": 0.041329,
+       "ref_p10": 0.000964,
+       "ref_p90": 0.107696,
+       "noise_floor": 0.018134,
+       "status": "WARN",
+       "why": "2.28x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref blue_metal_plate",
+       "ratio": 2.279,
+       "nearest_ref": "blue_metal_plate"
+      },
+      "normal.detail_share": {
+       "value": 0.221,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "shared detail normal (0.6 m 'stucco', weight 0.061) is 22% of the slope variance in band 128 c/m (inside the scan's own resolution): a generic layer should not dominate the scan's relief (code_matlib.md section 3; OURS)"
+      }
+     },
+     "status": "WARN"
+    }
+   ]
+  },
+  {
+   "material": "surf_paint_vehicle",
+   "tris": 1568,
+   "area_m2": 0.0453,
+   "variant": "paint_vehicle",
+   "surface": "paint",
+   "category": "painted_metal",
+   "ref_category": "painted_metal",
+   "mapping": "hex",
+   "tile_m": 1.0,
+   "texture_px": 1024,
+   "params": {
+    "tint": "#FFFFFF",
+    "albedo_mul": 1.0,
+    "rough_mul": 0.85,
+    "metal_mul": 1.0,
+    "normal_strength": 1.0,
+    "rough_mid": 0.2749,
+    "rough_spread": 1.0,
+    "detail_strength": 0.6,
+    "detail_normal_k": 0.1235,
+    "wet": 0.0,
+    "dirt": 0.0,
+    "wear": 0.0,
+    "fade": 0.0
+   },
+   "density": {
+    "shader_px_per_m": 1024.0,
+    "uv_px_per_m": {
+     "p5": 862.928,
+     "p10": 881.767,
+     "p50": 1000.05,
+     "p95": 1023.95
+    },
+    "basis": "masked twin: object-space triplanar (OBJ_TRIPLANAR) -> px / tile_m",
+    "value": 1024.0
+   },
+   "ref_stats": "assetgen/judge/refs/stats/painted_metal.json",
+   "tints": [
+    {
+     "vertex_colour": "#934230",
+     "area_frac": 0.7726,
+     "notes": [
+      "macro (40 m) and dirt patches not modelled; detail albedo nearest-sampled"
+     ],
+     "stats": {
+      "version": "j1-1",
+      "kind": "material",
+      "cls": "painted_metal",
+      "tile_m": 1.0,
+      "px": {
+       "albedo": [
+        1024,
+        1024
+       ],
+       "roughness": [
+        1024,
+        1024
+       ],
+       "metallic": [
+        1024,
+        1024
+       ],
+       "ao": [
+        1024,
+        1024
+       ],
+       "normal": [
+        1024,
+        1024
+       ]
+      },
+      "density": {
+       "albedo_px_per_m": 1024.0,
+       "roughness_px_per_m": 1024.0,
+       "metallic_px_per_m": 1024.0,
+       "ao_px_per_m": 1024.0,
+       "normal_px_per_m": 1024.0
+      },
+      "scalars": {
+       "albedo.lum_p50": 0.06898,
+       "albedo.lum_cv": 0.171114,
+       "normal.total": 0.00774247,
+       "normal.band_1": 5.22506e-06,
+       "normal.band_2": 2.08678e-05,
+       "normal.band_4": 7.03046e-05,
+       "normal.band_8": 0.000184732,
+       "normal.band_16": 0.000424345,
+       "normal.band_32": 0.000774931,
+       "normal.band_64": 0.000922482,
+       "normal.band_128": 0.0015026,
+       "normal.band_256": 0.0022028,
+       "normal.band_512": 0.00160442,
+       "normal.band_1024": 2.97626e-05,
+       "normal.band_2048": 0.0,
+       "roughness.mean": 0.233668,
+       "roughness.std": 0.0585775,
+       "roughness.p50": 0.223333
+      },
+      "albedo": {
+       "lum_lin": {
+        "p1": 0.02754,
+        "p5": 0.03469,
+        "p10": 0.05185,
+        "p50": 0.06898,
+        "p90": 0.07495,
+        "p95": 0.07572,
+        "p99": 0.07834
+       },
+       "lum_srgb": {
+        "p1": 46.1974,
+        "p5": 52.2768,
+        "p10": 64.3668,
+        "p50": 74.2699,
+        "p90": 77.3747,
+        "p95": 77.7657,
+        "p99": 79.0734
+       },
+       "mean_linear": [
+        0.186826,
+        0.0341543,
+        0.0180015
+       ],
+       "m3_mean": 0.0796662,
+       "frac_metal_texels": 0.0,
+       "dielectric": {
+        "frac": 0.999994,
+        "lt30": 0.0,
+        "lt50": 0.0385973,
+        "gt240": 0.0,
+        "lum_lin": {
+         "p1": 0.02754,
+         "p5": 0.03469,
+         "p10": 0.05185,
+         "p50": 0.06898,
+         "p90": 0.07495,
+         "p95": 0.07572,
+         "p99": 0.07834
+        }
+       },
+       "lum_cv": 0.171114
+      },
+      "metallic": {
+       "mean": 0.00335994,
+       "frac_metal": 0.0,
+       "frac_dielectric": 0.999994,
+       "frac_grey": 5.72205e-06
+      },
+      "normal": {
+       "unit_err": 0.000815897,
+       "bands": {
+        "1": 5.22506e-06,
+        "2": 2.08678e-05,
+        "4": 7.03046e-05,
+        "8": 0.000184732,
+        "16": 0.000424345,
+        "32": 0.000774931,
+        "64": 0.000922482,
+        "128": 0.0015026,
+        "256": 0.0022028,
+        "512": 0.00160442,
+        "1024": 2.97626e-05,
+        "2048": 0.0
+       },
+       "total": 0.00774247,
+       "nyquist": 512.0,
+       "fundamental": 1.0,
+       "shape": {
+        "2": 1.08878,
+        "4": 1.13233,
+        "8": 1.06952,
+        "16": 1.12154,
+        "32": 1.23858,
+        "64": 0.854879,
+        "128": 1.05409,
+        "256": 1.41872
+       },
+       "bands_base": {
+        "1": 5.22506e-06,
+        "2": 2.08678e-05,
+        "4": 7.03046e-05,
+        "8": 0.000184732,
+        "16": 0.000424345,
+        "32": 0.000774929,
+        "64": 0.000922452,
+        "128": 0.00117071,
+        "256": 0.00183278,
+        "512": 0.00156024,
+        "1024": 2.97626e-05,
+        "2048": 0.0
+       },
+       "bands_detail": {
+        "1": null,
+        "2": 1.29724e-12,
+        "4": 1.03295e-11,
+        "8": 3.96239e-11,
+        "16": 2.34852e-10,
+        "32": 2.42182e-09,
+        "64": 3.03843e-08,
+        "128": 0.00033189,
+        "256": 0.000370021,
+        "512": 4.41759e-05,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "detail_weight": 0.0741
+      },
+      "roughness": {
+       "hist": [
+        0.0,
+        0.0,
+        4.76837e-06,
+        0.000333786,
+        0.00334835,
+        0.0706825,
+        0.339051,
+        0.373003,
+        0.13686,
+        0.0334969,
+        0.0143013,
+        0.00661945,
+        0.00415516,
+        0.00310707,
+        0.00210571,
+        0.00176239,
+        0.00156689,
+        0.00138378,
+        0.00146103,
+        0.00121975,
+        0.00104332,
+        0.00100422,
+        0.000780106,
+        0.000696182,
+        0.000637054,
+        0.000512123,
+        0.000597954,
+        0.000266075,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "mean": 0.233668,
+       "std": 0.0585775,
+       "p1": 0.16667,
+       "p5": 0.18333,
+       "p10": 0.19333,
+       "p50": 0.22333,
+       "p90": 0.27,
+       "p95": 0.30333,
+       "p99": 0.52333
+      },
+      "ao": {
+       "mean": 0.922813,
+       "std": 0.0892229,
+       "p1": 0.5451,
+       "p5": 0.74118,
+       "p10": 0.82353,
+       "p50": 0.95294,
+       "p90": 0.98824,
+       "p95": 1.0,
+       "p99": 1.0
+      }
+     },
+     "checks": {
+      "albedo.dielectric_range": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "dielectric texels out of 30-240 sRGB: 0.00% < 30, 0.00% > 240; FAIL above 1% (pbr-guide A1/A3)"
+      },
+      "albedo.dielectric_dark": {
+       "value": 0.0386,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "WARN",
+       "why": "3.86% dielectric texels < 50 sRGB (pbr-guide A2)"
+      },
+      "albedo.class_band": {
+       "value": 0.06898,
+       "ref_p10": 0.03,
+       "ref_p90": 0.8,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "luminance p50 0.069 linear vs painted_metal band (0.03, 0.8) (pbr-guide req. 5)"
+      },
+      "metallic.binary": {
+       "value": 1e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.00% grey metallic texels (0.1-0.92), max 5% (pbr-guide M2)"
+      },
+      "metallic.dielectric_class": {
+       "value": 0.0034,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "painted_metal mean metallic 0.003 < 0.05 (pbr-guide M4)"
+      },
+      "density.albedo": {
+       "value": 1024.0,
+       "ref_p10": 512,
+       "ref_p90": 1024,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "albedo 1024 px/m: floor 512, hero 1024 (C23, paper_vistexres R3)"
+      },
+      "density.normal": {
+       "value": 1024.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "normal 1024 px/m >= 512 (one octave under albedo, vistexres R4)"
+      },
+      "normal.unit_length": {
+       "value": 0.0008,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "mean | |n| - 1 | = 0.001 (< 0.05, pbr-guide N1)"
+      },
+      "albedo.lum_cv": {
+       "value": 0.171114,
+       "ref_p10": 0.143057,
+       "ref_p90": 0.737422,
+       "noise_floor": 0.04461,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "normal.band_1": {
+       "value": 5.22506e-06,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 1 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_1024": {
+       "value": 2.97626e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (1 < 6): distribution check not counted",
+       "n_refs": 1
+      },
+      "normal.band_128": {
+       "value": 0.0015026,
+       "ref_p10": 8.196e-05,
+       "ref_p90": 0.0335638,
+       "noise_floor": 0.17439,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_16": {
+       "value": 0.000424345,
+       "ref_p10": 5.053e-05,
+       "ref_p90": 0.00594969,
+       "noise_floor": 0.14153,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_2": {
+       "value": 2.08678e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (2 < 6): distribution check not counted",
+       "n_refs": 2
+      },
+      "normal.band_2048": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 2048 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_256": {
+       "value": 0.0022028,
+       "ref_p10": 6.402e-05,
+       "ref_p90": 0.0636517,
+       "noise_floor": 0.15371,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_32": {
+       "value": 0.000774931,
+       "ref_p10": 0.00020538,
+       "ref_p90": 0.0145325,
+       "noise_floor": 0.14556,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_4": {
+       "value": 7.03046e-05,
+       "ref_p10": 4.63e-06,
+       "ref_p90": 0.0014364,
+       "noise_floor": 0.19924,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_512": {
+       "value": 0.00160442,
+       "ref_p10": 0.00072451,
+       "ref_p90": 0.0594092,
+       "noise_floor": 0.12411,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 11,
+       "scale": "log10"
+      },
+      "normal.band_64": {
+       "value": 0.000922482,
+       "ref_p10": 0.00017598,
+       "ref_p90": 0.0224701,
+       "noise_floor": 0.18713,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_8": {
+       "value": 0.000184732,
+       "ref_p10": 1.408e-05,
+       "ref_p90": 0.00499301,
+       "noise_floor": 0.20843,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.total": {
+       "value": 0.00768661,
+       "ref_p10": 0.0013577,
+       "ref_p90": 0.246819,
+       "noise_floor": 0.13485,
+       "status": "PASS",
+       "why": "bands 4-512 c/m: inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10",
+       "value_all_bands": 0.00774247
+      },
+      "roughness.p50": {
+       "value": 0.223333,
+       "ref_p10": 0.209412,
+       "ref_p90": 0.623137,
+       "noise_floor": 0.00608,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "roughness.std": {
+       "value": 0.0585775,
+       "ref_p10": 0.0148735,
+       "ref_p90": 0.235899,
+       "noise_floor": 0.00856,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "albedo.ref_p50": {
+       "value": 0.06898,
+       "ref_p10": 0.050945,
+       "ref_p90": 0.356757,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "nearest ref p50 differs by 0.004 linear (<= 0.1, pbr-guide req. 5; tint-dependent: WARN only)"
+      },
+      "roughness.not_flat": {
+       "value": 0.0585775,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "std 0.059 >= 0.25 x ref median std = 0.012 (pbr-guide R2)"
+      },
+      "texstats.albedo": {
+       "value": 0.894913,
+       "ref_p10": 0.576784,
+       "ref_p90": 1.49002,
+       "noise_floor": 1.10997,
+       "status": "PASS",
+       "why": "0.81x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref container_side",
+       "ratio": 0.806,
+       "nearest_ref": "container_side"
+      },
+      "dists.albedo": {
+       "value": 0.335383,
+       "ref_p10": 0.128456,
+       "ref_p90": 0.249644,
+       "noise_floor": 0.242404,
+       "status": "PASS",
+       "why": "1.38x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.384,
+       "nearest_ref": "green_metal_rust"
+      },
+      "swd.albedo": {
+       "value": 0.154081,
+       "ref_p10": 0.006008,
+       "ref_p90": 0.139928,
+       "noise_floor": 0.083382,
+       "status": "WARN",
+       "why": "1.85x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.848,
+       "nearest_ref": "green_metal_rust"
+      },
+      "texstats.normal": {
+       "value": 1.00592,
+       "ref_p10": 0.606652,
+       "ref_p90": 1.30137,
+       "noise_floor": 1.11833,
+       "status": "PASS",
+       "why": "0.90x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal006",
+       "ratio": 0.899,
+       "nearest_ref": "PaintedMetal006"
+      },
+      "dists.normal": {
+       "value": 0.264346,
+       "ref_p10": 0.096441,
+       "ref_p90": 0.209754,
+       "noise_floor": 0.180797,
+       "status": "PASS",
+       "why": "1.46x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref container_side",
+       "ratio": 1.462,
+       "nearest_ref": "container_side"
+      },
+      "swd.normal": {
+       "value": 0.023346,
+       "ref_p10": 0.003363,
+       "ref_p90": 0.085525,
+       "noise_floor": 0.054862,
+       "status": "PASS",
+       "why": "0.43x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 0.426,
+       "nearest_ref": "green_metal_rust"
+      },
+      "texstats.roughness": {
+       "value": 1.12545,
+       "ref_p10": 0.540883,
+       "ref_p90": 1.52785,
+       "noise_floor": 1.05668,
+       "status": "PASS",
+       "why": "1.07x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.065,
+       "nearest_ref": "green_metal_rust"
+      },
+      "swd.roughness": {
+       "value": 0.019899,
+       "ref_p10": 0.001622,
+       "ref_p90": 0.191053,
+       "noise_floor": 0.037259,
+       "status": "PASS",
+       "why": "0.53x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal001",
+       "ratio": 0.534,
+       "nearest_ref": "PaintedMetal001"
+      },
+      "roughness.hist_w1": {
+       "value": 0.013911,
+       "ref_p10": 0.000964,
+       "ref_p90": 0.107696,
+       "noise_floor": 0.018134,
+       "status": "PASS",
+       "why": "0.77x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal001",
+       "ratio": 0.767,
+       "nearest_ref": "PaintedMetal001"
+      },
+      "normal.detail_share": {
+       "value": 0.221,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "shared detail normal (0.6 m 'stucco', weight 0.074) is 22% of the slope variance in band 128 c/m (inside the scan's own resolution): a generic layer should not dominate the scan's relief (code_matlib.md section 3; OURS)"
+      }
+     },
+     "status": "WARN"
+    },
+    {
+     "vertex_colour": "#AC5745",
+     "area_frac": 0.2274,
+     "notes": [
+      "macro (40 m) and dirt patches not modelled; detail albedo nearest-sampled"
+     ],
+     "stats": {
+      "version": "j1-1",
+      "kind": "material",
+      "cls": "painted_metal",
+      "tile_m": 1.0,
+      "px": {
+       "albedo": [
+        1024,
+        1024
+       ],
+       "roughness": [
+        1024,
+        1024
+       ],
+       "metallic": [
+        1024,
+        1024
+       ],
+       "ao": [
+        1024,
+        1024
+       ],
+       "normal": [
+        1024,
+        1024
+       ]
+      },
+      "density": {
+       "albedo_px_per_m": 1024.0,
+       "roughness_px_per_m": 1024.0,
+       "metallic_px_per_m": 1024.0,
+       "ao_px_per_m": 1024.0,
+       "normal_px_per_m": 1024.0
+      },
+      "scalars": {
+       "albedo.lum_p50": 0.10761,
+       "albedo.lum_cv": 0.172454,
+       "normal.total": 0.00774247,
+       "normal.band_1": 5.22506e-06,
+       "normal.band_2": 2.08678e-05,
+       "normal.band_4": 7.03046e-05,
+       "normal.band_8": 0.000184732,
+       "normal.band_16": 0.000424345,
+       "normal.band_32": 0.000774931,
+       "normal.band_64": 0.000922482,
+       "normal.band_128": 0.0015026,
+       "normal.band_256": 0.0022028,
+       "normal.band_512": 0.00160442,
+       "normal.band_1024": 2.97626e-05,
+       "normal.band_2048": 0.0,
+       "roughness.mean": 0.233668,
+       "roughness.std": 0.0585775,
+       "roughness.p50": 0.223333
+      },
+      "albedo": {
+       "lum_lin": {
+        "p1": 0.04277,
+        "p5": 0.05316,
+        "p10": 0.08095,
+        "p50": 0.10761,
+        "p90": 0.11646,
+        "p95": 0.11834,
+        "p99": 0.12172
+       },
+       "lum_srgb": {
+        "p1": 58.323,
+        "p5": 65.1849,
+        "p10": 80.358,
+        "p50": 92.2439,
+        "p90": 95.7978,
+        "p95": 96.5338,
+        "p99": 97.8412
+       },
+       "mean_linear": [
+        0.263503,
+        0.0605543,
+        0.0373046
+       ],
+       "m3_mean": 0.120302,
+       "frac_metal_texels": 0.0,
+       "dielectric": {
+        "frac": 0.999994,
+        "lt30": 0.0,
+        "lt50": 2.47957e-05,
+        "gt240": 0.0,
+        "lum_lin": {
+         "p1": 0.04277,
+         "p5": 0.05316,
+         "p10": 0.08095,
+         "p50": 0.10761,
+         "p90": 0.11646,
+         "p95": 0.11834,
+         "p99": 0.12172
+        }
+       },
+       "lum_cv": 0.172454
+      },
+      "metallic": {
+       "mean": 0.00335994,
+       "frac_metal": 0.0,
+       "frac_dielectric": 0.999994,
+       "frac_grey": 5.72205e-06
+      },
+      "normal": {
+       "unit_err": 0.000815897,
+       "bands": {
+        "1": 5.22506e-06,
+        "2": 2.08678e-05,
+        "4": 7.03046e-05,
+        "8": 0.000184732,
+        "16": 0.000424345,
+        "32": 0.000774931,
+        "64": 0.000922482,
+        "128": 0.0015026,
+        "256": 0.0022028,
+        "512": 0.00160442,
+        "1024": 2.97626e-05,
+        "2048": 0.0
+       },
+       "total": 0.00774247,
+       "nyquist": 512.0,
+       "fundamental": 1.0,
+       "shape": {
+        "2": 1.08878,
+        "4": 1.13233,
+        "8": 1.06952,
+        "16": 1.12154,
+        "32": 1.23858,
+        "64": 0.854879,
+        "128": 1.05409,
+        "256": 1.41872
+       },
+       "bands_base": {
+        "1": 5.22506e-06,
+        "2": 2.08678e-05,
+        "4": 7.03046e-05,
+        "8": 0.000184732,
+        "16": 0.000424345,
+        "32": 0.000774929,
+        "64": 0.000922452,
+        "128": 0.00117071,
+        "256": 0.00183278,
+        "512": 0.00156024,
+        "1024": 2.97626e-05,
+        "2048": 0.0
+       },
+       "bands_detail": {
+        "1": null,
+        "2": 1.29724e-12,
+        "4": 1.03295e-11,
+        "8": 3.96239e-11,
+        "16": 2.34852e-10,
+        "32": 2.42182e-09,
+        "64": 3.03843e-08,
+        "128": 0.00033189,
+        "256": 0.000370021,
+        "512": 4.41759e-05,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "detail_weight": 0.0741
+      },
+      "roughness": {
+       "hist": [
+        0.0,
+        0.0,
+        4.76837e-06,
+        0.000333786,
+        0.00334835,
+        0.0706825,
+        0.339051,
+        0.373003,
+        0.13686,
+        0.0334969,
+        0.0143013,
+        0.00661945,
+        0.00415516,
+        0.00310707,
+        0.00210571,
+        0.00176239,
+        0.00156689,
+        0.00138378,
+        0.00146103,
+        0.00121975,
+        0.00104332,
+        0.00100422,
+        0.000780106,
+        0.000696182,
+        0.000637054,
+        0.000512123,
+        0.000597954,
+        0.000266075,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       "mean": 0.233668,
+       "std": 0.0585775,
+       "p1": 0.16667,
+       "p5": 0.18333,
+       "p10": 0.19333,
+       "p50": 0.22333,
+       "p90": 0.27,
+       "p95": 0.30333,
+       "p99": 0.52333
+      },
+      "ao": {
+       "mean": 0.922813,
+       "std": 0.0892229,
+       "p1": 0.5451,
+       "p5": 0.74118,
+       "p10": 0.82353,
+       "p50": 0.95294,
+       "p90": 0.98824,
+       "p95": 1.0,
+       "p99": 1.0
+      }
+     },
+     "checks": {
+      "albedo.dielectric_range": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "dielectric texels out of 30-240 sRGB: 0.00% < 30, 0.00% > 240; FAIL above 1% (pbr-guide A1/A3)"
+      },
+      "albedo.dielectric_dark": {
+       "value": 2e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.00% dielectric texels < 50 sRGB (pbr-guide A2)"
+      },
+      "albedo.class_band": {
+       "value": 0.10761,
+       "ref_p10": 0.03,
+       "ref_p90": 0.8,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "luminance p50 0.108 linear vs painted_metal band (0.03, 0.8) (pbr-guide req. 5)"
+      },
+      "metallic.binary": {
+       "value": 1e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.00% grey metallic texels (0.1-0.92), max 5% (pbr-guide M2)"
+      },
+      "metallic.dielectric_class": {
+       "value": 0.0034,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "painted_metal mean metallic 0.003 < 0.05 (pbr-guide M4)"
+      },
+      "density.albedo": {
+       "value": 1024.0,
+       "ref_p10": 512,
+       "ref_p90": 1024,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "albedo 1024 px/m: floor 512, hero 1024 (C23, paper_vistexres R3)"
+      },
+      "density.normal": {
+       "value": 1024.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "normal 1024 px/m >= 512 (one octave under albedo, vistexres R4)"
+      },
+      "normal.unit_length": {
+       "value": 0.0008,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "mean | |n| - 1 | = 0.001 (< 0.05, pbr-guide N1)"
+      },
+      "albedo.lum_cv": {
+       "value": 0.172454,
+       "ref_p10": 0.143057,
+       "ref_p90": 0.737422,
+       "noise_floor": 0.04461,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "normal.band_1": {
+       "value": 5.22506e-06,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 1 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_1024": {
+       "value": 2.97626e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (1 < 6): distribution check not counted",
+       "n_refs": 1
+      },
+      "normal.band_128": {
+       "value": 0.0015026,
+       "ref_p10": 8.196e-05,
+       "ref_p90": 0.0335638,
+       "noise_floor": 0.17439,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_16": {
+       "value": 0.000424345,
+       "ref_p10": 5.053e-05,
+       "ref_p90": 0.00594969,
+       "noise_floor": 0.14153,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_2": {
+       "value": 2.08678e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (2 < 6): distribution check not counted",
+       "n_refs": 2
+      },
+      "normal.band_2048": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 2048 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_256": {
+       "value": 0.0022028,
+       "ref_p10": 6.402e-05,
+       "ref_p90": 0.0636517,
+       "noise_floor": 0.15371,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_32": {
+       "value": 0.000774931,
+       "ref_p10": 0.00020538,
+       "ref_p90": 0.0145325,
+       "noise_floor": 0.14556,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_4": {
+       "value": 7.03046e-05,
+       "ref_p10": 4.63e-06,
+       "ref_p90": 0.0014364,
+       "noise_floor": 0.19924,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_512": {
+       "value": 0.00160442,
+       "ref_p10": 0.00072451,
+       "ref_p90": 0.0594092,
+       "noise_floor": 0.12411,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 11,
+       "scale": "log10"
+      },
+      "normal.band_64": {
+       "value": 0.000922482,
+       "ref_p10": 0.00017598,
+       "ref_p90": 0.0224701,
+       "noise_floor": 0.18713,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_8": {
+       "value": 0.000184732,
+       "ref_p10": 1.408e-05,
+       "ref_p90": 0.00499301,
+       "noise_floor": 0.20843,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.total": {
+       "value": 0.00768661,
+       "ref_p10": 0.0013577,
+       "ref_p90": 0.246819,
+       "noise_floor": 0.13485,
+       "status": "PASS",
+       "why": "bands 4-512 c/m: inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10",
+       "value_all_bands": 0.00774247
+      },
+      "roughness.p50": {
+       "value": 0.223333,
+       "ref_p10": 0.209412,
+       "ref_p90": 0.623137,
+       "noise_floor": 0.00608,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "roughness.std": {
+       "value": 0.0585775,
+       "ref_p10": 0.0148735,
+       "ref_p90": 0.235899,
+       "noise_floor": 0.00856,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "albedo.ref_p50": {
+       "value": 0.10761,
+       "ref_p10": 0.050945,
+       "ref_p90": 0.356757,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "nearest ref p50 differs by 0.032 linear (<= 0.1, pbr-guide req. 5; tint-dependent: WARN only)"
+      },
+      "roughness.not_flat": {
+       "value": 0.0585775,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "std 0.059 >= 0.25 x ref median std = 0.012 (pbr-guide R2)"
+      },
+      "texstats.albedo": {
+       "value": 0.885382,
+       "ref_p10": 0.576784,
+       "ref_p90": 1.49002,
+       "noise_floor": 1.10997,
+       "status": "PASS",
+       "why": "0.80x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref container_side",
+       "ratio": 0.798,
+       "nearest_ref": "container_side"
+      },
+      "dists.albedo": {
+       "value": 0.341232,
+       "ref_p10": 0.128456,
+       "ref_p90": 0.249644,
+       "noise_floor": 0.242404,
+       "status": "PASS",
+       "why": "1.41x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.408,
+       "nearest_ref": "green_metal_rust"
+      },
+      "swd.albedo": {
+       "value": 0.172596,
+       "ref_p10": 0.006008,
+       "ref_p90": 0.139928,
+       "noise_floor": 0.083382,
+       "status": "WARN",
+       "why": "2.07x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref worn_corrugated_iron",
+       "ratio": 2.07,
+       "nearest_ref": "worn_corrugated_iron"
+      },
+      "texstats.normal": {
+       "value": 1.00592,
+       "ref_p10": 0.606652,
+       "ref_p90": 1.30137,
+       "noise_floor": 1.11833,
+       "status": "PASS",
+       "why": "0.90x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal006",
+       "ratio": 0.899,
+       "nearest_ref": "PaintedMetal006"
+      },
+      "dists.normal": {
+       "value": 0.264346,
+       "ref_p10": 0.096441,
+       "ref_p90": 0.209754,
+       "noise_floor": 0.180797,
+       "status": "PASS",
+       "why": "1.46x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref container_side",
+       "ratio": 1.462,
+       "nearest_ref": "container_side"
+      },
+      "swd.normal": {
+       "value": 0.023346,
+       "ref_p10": 0.003363,
+       "ref_p90": 0.085525,
+       "noise_floor": 0.054862,
+       "status": "PASS",
+       "why": "0.43x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 0.426,
+       "nearest_ref": "green_metal_rust"
+      },
+      "texstats.roughness": {
+       "value": 1.12545,
+       "ref_p10": 0.540883,
+       "ref_p90": 1.52785,
+       "noise_floor": 1.05668,
+       "status": "PASS",
+       "why": "1.07x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref green_metal_rust",
+       "ratio": 1.065,
+       "nearest_ref": "green_metal_rust"
+      },
+      "swd.roughness": {
+       "value": 0.019899,
+       "ref_p10": 0.001622,
+       "ref_p90": 0.191053,
+       "noise_floor": 0.037259,
+       "status": "PASS",
+       "why": "0.53x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal001",
+       "ratio": 0.534,
+       "nearest_ref": "PaintedMetal001"
+      },
+      "roughness.hist_w1": {
+       "value": 0.013911,
+       "ref_p10": 0.000964,
+       "ref_p90": 0.107696,
+       "noise_floor": 0.018134,
+       "status": "PASS",
+       "why": "0.77x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref PaintedMetal001",
+       "ratio": 0.767,
+       "nearest_ref": "PaintedMetal001"
+      },
+      "normal.detail_share": {
+       "value": 0.221,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "shared detail normal (0.6 m 'stucco', weight 0.074) is 22% of the slope variance in band 128 c/m (inside the scan's own resolution): a generic layer should not dominate the scan's relief (code_matlib.md section 3; OURS)"
+      }
+     },
+     "status": "WARN"
+    }
+   ]
+  },
+  {
+   "material": "surf_rust_metal",
+   "tris": 1078,
+   "area_m2": 0.0091,
+   "variant": "rust_metal",
+   "surface": "rust_metal",
+   "category": "rusted_metal",
+   "ref_category": "rusted_metal",
+   "mapping": "hex",
+   "tile_m": 2.0,
+   "texture_px": 1024,
+   "params": {
+    "tint": "#FFFFFF",
+    "albedo_mul": 1.0,
+    "rough_mul": 1.0,
+    "metal_mul": 1.0,
+    "normal_strength": 1.0,
+    "rough_mid": 0.7798,
+    "rough_spread": 1.0,
+    "detail_strength": 0.6,
+    "detail_normal_k": 0.0628,
+    "wet": 0.0,
+    "dirt": 0.0,
+    "wear": 0.0,
+    "fade": 0.0
+   },
+   "density": {
+    "shader_px_per_m": 512.0,
+    "uv_px_per_m": {
+     "p5": 410.826,
+     "p10": 419.398,
+     "p50": 446.476,
+     "p95": 511.928
+    },
+    "basis": "masked twin: object-space triplanar (OBJ_TRIPLANAR) -> px / tile_m",
+    "value": 512.0
+   },
+   "ref_stats": "assetgen/judge/refs/stats/rusted_metal.json",
+   "tints": [
+    {
+     "vertex_colour": "#C3BBB7",
+     "area_frac": 0.7257,
+     "notes": [
+      "macro (40 m) and dirt patches not modelled; detail albedo nearest-sampled"
+     ],
+     "stats": {
+      "version": "j1-1",
+      "kind": "material",
+      "cls": "rusted_metal",
+      "tile_m": 2.0,
+      "px": {
+       "albedo": [
+        1024,
+        1024
+       ],
+       "roughness": [
+        1024,
+        1024
+       ],
+       "metallic": [
+        1024,
+        1024
+       ],
+       "ao": [
+        1024,
+        1024
+       ],
+       "normal": [
+        1024,
+        1024
+       ]
+      },
+      "density": {
+       "albedo_px_per_m": 512.0,
+       "roughness_px_per_m": 512.0,
+       "metallic_px_per_m": 512.0,
+       "ao_px_per_m": 512.0,
+       "normal_px_per_m": 512.0
+      },
+      "scalars": {
+       "albedo.lum_p50": 0.05637,
+       "albedo.lum_cv": 0.258387,
+       "normal.total": 0.00229671,
+       "normal.band_1": 5.53403e-07,
+       "normal.band_2": 2.26822e-06,
+       "normal.band_4": 1.16301e-05,
+       "normal.band_8": 6.09503e-05,
+       "normal.band_16": 0.000192853,
+       "normal.band_32": 0.00034495,
+       "normal.band_64": 0.000506797,
+       "normal.band_128": 0.000733903,
+       "normal.band_256": 0.000428785,
+       "normal.band_512": 1.40211e-05,
+       "normal.band_1024": 0.0,
+       "normal.band_2048": 0.0,
+       "roughness.mean": 0.779769,
+       "roughness.std": 0.0582542,
+       "roughness.p50": 0.776471
+      },
+      "albedo": {
+       "lum_lin": {
+        "p1": 0.02938,
+        "p5": 0.0364,
+        "p10": 0.04027,
+        "p50": 0.05637,
+        "p90": 0.07812,
+        "p95": 0.0849,
+        "p99": 0.09852
+       },
+       "lum_srgb": {
+        "p1": 47.8471,
+        "p5": 53.6217,
+        "p10": 56.5284,
+        "p50": 67.1454,
+        "p90": 78.9661,
+        "p95": 82.2457,
+        "p99": 88.403
+       },
+       "mean_linear": [
+        0.144969,
+        0.0369457,
+        0.0102323
+       ],
+       "m3_mean": 0.0640596,
+       "frac_metal_texels": 0.0,
+       "dielectric": {
+        "frac": 1.0,
+        "lt30": 0.000115395,
+        "lt50": 0.0186987,
+        "gt240": 0.0,
+        "lum_lin": {
+         "p1": 0.02938,
+         "p5": 0.0364,
+         "p10": 0.04027,
+         "p50": 0.05637,
+         "p90": 0.07812,
+         "p95": 0.0849,
+         "p99": 0.09852
+        }
+       },
+       "lum_cv": 0.258387
+      },
+      "metallic": {
+       "mean": 0.00422727,
+       "frac_metal": 0.0,
+       "frac_dielectric": 1.0,
+       "frac_grey": 0.0
+      },
+      "normal": {
+       "unit_err": 0.000852648,
+       "bands": {
+        "1": 5.53403e-07,
+        "2": 2.26822e-06,
+        "4": 1.16301e-05,
+        "8": 6.09503e-05,
+        "16": 0.000192853,
+        "32": 0.00034495,
+        "64": 0.000506797,
+        "128": 0.000733903,
+        "256": 0.000428785,
+        "512": 1.40211e-05,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "total": 0.00229671,
+       "nyquist": 426.667,
+       "fundamental": 0.5,
+       "shape": {
+        "2": 0.894072,
+        "4": 0.989129,
+        "8": 1.28698,
+        "16": 1.33003,
+        "32": 1.10338,
+        "64": 1.00725,
+        "128": 1.57435
+       },
+       "bands_base": {
+        "1": 5.53403e-07,
+        "2": 2.26822e-06,
+        "4": 1.16301e-05,
+        "8": 6.09503e-05,
+        "16": 0.000192853,
+        "32": 0.000344949,
+        "64": 0.000506789,
+        "128": 0.000648085,
+        "256": 0.000333107,
+        "512": 2.59837e-06,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "bands_detail": {
+        "1": null,
+        "2": 3.35432e-13,
+        "4": 2.67094e-12,
+        "8": 1.02457e-11,
+        "16": 6.07266e-11,
+        "32": 6.2622e-10,
+        "64": 7.85661e-09,
+        "128": 8.58181e-05,
+        "256": 9.5678e-05,
+        "512": 1.14228e-05,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "detail_weight": 0.03768
+      },
+      "roughness": {
+       "hist": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.8147e-06,
+        0.000234604,
+        0.00159931,
+        0.00954056,
+        0.0364151,
+        0.0965557,
+        0.172865,
+        0.219734,
+        0.200638,
+        0.138748,
+        0.0702887,
+        0.0304832,
+        0.0130358,
+        0.00592136,
+        0.00393677
+       ],
+       "mean": 0.779769,
+       "std": 0.0582542,
+       "p1": 0.6549,
+       "p5": 0.6902,
+       "p10": 0.7098,
+       "p50": 0.77647,
+       "p90": 0.8549,
+       "p95": 0.87843,
+       "p99": 0.93725
+      },
+      "ao": {
+       "mean": 0.89637,
+       "std": 0.0461628,
+       "p1": 0.74118,
+       "p5": 0.8,
+       "p10": 0.83529,
+       "p50": 0.90588,
+       "p90": 0.94118,
+       "p95": 0.94902,
+       "p99": 0.96471
+      }
+     },
+     "checks": {
+      "albedo.dielectric_range": {
+       "value": 0.00012,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "dielectric texels out of 30-240 sRGB: 0.01% < 30, 0.00% > 240; FAIL above 1% (pbr-guide A1/A3)"
+      },
+      "albedo.dielectric_dark": {
+       "value": 0.0187,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "WARN",
+       "why": "1.87% dielectric texels < 50 sRGB (pbr-guide A2)"
+      },
+      "albedo.class_band": {
+       "value": 0.05637,
+       "ref_p10": 0.03,
+       "ref_p90": 0.2,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "luminance p50 0.056 linear vs rusted_metal band (0.03, 0.2) (pbr-guide req. 5)"
+      },
+      "metallic.binary": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.00% grey metallic texels (0.1-0.92), max 5% (pbr-guide M2)"
+      },
+      "metallic.dielectric_class": {
+       "value": 0.0042,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "rusted_metal mean metallic 0.004 < 0.05 (pbr-guide M4)"
+      },
+      "density.albedo": {
+       "value": 512.0,
+       "ref_p10": 512,
+       "ref_p90": 1024,
+       "noise_floor": null,
+       "status": "WARN",
+       "why": "albedo 512 px/m: floor 512, hero 1024 (C23, paper_vistexres R3)"
+      },
+      "density.normal": {
+       "value": 512.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "normal 512 px/m >= 256 (one octave under albedo, vistexres R4)"
+      },
+      "normal.unit_length": {
+       "value": 0.0009,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "mean | |n| - 1 | = 0.001 (< 0.05, pbr-guide N1)"
+      },
+      "albedo.lum_cv": {
+       "value": 0.258387,
+       "ref_p10": 0.202824,
+       "ref_p90": 0.855418,
+       "noise_floor": 0.03196,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "normal.band_1": {
+       "value": 5.53403e-07,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 1 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_1024": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (1 < 6): distribution check not counted",
+       "n_refs": 1
+      },
+      "normal.band_128": {
+       "value": 0.000733903,
+       "ref_p10": 0.00013451,
+       "ref_p90": 0.0129936,
+       "noise_floor": 0.10366,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_16": {
+       "value": 0.000192853,
+       "ref_p10": 6.6e-06,
+       "ref_p90": 0.0011232,
+       "noise_floor": 0.16198,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_2": {
+       "value": 2.26822e-06,
+       "ref_p10": 4.6e-07,
+       "ref_p90": 2.898e-05,
+       "noise_floor": 0.20591,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 9,
+       "scale": "log10"
+      },
+      "normal.band_2048": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 2048 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_256": {
+       "value": 0.000428785,
+       "ref_p10": 0.0003098,
+       "ref_p90": 0.0329151,
+       "noise_floor": 0.1006,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_32": {
+       "value": 0.00034495,
+       "ref_p10": 7.91e-06,
+       "ref_p90": 0.00234042,
+       "noise_floor": 0.12524,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_4": {
+       "value": 1.16301e-05,
+       "ref_p10": 1.38e-06,
+       "ref_p90": 0.00012292,
+       "noise_floor": 0.23327,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_512": {
+       "value": 1.40211e-05,
+       "ref_p10": 0.00018883,
+       "ref_p90": 0.0153397,
+       "noise_floor": 0.11199,
+       "status": "INFO",
+       "why": "above the resolvable band (would be FAIL): below ref P10-P90 by 1.13 dex (noise floor 0.112 dex)",
+       "n_refs": 11,
+       "scale": "log10"
+      },
+      "normal.band_64": {
+       "value": 0.000506797,
+       "ref_p10": 2.638e-05,
+       "ref_p90": 0.00547577,
+       "noise_floor": 0.10562,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_8": {
+       "value": 6.09503e-05,
+       "ref_p10": 2.23e-06,
+       "ref_p90": 0.00055015,
+       "noise_floor": 0.21702,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.total": {
+       "value": 0.00228214,
+       "ref_p10": 0.00053888,
+       "ref_p90": 0.0537242,
+       "noise_floor": 0.09878,
+       "status": "PASS",
+       "why": "bands 2-256 c/m: inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10",
+       "value_all_bands": 0.00229671
+      },
+      "roughness.p50": {
+       "value": 0.776471,
+       "ref_p10": 0.431373,
+       "ref_p90": 0.954118,
+       "noise_floor": 0.01448,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "roughness.std": {
+       "value": 0.0582542,
+       "ref_p10": 0.0377737,
+       "ref_p90": 0.113352,
+       "noise_floor": 0.00912,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "albedo.ref_p50": {
+       "value": 0.05637,
+       "ref_p10": 0.027496,
+       "ref_p90": 0.161924,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "nearest ref p50 differs by 0.001 linear (<= 0.1, pbr-guide req. 5; tint-dependent: WARN only)"
+      },
+      "roughness.not_flat": {
+       "value": 0.0582542,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "std 0.058 >= 0.25 x ref median std = 0.019 (pbr-guide R2)"
+      },
+      "texstats.albedo": {
+       "value": 1.21903,
+       "ref_p10": 0.651874,
+       "ref_p90": 1.47624,
+       "noise_floor": 1.13731,
+       "status": "PASS",
+       "why": "1.07x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rust_coarse_01",
+       "ratio": 1.072,
+       "nearest_ref": "rust_coarse_01"
+      },
+      "dists.albedo": {
+       "value": 0.251923,
+       "ref_p10": 0.111702,
+       "ref_p90": 0.234706,
+       "noise_floor": 0.18533,
+       "status": "PASS",
+       "why": "1.36x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref Rust004",
+       "ratio": 1.359,
+       "nearest_ref": "Rust004"
+      },
+      "swd.albedo": {
+       "value": 0.028896,
+       "ref_p10": 0.008768,
+       "ref_p90": 0.11459,
+       "noise_floor": 0.062377,
+       "status": "PASS",
+       "why": "0.46x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref Rust006",
+       "ratio": 0.463,
+       "nearest_ref": "Rust006"
+      },
+      "texstats.normal": {
+       "value": 0.87008,
+       "ref_p10": 0.503997,
+       "ref_p90": 1.75348,
+       "noise_floor": 0.925422,
+       "status": "PASS",
+       "why": "0.94x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_02",
+       "ratio": 0.94,
+       "nearest_ref": "rusty_metal_02"
+      },
+      "dists.normal": {
+       "value": 0.172628,
+       "ref_p10": 0.032201,
+       "ref_p90": 0.224436,
+       "noise_floor": 0.135801,
+       "status": "PASS",
+       "why": "1.27x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_02",
+       "ratio": 1.271,
+       "nearest_ref": "rusty_metal_02"
+      },
+      "swd.normal": {
+       "value": 0.018523,
+       "ref_p10": 0.001026,
+       "ref_p90": 0.051998,
+       "noise_floor": 0.031334,
+       "status": "PASS",
+       "why": "0.59x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_03",
+       "ratio": 0.591,
+       "nearest_ref": "rusty_metal_03"
+      },
+      "texstats.roughness": {
+       "value": 1.07807,
+       "ref_p10": 0.652665,
+       "ref_p90": 1.57377,
+       "noise_floor": 1.13628,
+       "status": "PASS",
+       "why": "0.95x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref Rust006",
+       "ratio": 0.949,
+       "nearest_ref": "Rust006"
+      },
+      "swd.roughness": {
+       "value": 0.042707,
+       "ref_p10": 0.008092,
+       "ref_p90": 0.123596,
+       "noise_floor": 0.095858,
+       "status": "PASS",
+       "why": "0.45x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_03",
+       "ratio": 0.446,
+       "nearest_ref": "rusty_metal_03"
+      },
+      "roughness.hist_w1": {
+       "value": 0.035765,
+       "ref_p10": 0.003725,
+       "ref_p90": 0.057039,
+       "noise_floor": 0.036376,
+       "status": "PASS",
+       "why": "0.98x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_03",
+       "ratio": 0.983,
+       "nearest_ref": "rusty_metal_03"
+      },
+      "normal.detail_share": {
+       "value": 0.223,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "shared detail normal (0.6 m 'stucco', weight 0.038) is 22% of the slope variance in band 256 c/m (inside the scan's own resolution): a generic layer should not dominate the scan's relief (code_matlib.md section 3; OURS)"
+      }
+     },
+     "status": "WARN"
+    },
+    {
+     "vertex_colour": "#FFFFFF",
+     "area_frac": 0.2743,
+     "notes": [
+      "macro (40 m) and dirt patches not modelled; detail albedo nearest-sampled"
+     ],
+     "stats": {
+      "version": "j1-1",
+      "kind": "material",
+      "cls": "rusted_metal",
+      "tile_m": 2.0,
+      "px": {
+       "albedo": [
+        1024,
+        1024
+       ],
+       "roughness": [
+        1024,
+        1024
+       ],
+       "metallic": [
+        1024,
+        1024
+       ],
+       "ao": [
+        1024,
+        1024
+       ],
+       "normal": [
+        1024,
+        1024
+       ]
+      },
+      "density": {
+       "albedo_px_per_m": 512.0,
+       "roughness_px_per_m": 512.0,
+       "metallic_px_per_m": 512.0,
+       "ao_px_per_m": 512.0,
+       "normal_px_per_m": 512.0
+      },
+      "scalars": {
+       "albedo.lum_p50": 0.10785,
+       "albedo.lum_cv": 0.258595,
+       "normal.total": 0.00229671,
+       "normal.band_1": 5.53403e-07,
+       "normal.band_2": 2.26822e-06,
+       "normal.band_4": 1.16301e-05,
+       "normal.band_8": 6.09503e-05,
+       "normal.band_16": 0.000192853,
+       "normal.band_32": 0.00034495,
+       "normal.band_64": 0.000506797,
+       "normal.band_128": 0.000733903,
+       "normal.band_256": 0.000428785,
+       "normal.band_512": 1.40211e-05,
+       "normal.band_1024": 0.0,
+       "normal.band_2048": 0.0,
+       "roughness.mean": 0.779769,
+       "roughness.std": 0.0582542,
+       "roughness.p50": 0.776471
+      },
+      "albedo": {
+       "lum_lin": {
+        "p1": 0.05591,
+        "p5": 0.06948,
+        "p10": 0.07692,
+        "p50": 0.10785,
+        "p90": 0.14937,
+        "p95": 0.1624,
+        "p99": 0.18817
+       },
+       "lum_srgb": {
+        "p1": 66.8692,
+        "p5": 74.5347,
+        "p10": 78.368,
+        "p50": 92.3396,
+        "p90": 107.799,
+        "p95": 112.119,
+        "p99": 120.104
+       },
+       "mean_linear": [
+        0.265273,
+        0.0743342,
+        0.0215315
+       ],
+       "m3_mean": 0.120203,
+       "frac_metal_texels": 0.0,
+       "dielectric": {
+        "frac": 1.0,
+        "lt30": 5.72205e-06,
+        "lt50": 0.000349998,
+        "gt240": 0.0,
+        "lum_lin": {
+         "p1": 0.05591,
+         "p5": 0.06948,
+         "p10": 0.07692,
+         "p50": 0.10785,
+         "p90": 0.14937,
+         "p95": 0.1624,
+         "p99": 0.18817
+        }
+       },
+       "lum_cv": 0.258595
+      },
+      "metallic": {
+       "mean": 0.00422727,
+       "frac_metal": 0.0,
+       "frac_dielectric": 1.0,
+       "frac_grey": 0.0
+      },
+      "normal": {
+       "unit_err": 0.000852648,
+       "bands": {
+        "1": 5.53403e-07,
+        "2": 2.26822e-06,
+        "4": 1.16301e-05,
+        "8": 6.09503e-05,
+        "16": 0.000192853,
+        "32": 0.00034495,
+        "64": 0.000506797,
+        "128": 0.000733903,
+        "256": 0.000428785,
+        "512": 1.40211e-05,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "total": 0.00229671,
+       "nyquist": 426.667,
+       "fundamental": 0.5,
+       "shape": {
+        "2": 0.894072,
+        "4": 0.989129,
+        "8": 1.28698,
+        "16": 1.33003,
+        "32": 1.10338,
+        "64": 1.00725,
+        "128": 1.57435
+       },
+       "bands_base": {
+        "1": 5.53403e-07,
+        "2": 2.26822e-06,
+        "4": 1.16301e-05,
+        "8": 6.09503e-05,
+        "16": 0.000192853,
+        "32": 0.000344949,
+        "64": 0.000506789,
+        "128": 0.000648085,
+        "256": 0.000333107,
+        "512": 2.59837e-06,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "bands_detail": {
+        "1": null,
+        "2": 3.35432e-13,
+        "4": 2.67094e-12,
+        "8": 1.02457e-11,
+        "16": 6.07266e-11,
+        "32": 6.2622e-10,
+        "64": 7.85661e-09,
+        "128": 8.58181e-05,
+        "256": 9.5678e-05,
+        "512": 1.14228e-05,
+        "1024": 0.0,
+        "2048": 0.0
+       },
+       "detail_weight": 0.03768
+      },
+      "roughness": {
+       "hist": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.8147e-06,
+        0.000234604,
+        0.00159931,
+        0.00954056,
+        0.0364151,
+        0.0965557,
+        0.172865,
+        0.219734,
+        0.200638,
+        0.138748,
+        0.0702887,
+        0.0304832,
+        0.0130358,
+        0.00592136,
+        0.00393677
+       ],
+       "mean": 0.779769,
+       "std": 0.0582542,
+       "p1": 0.6549,
+       "p5": 0.6902,
+       "p10": 0.7098,
+       "p50": 0.77647,
+       "p90": 0.8549,
+       "p95": 0.87843,
+       "p99": 0.93725
+      },
+      "ao": {
+       "mean": 0.89637,
+       "std": 0.0461628,
+       "p1": 0.74118,
+       "p5": 0.8,
+       "p10": 0.83529,
+       "p50": 0.90588,
+       "p90": 0.94118,
+       "p95": 0.94902,
+       "p99": 0.96471
+      }
+     },
+     "checks": {
+      "albedo.dielectric_range": {
+       "value": 1e-05,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "dielectric texels out of 30-240 sRGB: 0.00% < 30, 0.00% > 240; FAIL above 1% (pbr-guide A1/A3)"
+      },
+      "albedo.dielectric_dark": {
+       "value": 0.00035,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.03% dielectric texels < 50 sRGB (pbr-guide A2)"
+      },
+      "albedo.class_band": {
+       "value": 0.10785,
+       "ref_p10": 0.03,
+       "ref_p90": 0.2,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "luminance p50 0.108 linear vs rusted_metal band (0.03, 0.2) (pbr-guide req. 5)"
+      },
+      "metallic.binary": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "0.00% grey metallic texels (0.1-0.92), max 5% (pbr-guide M2)"
+      },
+      "metallic.dielectric_class": {
+       "value": 0.0042,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "rusted_metal mean metallic 0.004 < 0.05 (pbr-guide M4)"
+      },
+      "density.albedo": {
+       "value": 512.0,
+       "ref_p10": 512,
+       "ref_p90": 1024,
+       "noise_floor": null,
+       "status": "WARN",
+       "why": "albedo 512 px/m: floor 512, hero 1024 (C23, paper_vistexres R3)"
+      },
+      "density.normal": {
+       "value": 512.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "normal 512 px/m >= 256 (one octave under albedo, vistexres R4)"
+      },
+      "normal.unit_length": {
+       "value": 0.0009,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "mean | |n| - 1 | = 0.001 (< 0.05, pbr-guide N1)"
+      },
+      "albedo.lum_cv": {
+       "value": 0.258595,
+       "ref_p10": 0.202824,
+       "ref_p90": 0.855418,
+       "noise_floor": 0.03196,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "normal.band_1": {
+       "value": 5.53403e-07,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 1 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_1024": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "too few refs (1 < 6): distribution check not counted",
+       "n_refs": 1
+      },
+      "normal.band_128": {
+       "value": 0.000733903,
+       "ref_p10": 0.00013451,
+       "ref_p90": 0.0129936,
+       "noise_floor": 0.10366,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_16": {
+       "value": 0.000192853,
+       "ref_p10": 6.6e-06,
+       "ref_p90": 0.0011232,
+       "noise_floor": 0.16198,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_2": {
+       "value": 2.26822e-06,
+       "ref_p10": 4.6e-07,
+       "ref_p90": 2.898e-05,
+       "noise_floor": 0.20591,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 9,
+       "scale": "log10"
+      },
+      "normal.band_2048": {
+       "value": 0.0,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "INFO",
+       "why": "no reference resolves band 2048 c/m (>= 4 cycles per ref tile, <= ref Nyquist)"
+      },
+      "normal.band_256": {
+       "value": 0.000428785,
+       "ref_p10": 0.0003098,
+       "ref_p90": 0.0329151,
+       "noise_floor": 0.1006,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_32": {
+       "value": 0.00034495,
+       "ref_p10": 7.91e-06,
+       "ref_p90": 0.00234042,
+       "noise_floor": 0.12524,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_4": {
+       "value": 1.16301e-05,
+       "ref_p10": 1.38e-06,
+       "ref_p90": 0.00012292,
+       "noise_floor": 0.23327,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_512": {
+       "value": 1.40211e-05,
+       "ref_p10": 0.00018883,
+       "ref_p90": 0.0153397,
+       "noise_floor": 0.11199,
+       "status": "INFO",
+       "why": "above the resolvable band (would be FAIL): below ref P10-P90 by 1.13 dex (noise floor 0.112 dex)",
+       "n_refs": 11,
+       "scale": "log10"
+      },
+      "normal.band_64": {
+       "value": 0.000506797,
+       "ref_p10": 2.638e-05,
+       "ref_p90": 0.00547577,
+       "noise_floor": 0.10562,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.band_8": {
+       "value": 6.09503e-05,
+       "ref_p10": 2.23e-06,
+       "ref_p90": 0.00055015,
+       "noise_floor": 0.21702,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10"
+      },
+      "normal.total": {
+       "value": 0.00228214,
+       "ref_p10": 0.00053888,
+       "ref_p90": 0.0537242,
+       "noise_floor": 0.09878,
+       "status": "PASS",
+       "why": "bands 2-256 c/m: inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "log10",
+       "value_all_bands": 0.00229671
+      },
+      "roughness.p50": {
+       "value": 0.776471,
+       "ref_p10": 0.431373,
+       "ref_p90": 0.954118,
+       "noise_floor": 0.01448,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "roughness.std": {
+       "value": 0.0582542,
+       "ref_p10": 0.0377737,
+       "ref_p90": 0.113352,
+       "noise_floor": 0.00912,
+       "status": "PASS",
+       "why": "inside ref P10-P90",
+       "n_refs": 12,
+       "scale": "linear"
+      },
+      "albedo.ref_p50": {
+       "value": 0.10785,
+       "ref_p10": 0.027496,
+       "ref_p90": 0.161924,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "nearest ref p50 differs by 0.015 linear (<= 0.1, pbr-guide req. 5; tint-dependent: WARN only)"
+      },
+      "roughness.not_flat": {
+       "value": 0.0582542,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "std 0.058 >= 0.25 x ref median std = 0.019 (pbr-guide R2)"
+      },
+      "texstats.albedo": {
+       "value": 1.23506,
+       "ref_p10": 0.651874,
+       "ref_p90": 1.47624,
+       "noise_floor": 1.13731,
+       "status": "PASS",
+       "why": "1.09x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rust_coarse_01",
+       "ratio": 1.086,
+       "nearest_ref": "rust_coarse_01"
+      },
+      "dists.albedo": {
+       "value": 0.273048,
+       "ref_p10": 0.111702,
+       "ref_p90": 0.234706,
+       "noise_floor": 0.18533,
+       "status": "PASS",
+       "why": "1.47x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref Rust006",
+       "ratio": 1.473,
+       "nearest_ref": "Rust006"
+      },
+      "swd.albedo": {
+       "value": 0.073966,
+       "ref_p10": 0.008768,
+       "ref_p90": 0.11459,
+       "noise_floor": 0.062377,
+       "status": "PASS",
+       "why": "1.19x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_03",
+       "ratio": 1.186,
+       "nearest_ref": "rusty_metal_03"
+      },
+      "texstats.normal": {
+       "value": 0.87008,
+       "ref_p10": 0.503997,
+       "ref_p90": 1.75348,
+       "noise_floor": 0.925422,
+       "status": "PASS",
+       "why": "0.94x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_02",
+       "ratio": 0.94,
+       "nearest_ref": "rusty_metal_02"
+      },
+      "dists.normal": {
+       "value": 0.172628,
+       "ref_p10": 0.032201,
+       "ref_p90": 0.224436,
+       "noise_floor": 0.135801,
+       "status": "PASS",
+       "why": "1.27x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_02",
+       "ratio": 1.271,
+       "nearest_ref": "rusty_metal_02"
+      },
+      "swd.normal": {
+       "value": 0.018523,
+       "ref_p10": 0.001026,
+       "ref_p90": 0.051998,
+       "noise_floor": 0.031334,
+       "status": "PASS",
+       "why": "0.59x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_03",
+       "ratio": 0.591,
+       "nearest_ref": "rusty_metal_03"
+      },
+      "texstats.roughness": {
+       "value": 1.07807,
+       "ref_p10": 0.652665,
+       "ref_p90": 1.57377,
+       "noise_floor": 1.13628,
+       "status": "PASS",
+       "why": "0.95x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref Rust006",
+       "ratio": 0.949,
+       "nearest_ref": "Rust006"
+      },
+      "swd.roughness": {
+       "value": 0.042707,
+       "ref_p10": 0.008092,
+       "ref_p90": 0.123596,
+       "noise_floor": 0.095858,
+       "status": "PASS",
+       "why": "0.45x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_03",
+       "ratio": 0.446,
+       "nearest_ref": "rusty_metal_03"
+      },
+      "roughness.hist_w1": {
+       "value": 0.035765,
+       "ref_p10": 0.003725,
+       "ref_p90": 0.057039,
+       "noise_floor": 0.036376,
+       "status": "PASS",
+       "why": "0.98x the scan-vs-scan floor D90 (PASS <= 1.5, WARN <= 3.0); nearest ref rusty_metal_03",
+       "ratio": 0.983,
+       "nearest_ref": "rusty_metal_03"
+      },
+      "normal.detail_share": {
+       "value": 0.223,
+       "ref_p10": null,
+       "ref_p90": null,
+       "noise_floor": null,
+       "status": "PASS",
+       "why": "shared detail normal (0.6 m 'stucco', weight 0.038) is 22% of the slope variance in band 256 c/m (inside the scan's own resolution): a generic layer should not dominate the scan's relief (code_matlib.md section 3; OURS)"
+      }
+     },
+     "status": "WARN"
+    }
+   ]
+  },
+  {
+   "material": "kit_cutout",
+   "tris": 6,
+   "area_m2": 0.0268,
+   "density": {
+    "uv_px_per_m": {
+     "p5": 3047.62,
+     "p10": 3047.62,
+     "p50": 3047.62,
+     "p95": 5192.38
+    },
+    "value": 3047.62,
+    "basis": "atlas px over UV0 (regions / lettering)"
+   },
+   "checks": {
+    "density.atlas": {
+     "value": 3047.6,
+     "ref_p10": null,
+     "ref_p90": null,
+     "noise_floor": null,
+     "status": "PASS",
+     "why": "atlas regions P10 3048 px/m (C23 floor 512, hero 1024; lettering wants >= 2000 for hero close-ups, materials skill)"
+    }
+   }
+  }
+ ],
+ "checks_flat": {
+  "surf_paint_clean[#9C4834].albedo.dielectric_range": "PASS",
+  "surf_paint_clean[#9C4834].albedo.dielectric_dark": "PASS",
+  "surf_paint_clean[#9C4834].albedo.class_band": "PASS",
+  "surf_paint_clean[#9C4834].metallic.binary": "PASS",
+  "surf_paint_clean[#9C4834].metallic.dielectric_class": "PASS",
+  "surf_paint_clean[#9C4834].density.albedo": "PASS",
+  "surf_paint_clean[#9C4834].density.normal": "PASS",
+  "surf_paint_clean[#9C4834].normal.unit_length": "PASS",
+  "surf_paint_clean[#9C4834].albedo.lum_cv": "PASS",
+  "surf_paint_clean[#9C4834].normal.band_1": "INFO",
+  "surf_paint_clean[#9C4834].normal.band_1024": "INFO",
+  "surf_paint_clean[#9C4834].normal.band_128": "PASS",
+  "surf_paint_clean[#9C4834].normal.band_16": "PASS",
+  "surf_paint_clean[#9C4834].normal.band_2": "INFO",
+  "surf_paint_clean[#9C4834].normal.band_2048": "INFO",
+  "surf_paint_clean[#9C4834].normal.band_256": "PASS",
+  "surf_paint_clean[#9C4834].normal.band_32": "PASS",
+  "surf_paint_clean[#9C4834].normal.band_4": "PASS",
+  "surf_paint_clean[#9C4834].normal.band_512": "WARN",
+  "surf_paint_clean[#9C4834].normal.band_64": "PASS",
+  "surf_paint_clean[#9C4834].normal.band_8": "PASS",
+  "surf_paint_clean[#9C4834].normal.total": "PASS",
+  "surf_paint_clean[#9C4834].roughness.p50": "PASS",
+  "surf_paint_clean[#9C4834].roughness.std": "PASS",
+  "surf_paint_clean[#9C4834].albedo.ref_p50": "PASS",
+  "surf_paint_clean[#9C4834].roughness.not_flat": "PASS",
+  "surf_paint_clean[#9C4834].texstats.albedo": "PASS",
+  "surf_paint_clean[#9C4834].dists.albedo": "PASS",
+  "surf_paint_clean[#9C4834].swd.albedo": "WARN",
+  "surf_paint_clean[#9C4834].texstats.normal": "PASS",
+  "surf_paint_clean[#9C4834].dists.normal": "PASS",
+  "surf_paint_clean[#9C4834].swd.normal": "PASS",
+  "surf_paint_clean[#9C4834].texstats.roughness": "PASS",
+  "surf_paint_clean[#9C4834].swd.roughness": "PASS",
+  "surf_paint_clean[#9C4834].roughness.hist_w1": "WARN",
+  "surf_paint_clean[#9C4834].normal.detail_share": "PASS",
+  "surf_paint_clean[#AD5D4B].albedo.dielectric_range": "PASS",
+  "surf_paint_clean[#AD5D4B].albedo.dielectric_dark": "PASS",
+  "surf_paint_clean[#AD5D4B].albedo.class_band": "PASS",
+  "surf_paint_clean[#AD5D4B].metallic.binary": "PASS",
+  "surf_paint_clean[#AD5D4B].metallic.dielectric_class": "PASS",
+  "surf_paint_clean[#AD5D4B].density.albedo": "PASS",
+  "surf_paint_clean[#AD5D4B].density.normal": "PASS",
+  "surf_paint_clean[#AD5D4B].normal.unit_length": "PASS",
+  "surf_paint_clean[#AD5D4B].albedo.lum_cv": "PASS",
+  "surf_paint_clean[#AD5D4B].normal.band_1": "INFO",
+  "surf_paint_clean[#AD5D4B].normal.band_1024": "INFO",
+  "surf_paint_clean[#AD5D4B].normal.band_128": "PASS",
+  "surf_paint_clean[#AD5D4B].normal.band_16": "PASS",
+  "surf_paint_clean[#AD5D4B].normal.band_2": "INFO",
+  "surf_paint_clean[#AD5D4B].normal.band_2048": "INFO",
+  "surf_paint_clean[#AD5D4B].normal.band_256": "PASS",
+  "surf_paint_clean[#AD5D4B].normal.band_32": "PASS",
+  "surf_paint_clean[#AD5D4B].normal.band_4": "PASS",
+  "surf_paint_clean[#AD5D4B].normal.band_512": "WARN",
+  "surf_paint_clean[#AD5D4B].normal.band_64": "PASS",
+  "surf_paint_clean[#AD5D4B].normal.band_8": "PASS",
+  "surf_paint_clean[#AD5D4B].normal.total": "PASS",
+  "surf_paint_clean[#AD5D4B].roughness.p50": "PASS",
+  "surf_paint_clean[#AD5D4B].roughness.std": "PASS",
+  "surf_paint_clean[#AD5D4B].albedo.ref_p50": "PASS",
+  "surf_paint_clean[#AD5D4B].roughness.not_flat": "PASS",
+  "surf_paint_clean[#AD5D4B].texstats.albedo": "PASS",
+  "surf_paint_clean[#AD5D4B].dists.albedo": "PASS",
+  "surf_paint_clean[#AD5D4B].swd.albedo": "WARN",
+  "surf_paint_clean[#AD5D4B].texstats.normal": "PASS",
+  "surf_paint_clean[#AD5D4B].dists.normal": "PASS",
+  "surf_paint_clean[#AD5D4B].swd.normal": "PASS",
+  "surf_paint_clean[#AD5D4B].texstats.roughness": "PASS",
+  "surf_paint_clean[#AD5D4B].swd.roughness": "PASS",
+  "surf_paint_clean[#AD5D4B].roughness.hist_w1": "WARN",
+  "surf_paint_clean[#AD5D4B].normal.detail_share": "PASS",
+  "surf_paint_clean_gloss[#A13F26].albedo.dielectric_range": "PASS",
+  "surf_paint_clean_gloss[#A13F26].albedo.dielectric_dark": "PASS",
+  "surf_paint_clean_gloss[#A13F26].albedo.class_band": "PASS",
+  "surf_paint_clean_gloss[#A13F26].metallic.binary": "PASS",
+  "surf_paint_clean_gloss[#A13F26].metallic.dielectric_class": "PASS",
+  "surf_paint_clean_gloss[#A13F26].density.albedo": "PASS",
+  "surf_paint_clean_gloss[#A13F26].density.normal": "PASS",
+  "surf_paint_clean_gloss[#A13F26].normal.unit_length": "PASS",
+  "surf_paint_clean_gloss[#A13F26].albedo.lum_cv": "PASS",
+  "surf_paint_clean_gloss[#A13F26].normal.band_1": "INFO",
+  "surf_paint_clean_gloss[#A13F26].normal.band_1024": "INFO",
+  "surf_paint_clean_gloss[#A13F26].normal.band_128": "PASS",
+  "surf_paint_clean_gloss[#A13F26].normal.band_16": "PASS",
+  "surf_paint_clean_gloss[#A13F26].normal.band_2": "INFO",
+  "surf_paint_clean_gloss[#A13F26].normal.band_2048": "INFO",
+  "surf_paint_clean_gloss[#A13F26].normal.band_256": "PASS",
+  "surf_paint_clean_gloss[#A13F26].normal.band_32": "PASS",
+  "surf_paint_clean_gloss[#A13F26].normal.band_4": "PASS",
+  "surf_paint_clean_gloss[#A13F26].normal.band_512": "WARN",
+  "surf_paint_clean_gloss[#A13F26].normal.band_64": "PASS",
+  "surf_paint_clean_gloss[#A13F26].normal.band_8": "PASS",
+  "surf_paint_clean_gloss[#A13F26].normal.total": "PASS",
+  "surf_paint_clean_gloss[#A13F26].roughness.p50": "PASS",
+  "surf_paint_clean_gloss[#A13F26].roughness.std": "PASS",
+  "surf_paint_clean_gloss[#A13F26].albedo.ref_p50": "PASS",
+  "surf_paint_clean_gloss[#A13F26].roughness.not_flat": "PASS",
+  "surf_paint_clean_gloss[#A13F26].texstats.albedo": "PASS",
+  "surf_paint_clean_gloss[#A13F26].dists.albedo": "WARN",
+  "surf_paint_clean_gloss[#A13F26].swd.albedo": "WARN",
+  "surf_paint_clean_gloss[#A13F26].texstats.normal": "PASS",
+  "surf_paint_clean_gloss[#A13F26].dists.normal": "PASS",
+  "surf_paint_clean_gloss[#A13F26].swd.normal": "PASS",
+  "surf_paint_clean_gloss[#A13F26].texstats.roughness": "PASS",
+  "surf_paint_clean_gloss[#A13F26].swd.roughness": "WARN",
+  "surf_paint_clean_gloss[#A13F26].roughness.hist_w1": "WARN",
+  "surf_paint_clean_gloss[#A13F26].normal.detail_share": "PASS",
+  "surf_paint_vehicle[#934230].albedo.dielectric_range": "PASS",
+  "surf_paint_vehicle[#934230].albedo.dielectric_dark": "WARN",
+  "surf_paint_vehicle[#934230].albedo.class_band": "PASS",
+  "surf_paint_vehicle[#934230].metallic.binary": "PASS",
+  "surf_paint_vehicle[#934230].metallic.dielectric_class": "PASS",
+  "surf_paint_vehicle[#934230].density.albedo": "PASS",
+  "surf_paint_vehicle[#934230].density.normal": "PASS",
+  "surf_paint_vehicle[#934230].normal.unit_length": "PASS",
+  "surf_paint_vehicle[#934230].albedo.lum_cv": "PASS",
+  "surf_paint_vehicle[#934230].normal.band_1": "INFO",
+  "surf_paint_vehicle[#934230].normal.band_1024": "INFO",
+  "surf_paint_vehicle[#934230].normal.band_128": "PASS",
+  "surf_paint_vehicle[#934230].normal.band_16": "PASS",
+  "surf_paint_vehicle[#934230].normal.band_2": "INFO",
+  "surf_paint_vehicle[#934230].normal.band_2048": "INFO",
+  "surf_paint_vehicle[#934230].normal.band_256": "PASS",
+  "surf_paint_vehicle[#934230].normal.band_32": "PASS",
+  "surf_paint_vehicle[#934230].normal.band_4": "PASS",
+  "surf_paint_vehicle[#934230].normal.band_512": "PASS",
+  "surf_paint_vehicle[#934230].normal.band_64": "PASS",
+  "surf_paint_vehicle[#934230].normal.band_8": "PASS",
+  "surf_paint_vehicle[#934230].normal.total": "PASS",
+  "surf_paint_vehicle[#934230].roughness.p50": "PASS",
+  "surf_paint_vehicle[#934230].roughness.std": "PASS",
+  "surf_paint_vehicle[#934230].albedo.ref_p50": "PASS",
+  "surf_paint_vehicle[#934230].roughness.not_flat": "PASS",
+  "surf_paint_vehicle[#934230].texstats.albedo": "PASS",
+  "surf_paint_vehicle[#934230].dists.albedo": "PASS",
+  "surf_paint_vehicle[#934230].swd.albedo": "WARN",
+  "surf_paint_vehicle[#934230].texstats.normal": "PASS",
+  "surf_paint_vehicle[#934230].dists.normal": "PASS",
+  "surf_paint_vehicle[#934230].swd.normal": "PASS",
+  "surf_paint_vehicle[#934230].texstats.roughness": "PASS",
+  "surf_paint_vehicle[#934230].swd.roughness": "PASS",
+  "surf_paint_vehicle[#934230].roughness.hist_w1": "PASS",
+  "surf_paint_vehicle[#934230].normal.detail_share": "PASS",
+  "surf_paint_vehicle[#AC5745].albedo.dielectric_range": "PASS",
+  "surf_paint_vehicle[#AC5745].albedo.dielectric_dark": "PASS",
+  "surf_paint_vehicle[#AC5745].albedo.class_band": "PASS",
+  "surf_paint_vehicle[#AC5745].metallic.binary": "PASS",
+  "surf_paint_vehicle[#AC5745].metallic.dielectric_class": "PASS",
+  "surf_paint_vehicle[#AC5745].density.albedo": "PASS",
+  "surf_paint_vehicle[#AC5745].density.normal": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.unit_length": "PASS",
+  "surf_paint_vehicle[#AC5745].albedo.lum_cv": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.band_1": "INFO",
+  "surf_paint_vehicle[#AC5745].normal.band_1024": "INFO",
+  "surf_paint_vehicle[#AC5745].normal.band_128": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.band_16": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.band_2": "INFO",
+  "surf_paint_vehicle[#AC5745].normal.band_2048": "INFO",
+  "surf_paint_vehicle[#AC5745].normal.band_256": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.band_32": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.band_4": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.band_512": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.band_64": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.band_8": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.total": "PASS",
+  "surf_paint_vehicle[#AC5745].roughness.p50": "PASS",
+  "surf_paint_vehicle[#AC5745].roughness.std": "PASS",
+  "surf_paint_vehicle[#AC5745].albedo.ref_p50": "PASS",
+  "surf_paint_vehicle[#AC5745].roughness.not_flat": "PASS",
+  "surf_paint_vehicle[#AC5745].texstats.albedo": "PASS",
+  "surf_paint_vehicle[#AC5745].dists.albedo": "PASS",
+  "surf_paint_vehicle[#AC5745].swd.albedo": "WARN",
+  "surf_paint_vehicle[#AC5745].texstats.normal": "PASS",
+  "surf_paint_vehicle[#AC5745].dists.normal": "PASS",
+  "surf_paint_vehicle[#AC5745].swd.normal": "PASS",
+  "surf_paint_vehicle[#AC5745].texstats.roughness": "PASS",
+  "surf_paint_vehicle[#AC5745].swd.roughness": "PASS",
+  "surf_paint_vehicle[#AC5745].roughness.hist_w1": "PASS",
+  "surf_paint_vehicle[#AC5745].normal.detail_share": "PASS",
+  "surf_rust_metal[#C3BBB7].albedo.dielectric_range": "PASS",
+  "surf_rust_metal[#C3BBB7].albedo.dielectric_dark": "WARN",
+  "surf_rust_metal[#C3BBB7].albedo.class_band": "PASS",
+  "surf_rust_metal[#C3BBB7].metallic.binary": "PASS",
+  "surf_rust_metal[#C3BBB7].metallic.dielectric_class": "PASS",
+  "surf_rust_metal[#C3BBB7].density.albedo": "WARN",
+  "surf_rust_metal[#C3BBB7].density.normal": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.unit_length": "PASS",
+  "surf_rust_metal[#C3BBB7].albedo.lum_cv": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.band_1": "INFO",
+  "surf_rust_metal[#C3BBB7].normal.band_1024": "INFO",
+  "surf_rust_metal[#C3BBB7].normal.band_128": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.band_16": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.band_2": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.band_2048": "INFO",
+  "surf_rust_metal[#C3BBB7].normal.band_256": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.band_32": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.band_4": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.band_512": "INFO",
+  "surf_rust_metal[#C3BBB7].normal.band_64": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.band_8": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.total": "PASS",
+  "surf_rust_metal[#C3BBB7].roughness.p50": "PASS",
+  "surf_rust_metal[#C3BBB7].roughness.std": "PASS",
+  "surf_rust_metal[#C3BBB7].albedo.ref_p50": "PASS",
+  "surf_rust_metal[#C3BBB7].roughness.not_flat": "PASS",
+  "surf_rust_metal[#C3BBB7].texstats.albedo": "PASS",
+  "surf_rust_metal[#C3BBB7].dists.albedo": "PASS",
+  "surf_rust_metal[#C3BBB7].swd.albedo": "PASS",
+  "surf_rust_metal[#C3BBB7].texstats.normal": "PASS",
+  "surf_rust_metal[#C3BBB7].dists.normal": "PASS",
+  "surf_rust_metal[#C3BBB7].swd.normal": "PASS",
+  "surf_rust_metal[#C3BBB7].texstats.roughness": "PASS",
+  "surf_rust_metal[#C3BBB7].swd.roughness": "PASS",
+  "surf_rust_metal[#C3BBB7].roughness.hist_w1": "PASS",
+  "surf_rust_metal[#C3BBB7].normal.detail_share": "PASS",
+  "surf_rust_metal[#FFFFFF].albedo.dielectric_range": "PASS",
+  "surf_rust_metal[#FFFFFF].albedo.dielectric_dark": "PASS",
+  "surf_rust_metal[#FFFFFF].albedo.class_band": "PASS",
+  "surf_rust_metal[#FFFFFF].metallic.binary": "PASS",
+  "surf_rust_metal[#FFFFFF].metallic.dielectric_class": "PASS",
+  "surf_rust_metal[#FFFFFF].density.albedo": "WARN",
+  "surf_rust_metal[#FFFFFF].density.normal": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.unit_length": "PASS",
+  "surf_rust_metal[#FFFFFF].albedo.lum_cv": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.band_1": "INFO",
+  "surf_rust_metal[#FFFFFF].normal.band_1024": "INFO",
+  "surf_rust_metal[#FFFFFF].normal.band_128": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.band_16": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.band_2": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.band_2048": "INFO",
+  "surf_rust_metal[#FFFFFF].normal.band_256": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.band_32": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.band_4": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.band_512": "INFO",
+  "surf_rust_metal[#FFFFFF].normal.band_64": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.band_8": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.total": "PASS",
+  "surf_rust_metal[#FFFFFF].roughness.p50": "PASS",
+  "surf_rust_metal[#FFFFFF].roughness.std": "PASS",
+  "surf_rust_metal[#FFFFFF].albedo.ref_p50": "PASS",
+  "surf_rust_metal[#FFFFFF].roughness.not_flat": "PASS",
+  "surf_rust_metal[#FFFFFF].texstats.albedo": "PASS",
+  "surf_rust_metal[#FFFFFF].dists.albedo": "PASS",
+  "surf_rust_metal[#FFFFFF].swd.albedo": "PASS",
+  "surf_rust_metal[#FFFFFF].texstats.normal": "PASS",
+  "surf_rust_metal[#FFFFFF].dists.normal": "PASS",
+  "surf_rust_metal[#FFFFFF].swd.normal": "PASS",
+  "surf_rust_metal[#FFFFFF].texstats.roughness": "PASS",
+  "surf_rust_metal[#FFFFFF].swd.roughness": "PASS",
+  "surf_rust_metal[#FFFFFF].roughness.hist_w1": "PASS",
+  "surf_rust_metal[#FFFFFF].normal.detail_share": "PASS"
+ },
+ "dists_backend": "vgg16",
+ "masks": {
+  "png": "godot/assets/gen/props/hydrant_masks.png",
+  "px": [
+   1024,
+   1024
+  ],
+  "texel_mm": 1.3,
+  "uv2_coverage": 0.4998,
+  "json_coverage": 0.499,
+  "edge_width_m_param": 0.015,
+  "coverage": {
+   "edge_core": 0.124418,
+   "edge_any": 0.243681,
+   "cavity": 0.288747,
+   "occluded_ao_lt_0.5": 0.227154,
+   "streak": 0.412075
+  },
+  "edge_core_width_px": 6.43198,
+  "edge_core_width_mm": 8.36158,
+  "edge_any_width_px": 12.3633,
+  "edge_any_width_mm": 16.0723,
+  "edge_core_texels_across": 6.43198,
+  "checks": {
+   "wear.edge_width_mm": {
+    "value": 8.36,
+    "ref_p10": 1.847,
+    "ref_p90": 10.528,
+    "noise_floor": null,
+    "status": "PASS",
+    "why": "mask convex-edge core band 8.4 mm vs worn-patch widths on the worn reference 1.8-10.5 mm (different quantities: band = where chips may go; WARN only)"
+   },
+   "wear.edge_resolved": {
+    "value": 6.43198,
+    "ref_p10": null,
+    "ref_p90": null,
+    "noise_floor": null,
+    "status": "PASS",
+    "why": "core edge band >= 3 mask texels across (else under-resolved, code_matlib.md section 4; OURS)"
+   },
+   "wear.edge_coverage": {
+    "value": 0.1244,
+    "ref_p10": 0.0432,
+    "ref_p90": 0.1727,
+    "noise_floor": null,
+    "status": "PASS",
+    "why": "edge-core coverage 12.4% of UV2 vs worn coverage 8.6% on the reference (within x2; WARN only, OURS)"
+   }
+  }
+ },
+ "summary": {
+  "status": "WARN",
+  "counts": {
+   "PASS": 208,
+   "INFO": 28,
+   "WARN": 17
+  },
+  "seconds": 42.9
+ }
+}

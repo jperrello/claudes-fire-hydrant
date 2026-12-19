@@ -1,0 +1,5614 @@
+{
+ "_doc": "C23 J1 reference materials (lane refs). Maps: albedo sRGB, normal OpenGL, others linear. tile_m = physical tile width in metres (tile_m_estimated: see tile_m_method).",
+ "categories": {
+  "asphalt": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "Asphalt015",
+     "dir": "asphalt/Asphalt015",
+     "source": "ambientcg",
+     "tile_m": 2.35,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18364010
+    },
+    {
+     "id": "Asphalt020L",
+     "dir": "asphalt/Asphalt020L",
+     "source": "ambientcg",
+     "tile_m": 4.6,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 26379313
+    },
+    {
+     "id": "Asphalt023S",
+     "dir": "asphalt/Asphalt023S",
+     "source": "ambientcg",
+     "tile_m": 1.25,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 22792023
+    },
+    {
+     "id": "Asphalt030",
+     "dir": "asphalt/Asphalt030",
+     "source": "ambientcg",
+     "tile_m": 2.2,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 26249092
+    },
+    {
+     "id": "Asphalt032",
+     "dir": "asphalt/Asphalt032",
+     "source": "ambientcg",
+     "tile_m": 2.35,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19921711
+    },
+    {
+     "id": "Asphalt033",
+     "dir": "asphalt/Asphalt033",
+     "source": "ambientcg",
+     "tile_m": 2.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24481485
+    },
+    {
+     "id": "asphalt_01",
+     "dir": "asphalt/asphalt_01",
+     "source": "polyhaven",
+     "tile_m": 2.0799994468688965,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16930748
+    },
+    {
+     "id": "asphalt_02",
+     "dir": "asphalt/asphalt_02",
+     "source": "polyhaven",
+     "tile_m": 3.000000238418579,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15679880
+    },
+    {
+     "id": "asphalt_04",
+     "dir": "asphalt/asphalt_04",
+     "source": "polyhaven",
+     "tile_m": 4.039999961853027,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16050180
+    },
+    {
+     "id": "asphalt_06",
+     "dir": "asphalt/asphalt_06",
+     "source": "polyhaven",
+     "tile_m": 3.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13515836
+    },
+    {
+     "id": "asphalt_floor",
+     "dir": "asphalt/asphalt_floor",
+     "source": "polyhaven",
+     "tile_m": 2.3499999046325684,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19907060
+    },
+    {
+     "id": "clean_asphalt",
+     "dir": "asphalt/clean_asphalt",
+     "source": "polyhaven",
+     "tile_m": 2.0999999046325684,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16310631
+    }
+   ],
+   "n": 12
+  },
+  "asphalt_wet": {
+   "cls": "dielectric",
+   "note": "j1-closeout: wet asphalt (ambientCG Asphalt024C / 025B / 025C, the only CC0 wet-asphalt sets): < 6 refs, distribution checks INFO",
+   "refs": [
+    {
+     "id": "Asphalt024C",
+     "dir": "asphalt_wet/Asphalt024C",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21920050
+    },
+    {
+     "id": "Asphalt025C",
+     "dir": "asphalt_wet/Asphalt025C",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21588630
+    }
+   ],
+   "n": 2
+  },
+  "bare_metal": {
+   "cls": "metal",
+   "note": "",
+   "refs": [
+    {
+     "id": "cgbc_brushed_metal_tiles_004",
+     "dir": "bare_metal/cgbc_brushed_metal_tiles_004",
+     "source": "matsynth",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 5695820
+    },
+    {
+     "id": "Metal014",
+     "dir": "bare_metal/Metal014",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17447819
+    },
+    {
+     "id": "Metal037",
+     "dir": "bare_metal/Metal037",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10729194
+    },
+    {
+     "id": "Metal038",
+     "dir": "bare_metal/Metal038",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10957207
+    },
+    {
+     "id": "Metal039",
+     "dir": "bare_metal/Metal039",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16986866
+    },
+    {
+     "id": "Metal041A",
+     "dir": "bare_metal/Metal041A",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8773788
+    },
+    {
+     "id": "Metal050A",
+     "dir": "bare_metal/Metal050A",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 4265915
+    },
+    {
+     "id": "Metal052C",
+     "dir": "bare_metal/Metal052C",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11011502
+    },
+    {
+     "id": "Metal053C",
+     "dir": "bare_metal/Metal053C",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13862059
+    },
+    {
+     "id": "Metal056C",
+     "dir": "bare_metal/Metal056C",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15989285
+    },
+    {
+     "id": "tc_metal_063",
+     "dir": "bare_metal/tc_metal_063",
+     "source": "matsynth",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14446228
+    },
+    {
+     "id": "tc_metal_067",
+     "dir": "bare_metal/tc_metal_067",
+     "source": "matsynth",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 5102232
+    }
+   ],
+   "n": 12
+  },
+  "bark": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "Bark005",
+     "dir": "bark/Bark005",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7788981
+    },
+    {
+     "id": "Bark007",
+     "dir": "bark/Bark007",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21282122
+    },
+    {
+     "id": "Bark008",
+     "dir": "bark/Bark008",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9786006
+    },
+    {
+     "id": "Bark012",
+     "dir": "bark/Bark012",
+     "source": "ambientcg",
+     "tile_m": 1.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 22726065
+    },
+    {
+     "id": "Bark014",
+     "dir": "bark/Bark014",
+     "source": "ambientcg",
+     "tile_m": 1.2,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20920095
+    },
+    {
+     "id": "Bark016",
+     "dir": "bark/Bark016",
+     "source": "ambientcg",
+     "tile_m": 0.8,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20993790
+    },
+    {
+     "id": "bark_brown_01",
+     "dir": "bark/bark_brown_01",
+     "source": "polyhaven",
+     "tile_m": 0.9999990463256836,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12389840
+    },
+    {
+     "id": "bark_brown_02",
+     "dir": "bark/bark_brown_02",
+     "source": "polyhaven",
+     "tile_m": 0.9999990463256836,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11409514
+    },
+    {
+     "id": "bark_willow",
+     "dir": "bark/bark_willow",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16725332
+    },
+    {
+     "id": "bark_willow_02",
+     "dir": "bark/bark_willow_02",
+     "source": "polyhaven",
+     "tile_m": 2.1500000953674316,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18478325
+    },
+    {
+     "id": "pine_bark",
+     "dir": "bark/pine_bark",
+     "source": "polyhaven",
+     "tile_m": 1.9999996423721313,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15443144
+    },
+    {
+     "id": "tree_bark_03",
+     "dir": "bark/tree_bark_03",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12752891
+    }
+   ],
+   "n": 12
+  },
+  "bone": {
+   "cls": "dielectric",
+   "note": "few scans: ambientCG Ivory + MatSynth bone rows",
+   "refs": [
+    {
+     "id": "Ivory001A",
+     "dir": "bone/Ivory001A",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 4953180
+    },
+    {
+     "id": "Ivory002A",
+     "dir": "bone/Ivory002A",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 4778352
+    }
+   ],
+   "n": 2
+  },
+  "brick": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "brick_4",
+     "dir": "brick/brick_4",
+     "source": "polyhaven",
+     "tile_m": 0.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7680646
+    },
+    {
+     "id": "brick_wall_001",
+     "dir": "brick/brick_wall_001",
+     "source": "polyhaven",
+     "tile_m": 3.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 6596139
+    },
+    {
+     "id": "Bricks038",
+     "dir": "brick/Bricks038",
+     "source": "ambientcg",
+     "tile_m": 1.1,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18650365
+    },
+    {
+     "id": "Bricks051",
+     "dir": "brick/Bricks051",
+     "source": "ambientcg",
+     "tile_m": 1.25,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17454945
+    },
+    {
+     "id": "Bricks074",
+     "dir": "brick/Bricks074",
+     "source": "ambientcg",
+     "tile_m": 3.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20475401
+    },
+    {
+     "id": "Bricks075A",
+     "dir": "brick/Bricks075A",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10997204
+    },
+    {
+     "id": "Bricks085",
+     "dir": "brick/Bricks085",
+     "source": "ambientcg",
+     "tile_m": 2.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9544266
+    },
+    {
+     "id": "Bricks094",
+     "dir": "brick/Bricks094",
+     "source": "ambientcg",
+     "tile_m": 1.8,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10430276
+    },
+    {
+     "id": "castle_brick_02_red",
+     "dir": "brick/castle_brick_02_red",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12213113
+    },
+    {
+     "id": "red_brick",
+     "dir": "brick/red_brick",
+     "source": "polyhaven",
+     "tile_m": 1.399999976158142,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13352070
+    },
+    {
+     "id": "red_brick_03",
+     "dir": "brick/red_brick_03",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11855742
+    },
+    {
+     "id": "red_bricks_04",
+     "dir": "brick/red_bricks_04",
+     "source": "polyhaven",
+     "tile_m": 2.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 6080858
+    }
+   ],
+   "n": 12
+  },
+  "cardboard": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "Cardboard001",
+     "dir": "cardboard/Cardboard001",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16387445
+    },
+    {
+     "id": "Cardboard002",
+     "dir": "cardboard/Cardboard002",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15880472
+    },
+    {
+     "id": "Cardboard004",
+     "dir": "cardboard/Cardboard004",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15911154
+    },
+    {
+     "id": "decrepit_wallpaper",
+     "dir": "cardboard/decrepit_wallpaper",
+     "source": "polyhaven",
+     "tile_m": 2.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11210941
+    },
+    {
+     "id": "Paper001",
+     "dir": "cardboard/Paper001",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9985172
+    },
+    {
+     "id": "Paper003",
+     "dir": "cardboard/Paper003",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 3886586
+    },
+    {
+     "id": "Paper004",
+     "dir": "cardboard/Paper004",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19755715
+    },
+    {
+     "id": "Paper005",
+     "dir": "cardboard/Paper005",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11837025
+    },
+    {
+     "id": "Paper006",
+     "dir": "cardboard/Paper006",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13598668
+    },
+    {
+     "id": "tc_paper_002",
+     "dir": "cardboard/tc_paper_002",
+     "source": "matsynth",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8504122
+    },
+    {
+     "id": "tc_paper_023",
+     "dir": "cardboard/tc_paper_023",
+     "source": "matsynth",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10629322
+    },
+    {
+     "id": "tc_paper_027",
+     "dir": "cardboard/tc_paper_027",
+     "source": "matsynth",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13718653
+    }
+   ],
+   "n": 12
+  },
+  "charred": {
+   "cls": "dielectric",
+   "note": "no charred-wood scan in Poly Haven / ambientCG; burned ground + MatSynth burnt rows",
+   "refs": [
+    {
+     "id": "burned_ground_01",
+     "dir": "charred/burned_ground_01",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11576161
+    }
+   ],
+   "n": 1
+  },
+  "cliff_rock": {
+   "cls": "dielectric",
+   "note": "j1-closeout: rock walls / cliff faces / quarry walls (Poly Haven Rock & Cliffs faces + ambientCG photogrammetry cliffs), not riverbed / flat rock or ground: our rock / rock_strata are canyon walls",
+   "refs": [
+    {
+     "id": "cliff_side",
+     "dir": "cliff_rock/cliff_side",
+     "source": "polyhaven",
+     "tile_m": 1.8300000429153442,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11677059
+    },
+    {
+     "id": "Rock022",
+     "dir": "cliff_rock/Rock022",
+     "source": "ambientcg",
+     "tile_m": 1.775,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16527779
+    },
+    {
+     "id": "Rock026",
+     "dir": "cliff_rock/Rock026",
+     "source": "ambientcg",
+     "tile_m": 1.775,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14657429
+    },
+    {
+     "id": "Rock044",
+     "dir": "cliff_rock/Rock044",
+     "source": "ambientcg",
+     "tile_m": 1.15,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19949917
+    },
+    {
+     "id": "Rock045",
+     "dir": "cliff_rock/Rock045",
+     "source": "ambientcg",
+     "tile_m": 2.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21630049
+    },
+    {
+     "id": "Rock050",
+     "dir": "cliff_rock/Rock050",
+     "source": "ambientcg",
+     "tile_m": 1.775,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20957872
+    },
+    {
+     "id": "Rock051",
+     "dir": "cliff_rock/Rock051",
+     "source": "ambientcg",
+     "tile_m": 1.775,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20400254
+    },
+    {
+     "id": "rock_06",
+     "dir": "cliff_rock/rock_06",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9181114
+    },
+    {
+     "id": "rock_boulder_cracked",
+     "dir": "cliff_rock/rock_boulder_cracked",
+     "source": "polyhaven",
+     "tile_m": 1.3899999856948853,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13394987
+    },
+    {
+     "id": "rock_face",
+     "dir": "cliff_rock/rock_face",
+     "source": "polyhaven",
+     "tile_m": 2.380000114440918,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11729559
+    },
+    {
+     "id": "rock_face_03",
+     "dir": "cliff_rock/rock_face_03",
+     "source": "polyhaven",
+     "tile_m": 2.6999995708465576,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15767556
+    },
+    {
+     "id": "seaside_rock",
+     "dir": "cliff_rock/seaside_rock",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14737637
+    }
+   ],
+   "n": 12
+  },
+  "concrete": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "Concrete038",
+     "dir": "concrete/Concrete038",
+     "source": "ambientcg",
+     "tile_m": 0.6,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19661231
+    },
+    {
+     "id": "Concrete039",
+     "dir": "concrete/Concrete039",
+     "source": "ambientcg",
+     "tile_m": 1.9,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19442267
+    },
+    {
+     "id": "Concrete040",
+     "dir": "concrete/Concrete040",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 23631592
+    },
+    {
+     "id": "Concrete045",
+     "dir": "concrete/Concrete045",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13079840
+    },
+    {
+     "id": "Concrete046",
+     "dir": "concrete/Concrete046",
+     "source": "ambientcg",
+     "tile_m": 2.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16077202
+    },
+    {
+     "id": "Concrete049",
+     "dir": "concrete/Concrete049",
+     "source": "ambientcg",
+     "tile_m": 1.1,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 25497749
+    },
+    {
+     "id": "concrete_floor_02",
+     "dir": "concrete/concrete_floor_02",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9516652
+    },
+    {
+     "id": "concrete_floor_worn_001",
+     "dir": "concrete/concrete_floor_worn_001",
+     "source": "polyhaven",
+     "tile_m": 3.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 5073187
+    },
+    {
+     "id": "concrete_wall_007",
+     "dir": "concrete/concrete_wall_007",
+     "source": "polyhaven",
+     "tile_m": 2.1599998474121094,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12449952
+    },
+    {
+     "id": "dirty_concrete",
+     "dir": "concrete/dirty_concrete",
+     "source": "polyhaven",
+     "tile_m": 3.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8888872
+    },
+    {
+     "id": "garage_floor",
+     "dir": "concrete/garage_floor",
+     "source": "polyhaven",
+     "tile_m": 1.8864402770996094,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13139748
+    },
+    {
+     "id": "rough_concrete",
+     "dir": "concrete/rough_concrete",
+     "source": "polyhaven",
+     "tile_m": 1.2300000190734863,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18427791
+    }
+   ],
+   "n": 12
+  },
+  "corrugated_metal": {
+   "cls": "metal",
+   "note": "galvanised / painted corrugated sheet; cls metal (bare zinc) but several refs are painted",
+   "refs": [
+    {
+     "id": "box_profile_metal_sheet",
+     "dir": "corrugated_metal/box_profile_metal_sheet",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8443086
+    },
+    {
+     "id": "corrugated_iron",
+     "dir": "corrugated_metal/corrugated_iron",
+     "source": "polyhaven",
+     "tile_m": 1.1200000047683716,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10149897
+    },
+    {
+     "id": "corrugated_iron_02",
+     "dir": "corrugated_metal/corrugated_iron_02",
+     "source": "polyhaven",
+     "tile_m": 2.700000047683716,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10658932
+    },
+    {
+     "id": "corrugated_iron_03",
+     "dir": "corrugated_metal/corrugated_iron_03",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7504110
+    },
+    {
+     "id": "CorrugatedSteel001",
+     "dir": "corrugated_metal/CorrugatedSteel001",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11198670
+    },
+    {
+     "id": "CorrugatedSteel002",
+     "dir": "corrugated_metal/CorrugatedSteel002",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12293282
+    },
+    {
+     "id": "CorrugatedSteel003",
+     "dir": "corrugated_metal/CorrugatedSteel003",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18788456
+    },
+    {
+     "id": "CorrugatedSteel004",
+     "dir": "corrugated_metal/CorrugatedSteel004",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10923776
+    },
+    {
+     "id": "CorrugatedSteel007A",
+     "dir": "corrugated_metal/CorrugatedSteel007A",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9681723
+    },
+    {
+     "id": "CorrugatedSteel009",
+     "dir": "corrugated_metal/CorrugatedSteel009",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 6744047
+    },
+    {
+     "id": "factory_wall",
+     "dir": "corrugated_metal/factory_wall",
+     "source": "polyhaven",
+     "tile_m": 3.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 6252602
+    },
+    {
+     "id": "worn_shutter",
+     "dir": "corrugated_metal/worn_shutter",
+     "source": "polyhaven",
+     "tile_m": 1.3700000047683716,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9671851
+    }
+   ],
+   "n": 12
+  },
+  "diamond_plate": {
+   "cls": "metal",
+   "note": "j1-closeout: diamond / tread plate only (walkway grates and plain plates dropped)",
+   "refs": [
+    {
+     "id": "DiamondPlate001",
+     "dir": "diamond_plate/DiamondPlate001",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16901266
+    },
+    {
+     "id": "DiamondPlate002",
+     "dir": "diamond_plate/DiamondPlate002",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17768850
+    },
+    {
+     "id": "DiamondPlate003",
+     "dir": "diamond_plate/DiamondPlate003",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18311976
+    },
+    {
+     "id": "DiamondPlate004",
+     "dir": "diamond_plate/DiamondPlate004",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19458771
+    },
+    {
+     "id": "DiamondPlate005C",
+     "dir": "diamond_plate/DiamondPlate005C",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16600019
+    },
+    {
+     "id": "DiamondPlate006C",
+     "dir": "diamond_plate/DiamondPlate006C",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19504081
+    },
+    {
+     "id": "DiamondPlate007D",
+     "dir": "diamond_plate/DiamondPlate007D",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18088269
+    },
+    {
+     "id": "DiamondPlate009",
+     "dir": "diamond_plate/DiamondPlate009",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 22691154
+    },
+    {
+     "id": "metal_plate",
+     "dir": "diamond_plate/metal_plate",
+     "source": "polyhaven",
+     "tile_m": 0.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15093729
+    }
+   ],
+   "n": 9
+  },
+  "fabric": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "book_pattern",
+     "dir": "fabric/book_pattern",
+     "source": "polyhaven",
+     "tile_m": 0.2999999523162842,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14802677
+    },
+    {
+     "id": "Fabric045",
+     "dir": "fabric/Fabric045",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20051946
+    },
+    {
+     "id": "Fabric077",
+     "dir": "fabric/Fabric077",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21437270
+    },
+    {
+     "id": "Fabric078",
+     "dir": "fabric/Fabric078",
+     "source": "ambientcg",
+     "tile_m": 0.6,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24597679
+    },
+    {
+     "id": "Fabric079",
+     "dir": "fabric/Fabric079",
+     "source": "ambientcg",
+     "tile_m": 0.2,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17188089
+    },
+    {
+     "id": "Fabric084",
+     "dir": "fabric/Fabric084",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20834066
+    },
+    {
+     "id": "Fabric085",
+     "dir": "fabric/Fabric085",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21952202
+    },
+    {
+     "id": "hessian_230",
+     "dir": "fabric/hessian_230",
+     "source": "polyhaven",
+     "tile_m": 0.2687538661074732,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19526388
+    },
+    {
+     "id": "hessian_380",
+     "dir": "fabric/hessian_380",
+     "source": "polyhaven",
+     "tile_m": 0.2738657700451184,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19148530
+    },
+    {
+     "id": "poly_wool_herringbone",
+     "dir": "fabric/poly_wool_herringbone",
+     "source": "polyhaven",
+     "tile_m": 0.2700788548673393,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21826624
+    },
+    {
+     "id": "rough_linen",
+     "dir": "fabric/rough_linen",
+     "source": "polyhaven",
+     "tile_m": 0.2707081392676629,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20907523
+    },
+    {
+     "id": "waffle_pique_cotton",
+     "dir": "fabric/waffle_pique_cotton",
+     "source": "polyhaven",
+     "tile_m": 0.280787176718274,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17574446
+    }
+   ],
+   "n": 12
+  },
+  "fabric_quilted": {
+   "cls": "dielectric",
+   "note": "j1-closeout: quilted / padded fabric (MatSynth CC0 quilted coverlets, padded jackets, padded upholstery); Poly Haven and ambientCG have no quilted scan",
+   "refs": [
+    {
+     "id": "cgbc_quilt_001",
+     "dir": "fabric_quilted/cgbc_quilt_001",
+     "source": "matsynth",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13466702
+    },
+    {
+     "id": "st_padded_leather_001",
+     "dir": "fabric_quilted/st_padded_leather_001",
+     "source": "matsynth",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16197033
+    },
+    {
+     "id": "st_padded_leather_002",
+     "dir": "fabric_quilted/st_padded_leather_002",
+     "source": "matsynth",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10154529
+    },
+    {
+     "id": "st_padded_leather_004",
+     "dir": "fabric_quilted/st_padded_leather_004",
+     "source": "matsynth",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 4980607
+    },
+    {
+     "id": "tc_fabric_020",
+     "dir": "fabric_quilted/tc_fabric_020",
+     "source": "matsynth",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19070550
+    },
+    {
+     "id": "tc_fabric_021",
+     "dir": "fabric_quilted/tc_fabric_021",
+     "source": "matsynth",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14816288
+    },
+    {
+     "id": "tc_fabrics_080",
+     "dir": "fabric_quilted/tc_fabrics_080",
+     "source": "matsynth",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17727167
+    }
+   ],
+   "n": 7
+  },
+  "glass": {
+   "cls": "dielectric",
+   "note": "no scanned glass exists (glass is not capturable as an opaque SVBRDF). References = scanned grime / smudge / fingerprint overlays (ambientCG Smear, Fingerprints, SurfaceImperfections): compare the library glass grime mask, roughness and normal bands with them, not albedo",
+   "refs": [
+    {
+     "id": "Fingerprints006",
+     "dir": "glass/Fingerprints006",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 6644693
+    },
+    {
+     "id": "Fingerprints007",
+     "dir": "glass/Fingerprints007",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7642729
+    },
+    {
+     "id": "Fingerprints008",
+     "dir": "glass/Fingerprints008",
+     "source": "ambientcg",
+     "tile_m": 0.75,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8382313
+    },
+    {
+     "id": "Fingerprints009",
+     "dir": "glass/Fingerprints009",
+     "source": "ambientcg",
+     "tile_m": 0.15,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8395767
+    },
+    {
+     "id": "Smear001",
+     "dir": "glass/Smear001",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 4943093
+    },
+    {
+     "id": "Smear002",
+     "dir": "glass/Smear002",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8973994
+    },
+    {
+     "id": "Smear003",
+     "dir": "glass/Smear003",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10152912
+    },
+    {
+     "id": "Smear004",
+     "dir": "glass/Smear004",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9618982
+    },
+    {
+     "id": "Smear005",
+     "dir": "glass/Smear005",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "normal"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 2502103
+    },
+    {
+     "id": "Smear006",
+     "dir": "glass/Smear006",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "normal"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11215038
+    },
+    {
+     "id": "Smear007",
+     "dir": "glass/Smear007",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "normal"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13971414
+    },
+    {
+     "id": "Smear008",
+     "dir": "glass/Smear008",
+     "source": "ambientcg",
+     "tile_m": 0.2,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14108769
+    }
+   ],
+   "n": 12
+  },
+  "gravel": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "clean_pebbles",
+     "dir": "gravel/clean_pebbles",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16800963
+    },
+    {
+     "id": "floor_pebbles_01",
+     "dir": "gravel/floor_pebbles_01",
+     "source": "polyhaven",
+     "tile_m": 3.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10937008
+    },
+    {
+     "id": "ganges_river_pebbles",
+     "dir": "gravel/ganges_river_pebbles",
+     "source": "polyhaven",
+     "tile_m": 2.1599998474121094,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14869481
+    },
+    {
+     "id": "Gravel030",
+     "dir": "gravel/Gravel030",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 25381190
+    },
+    {
+     "id": "Gravel031",
+     "dir": "gravel/Gravel031",
+     "source": "ambientcg",
+     "tile_m": 2.8,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 26525076
+    },
+    {
+     "id": "Gravel033",
+     "dir": "gravel/Gravel033",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24372218
+    },
+    {
+     "id": "Gravel035",
+     "dir": "gravel/Gravel035",
+     "source": "ambientcg",
+     "tile_m": 1.9,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24410471
+    },
+    {
+     "id": "Gravel038",
+     "dir": "gravel/Gravel038",
+     "source": "ambientcg",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24839216
+    },
+    {
+     "id": "Gravel039",
+     "dir": "gravel/Gravel039",
+     "source": "ambientcg",
+     "tile_m": 2.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 22622069
+    },
+    {
+     "id": "gravelly_sand",
+     "dir": "gravel/gravelly_sand",
+     "source": "polyhaven",
+     "tile_m": 2.4800000190734863,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18524407
+    },
+    {
+     "id": "red_laterite_soil_stones",
+     "dir": "gravel/red_laterite_soil_stones",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19975905
+    },
+    {
+     "id": "sandy_gravel_02",
+     "dir": "gravel/sandy_gravel_02",
+     "source": "polyhaven",
+     "tile_m": 2.5299999713897705,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18010078
+    }
+   ],
+   "n": 12
+  },
+  "ground": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "brown_mud",
+     "dir": "ground/brown_mud",
+     "source": "polyhaven",
+     "tile_m": 1.299996018409729,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10603933
+    },
+    {
+     "id": "brown_mud_02",
+     "dir": "ground/brown_mud_02",
+     "source": "polyhaven",
+     "tile_m": 1.299996018409729,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12251167
+    },
+    {
+     "id": "brown_mud_03",
+     "dir": "ground/brown_mud_03",
+     "source": "polyhaven",
+     "tile_m": 1.299996018409729,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10816038
+    },
+    {
+     "id": "brown_mud_dry",
+     "dir": "ground/brown_mud_dry",
+     "source": "polyhaven",
+     "tile_m": 1.299996018409729,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14807526
+    },
+    {
+     "id": "brown_mud_rocks_01",
+     "dir": "ground/brown_mud_rocks_01",
+     "source": "polyhaven",
+     "tile_m": 1.299996018409729,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14454619
+    },
+    {
+     "id": "Ground048",
+     "dir": "ground/Ground048",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 27104639
+    },
+    {
+     "id": "Ground054",
+     "dir": "ground/Ground054",
+     "source": "ambientcg",
+     "tile_m": 3.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 22398714
+    },
+    {
+     "id": "Ground055S",
+     "dir": "ground/Ground055S",
+     "source": "ambientcg",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17486260
+    },
+    {
+     "id": "Ground062S",
+     "dir": "ground/Ground062S",
+     "source": "ambientcg",
+     "tile_m": 1.6,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24179918
+    },
+    {
+     "id": "Ground071",
+     "dir": "ground/Ground071",
+     "source": "ambientcg",
+     "tile_m": 1.75,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24018513
+    },
+    {
+     "id": "Ground111",
+     "dir": "ground/Ground111",
+     "source": "ambientcg",
+     "tile_m": 2.8,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 23998884
+    },
+    {
+     "id": "red_mud_stones",
+     "dir": "ground/red_mud_stones",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13926025
+    }
+   ],
+   "n": 12
+  },
+  "leather": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "brown_leather",
+     "dir": "leather/brown_leather",
+     "source": "polyhaven",
+     "tile_m": 0.4000000059604645,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13085042
+    },
+    {
+     "id": "fabric_leather_01",
+     "dir": "leather/fabric_leather_01",
+     "source": "polyhaven",
+     "tile_m": 0.4000000059604645,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12987314
+    },
+    {
+     "id": "fabric_leather_02",
+     "dir": "leather/fabric_leather_02",
+     "source": "polyhaven",
+     "tile_m": 0.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10804903
+    },
+    {
+     "id": "Leather030",
+     "dir": "leather/Leather030",
+     "source": "ambientcg",
+     "tile_m": 0.45,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20780930
+    },
+    {
+     "id": "Leather032",
+     "dir": "leather/Leather032",
+     "source": "ambientcg",
+     "tile_m": 0.45,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17466712
+    },
+    {
+     "id": "Leather034C",
+     "dir": "leather/Leather034C",
+     "source": "ambientcg",
+     "tile_m": 0.3,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18149883
+    },
+    {
+     "id": "Leather037",
+     "dir": "leather/Leather037",
+     "source": "ambientcg",
+     "tile_m": 0.45,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13625439
+    },
+    {
+     "id": "Leather038",
+     "dir": "leather/Leather038",
+     "source": "ambientcg",
+     "tile_m": 0.45,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17546081
+    },
+    {
+     "id": "Leather039",
+     "dir": "leather/Leather039",
+     "source": "ambientcg",
+     "tile_m": 0.45,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20199727
+    },
+    {
+     "id": "leather_red_02",
+     "dir": "leather/leather_red_02",
+     "source": "polyhaven",
+     "tile_m": 0.6000000238418579,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19763080
+    },
+    {
+     "id": "leather_red_03",
+     "dir": "leather/leather_red_03",
+     "source": "polyhaven",
+     "tile_m": 0.30000001192092896,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14956176
+    },
+    {
+     "id": "leather_white",
+     "dir": "leather/leather_white",
+     "source": "polyhaven",
+     "tile_m": 0.30000001192092896,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18168259
+    }
+   ],
+   "n": 12
+  },
+  "metal_plate": {
+   "cls": "metal",
+   "note": "",
+   "refs": [
+    {
+     "id": "DiamondPlate001",
+     "dir": "metal_plate/DiamondPlate001",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16901262
+    },
+    {
+     "id": "DiamondPlate002",
+     "dir": "metal_plate/DiamondPlate002",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17768846
+    },
+    {
+     "id": "DiamondPlate003",
+     "dir": "metal_plate/DiamondPlate003",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18311972
+    },
+    {
+     "id": "DiamondPlate004",
+     "dir": "metal_plate/DiamondPlate004",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19458767
+    },
+    {
+     "id": "DiamondPlate005C",
+     "dir": "metal_plate/DiamondPlate005C",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16600015
+    },
+    {
+     "id": "DiamondPlate006C",
+     "dir": "metal_plate/DiamondPlate006C",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19504077
+    },
+    {
+     "id": "DiamondPlate007D",
+     "dir": "metal_plate/DiamondPlate007D",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18088265
+    },
+    {
+     "id": "DiamondPlate009",
+     "dir": "metal_plate/DiamondPlate009",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 22691150
+    },
+    {
+     "id": "metal_grate_rusty",
+     "dir": "metal_plate/metal_grate_rusty",
+     "source": "polyhaven",
+     "tile_m": 0.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15883687
+    },
+    {
+     "id": "metal_plate",
+     "dir": "metal_plate/metal_plate",
+     "source": "polyhaven",
+     "tile_m": 0.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15093727
+    },
+    {
+     "id": "MetalWalkway013",
+     "dir": "metal_plate/MetalWalkway013",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12693598
+    },
+    {
+     "id": "MetalWalkway014",
+     "dir": "metal_plate/MetalWalkway014",
+     "source": "ambientcg",
+     "tile_m": 0.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19671934
+    }
+   ],
+   "n": 12
+  },
+  "mud_wet": {
+   "cls": "dielectric",
+   "note": "j1-closeout: wet mud / damp soil (Poly Haven Wet Mud + Tire-Tracked Mud, ambientCG wet / muddy ground)",
+   "refs": [
+    {
+     "id": "brown_mud_02",
+     "dir": "mud_wet/brown_mud_02",
+     "source": "polyhaven",
+     "tile_m": 1.299996018409729,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12251168
+    },
+    {
+     "id": "brown_mud_03",
+     "dir": "mud_wet/brown_mud_03",
+     "source": "polyhaven",
+     "tile_m": 1.299996018409729,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10816039
+    },
+    {
+     "id": "brown_mud_rocks_01",
+     "dir": "mud_wet/brown_mud_rocks_01",
+     "source": "polyhaven",
+     "tile_m": 1.299996018409729,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14454620
+    },
+    {
+     "id": "Ground025",
+     "dir": "mud_wet/Ground025",
+     "source": "ambientcg",
+     "tile_m": 2.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20865012
+    },
+    {
+     "id": "Ground050",
+     "dir": "mud_wet/Ground050",
+     "source": "ambientcg",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16231836
+    },
+    {
+     "id": "Ground083",
+     "dir": "mud_wet/Ground083",
+     "source": "ambientcg",
+     "tile_m": 2.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21015440
+    },
+    {
+     "id": "Ground092C",
+     "dir": "mud_wet/Ground092C",
+     "source": "ambientcg",
+     "tile_m": 2.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13552502
+    },
+    {
+     "id": "Ground094C",
+     "dir": "mud_wet/Ground094C",
+     "source": "ambientcg",
+     "tile_m": 2.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9541148
+    },
+    {
+     "id": "Ground095B",
+     "dir": "mud_wet/Ground095B",
+     "source": "ambientcg",
+     "tile_m": 2.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11381078
+    },
+    {
+     "id": "Ground106",
+     "dir": "mud_wet/Ground106",
+     "source": "ambientcg",
+     "tile_m": 2.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 23398556
+    },
+    {
+     "id": "mud_forest",
+     "dir": "mud_wet/mud_forest",
+     "source": "polyhaven",
+     "tile_m": 2.3499999046325684,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17257908
+    },
+    {
+     "id": "muddy_tracks",
+     "dir": "mud_wet/muddy_tracks",
+     "source": "polyhaven",
+     "tile_m": 2.25,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17756956
+    }
+   ],
+   "n": 12
+  },
+  "painted_metal": {
+   "cls": "painted",
+   "note": "",
+   "refs": [
+    {
+     "id": "blue_metal_plate",
+     "dir": "painted_metal/blue_metal_plate",
+     "source": "polyhaven",
+     "tile_m": 2.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 5231268
+    },
+    {
+     "id": "container_side",
+     "dir": "painted_metal/container_side",
+     "source": "polyhaven",
+     "tile_m": 1.940000057220459,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9451120
+    },
+    {
+     "id": "green_metal_rust",
+     "dir": "painted_metal/green_metal_rust",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 5551974
+    },
+    {
+     "id": "painted_metal_shutter",
+     "dir": "painted_metal/painted_metal_shutter",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11267934
+    },
+    {
+     "id": "PaintedMetal001",
+     "dir": "painted_metal/PaintedMetal001",
+     "source": "ambientcg",
+     "tile_m": 1.940000057220459,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18430787
+    },
+    {
+     "id": "PaintedMetal002",
+     "dir": "painted_metal/PaintedMetal002",
+     "source": "ambientcg",
+     "tile_m": 1.940000057220459,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18232904
+    },
+    {
+     "id": "PaintedMetal004",
+     "dir": "painted_metal/PaintedMetal004",
+     "source": "ambientcg",
+     "tile_m": 1.940000057220459,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16467952
+    },
+    {
+     "id": "PaintedMetal006",
+     "dir": "painted_metal/PaintedMetal006",
+     "source": "ambientcg",
+     "tile_m": 1.940000057220459,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24967546
+    },
+    {
+     "id": "PaintedMetal009",
+     "dir": "painted_metal/PaintedMetal009",
+     "source": "ambientcg",
+     "tile_m": 1.940000057220459,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24576334
+    },
+    {
+     "id": "PaintedMetal013",
+     "dir": "painted_metal/PaintedMetal013",
+     "source": "ambientcg",
+     "tile_m": 1.940000057220459,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 26830634
+    },
+    {
+     "id": "PaintedMetal016",
+     "dir": "painted_metal/PaintedMetal016",
+     "source": "ambientcg",
+     "tile_m": 1.940000057220459,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 25705008
+    },
+    {
+     "id": "worn_corrugated_iron",
+     "dir": "painted_metal/worn_corrugated_iron",
+     "source": "polyhaven",
+     "tile_m": 1.7999995946884155,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14635669
+    }
+   ],
+   "n": 12
+  },
+  "plastic": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "Plastic001",
+     "dir": "plastic/Plastic001",
+     "source": "ambientcg",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12338919
+    },
+    {
+     "id": "Plastic002",
+     "dir": "plastic/Plastic002",
+     "source": "ambientcg",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15004205
+    },
+    {
+     "id": "Plastic006",
+     "dir": "plastic/Plastic006",
+     "source": "ambientcg",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10653503
+    },
+    {
+     "id": "Plastic008",
+     "dir": "plastic/Plastic008",
+     "source": "ambientcg",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11811573
+    },
+    {
+     "id": "Plastic010",
+     "dir": "plastic/Plastic010",
+     "source": "ambientcg",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8173944
+    },
+    {
+     "id": "Plastic011",
+     "dir": "plastic/Plastic011",
+     "source": "ambientcg",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9834557
+    },
+    {
+     "id": "Plastic013A",
+     "dir": "plastic/Plastic013A",
+     "source": "ambientcg",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16772747
+    },
+    {
+     "id": "polystyrene",
+     "dir": "plastic/polystyrene",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14487539
+    },
+    {
+     "id": "tc_plastic_008",
+     "dir": "plastic/tc_plastic_008",
+     "source": "matsynth",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8921193
+    },
+    {
+     "id": "tc_plastic_016",
+     "dir": "plastic/tc_plastic_016",
+     "source": "matsynth",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 3710442
+    },
+    {
+     "id": "tc_plastic_017",
+     "dir": "plastic/tc_plastic_017",
+     "source": "matsynth",
+     "tile_m": 1.2427150011062622,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 6894700
+    },
+    {
+     "id": "weathered_pvc_tank",
+     "dir": "plastic/weathered_pvc_tank",
+     "source": "polyhaven",
+     "tile_m": 0.9854300022125244,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9368330
+    }
+   ],
+   "n": 12
+  },
+  "polished_stone": {
+   "cls": "dielectric",
+   "note": "our crystal is procedural sci-fi mineral; nearest scanned class = polished onyx / marble",
+   "refs": [
+    {
+     "id": "marble_cliff_02",
+     "dir": "polished_stone/marble_cliff_02",
+     "source": "polyhaven",
+     "tile_m": 6.8013715744018555,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17540872
+    },
+    {
+     "id": "marble_cliff_03",
+     "dir": "polished_stone/marble_cliff_03",
+     "source": "polyhaven",
+     "tile_m": 5.7483086585998535,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11016432
+    },
+    {
+     "id": "marble_cliff_04",
+     "dir": "polished_stone/marble_cliff_04",
+     "source": "polyhaven",
+     "tile_m": 12.656517028808594,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13973426
+    },
+    {
+     "id": "marble_cliff_05",
+     "dir": "polished_stone/marble_cliff_05",
+     "source": "polyhaven",
+     "tile_m": 20.0020694732666,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12210438
+    },
+    {
+     "id": "marble_cliff_06",
+     "dir": "polished_stone/marble_cliff_06",
+     "source": "polyhaven",
+     "tile_m": 8.140669822692871,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12564790
+    },
+    {
+     "id": "marble_rock_03",
+     "dir": "polished_stone/marble_rock_03",
+     "source": "polyhaven",
+     "tile_m": 1.7984369993209839,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12842206
+    },
+    {
+     "id": "Onyx001",
+     "dir": "polished_stone/Onyx001",
+     "source": "ambientcg",
+     "tile_m": 7.471020698547363,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8125911
+    },
+    {
+     "id": "Onyx006",
+     "dir": "polished_stone/Onyx006",
+     "source": "ambientcg",
+     "tile_m": 7.471020698547363,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9531742
+    },
+    {
+     "id": "Onyx010",
+     "dir": "polished_stone/Onyx010",
+     "source": "ambientcg",
+     "tile_m": 7.471020698547363,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8616973
+    },
+    {
+     "id": "Onyx011",
+     "dir": "polished_stone/Onyx011",
+     "source": "ambientcg",
+     "tile_m": 7.471020698547363,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8856402
+    },
+    {
+     "id": "Onyx013",
+     "dir": "polished_stone/Onyx013",
+     "source": "ambientcg",
+     "tile_m": 7.471020698547363,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9487218
+    },
+    {
+     "id": "Onyx015",
+     "dir": "polished_stone/Onyx015",
+     "source": "ambientcg",
+     "tile_m": 7.471020698547363,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7895582
+    }
+   ],
+   "n": 12
+  },
+  "rock": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "dry_riverbed_rock",
+     "dir": "rock/dry_riverbed_rock",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15443869
+    },
+    {
+     "id": "Rock042L",
+     "dir": "rock/Rock042L",
+     "source": "ambientcg",
+     "tile_m": 2.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18523618
+    },
+    {
+     "id": "Rock043L",
+     "dir": "rock/Rock043L",
+     "source": "ambientcg",
+     "tile_m": 1.8,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20290924
+    },
+    {
+     "id": "Rock044",
+     "dir": "rock/Rock044",
+     "source": "ambientcg",
+     "tile_m": 1.15,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19949911
+    },
+    {
+     "id": "Rock045",
+     "dir": "rock/Rock045",
+     "source": "ambientcg",
+     "tile_m": 2.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21630043
+    },
+    {
+     "id": "Rock046S",
+     "dir": "rock/Rock046S",
+     "source": "ambientcg",
+     "tile_m": 0.9,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 21513560
+    },
+    {
+     "id": "Rock054",
+     "dir": "rock/Rock054",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18436716
+    },
+    {
+     "id": "rock_01",
+     "dir": "rock/rock_01",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12331005
+    },
+    {
+     "id": "rock_05",
+     "dir": "rock/rock_05",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10753233
+    },
+    {
+     "id": "rock_2",
+     "dir": "rock/rock_2",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12529581
+    },
+    {
+     "id": "rock_face_03",
+     "dir": "rock/rock_face_03",
+     "source": "polyhaven",
+     "tile_m": 2.6999995708465576,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15767550
+    },
+    {
+     "id": "worn_rock_natural_01",
+     "dir": "rock/worn_rock_natural_01",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12136104
+    }
+   ],
+   "n": 12
+  },
+  "roofing": {
+   "cls": "dielectric",
+   "note": "our shingles are procedural 3-tab asphalt shingles; no CC0 asphalt-shingle scan exists: reference = roofing tiles + thatch (Poly Haven / ambientCG Roofing Tiles). Use band / roughness checks loosely",
+   "refs": [
+    {
+     "id": "ceramic_roof_01",
+     "dir": "roofing/ceramic_roof_01",
+     "source": "polyhaven",
+     "tile_m": 3.500000238418579,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8091028
+    },
+    {
+     "id": "clay_roof_tiles_02",
+     "dir": "roofing/clay_roof_tiles_02",
+     "source": "polyhaven",
+     "tile_m": 2.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12502477
+    },
+    {
+     "id": "grey_roof_tiles",
+     "dir": "roofing/grey_roof_tiles",
+     "source": "polyhaven",
+     "tile_m": 3.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7299822
+    },
+    {
+     "id": "roof_07",
+     "dir": "roofing/roof_07",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7936901
+    },
+    {
+     "id": "roof_09",
+     "dir": "roofing/roof_09",
+     "source": "polyhaven",
+     "tile_m": 4.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7959294
+    },
+    {
+     "id": "roof_tiles_14",
+     "dir": "roofing/roof_tiles_14",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7123297
+    },
+    {
+     "id": "RoofingTiles006",
+     "dir": "roofing/RoofingTiles006",
+     "source": "ambientcg",
+     "tile_m": 3.2,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15376867
+    },
+    {
+     "id": "RoofingTiles007",
+     "dir": "roofing/RoofingTiles007",
+     "source": "ambientcg",
+     "tile_m": 3.2,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16154304
+    },
+    {
+     "id": "RoofingTiles008",
+     "dir": "roofing/RoofingTiles008",
+     "source": "ambientcg",
+     "tile_m": 3.2,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18470472
+    },
+    {
+     "id": "RoofingTiles012A",
+     "dir": "roofing/RoofingTiles012A",
+     "source": "ambientcg",
+     "tile_m": 2.9,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9102987
+    },
+    {
+     "id": "RoofingTiles013A",
+     "dir": "roofing/RoofingTiles013A",
+     "source": "ambientcg",
+     "tile_m": 2.9,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7927794
+    },
+    {
+     "id": "RoofingTiles014A",
+     "dir": "roofing/RoofingTiles014A",
+     "source": "ambientcg",
+     "tile_m": 2.9,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9943543
+    }
+   ],
+   "n": 12
+  },
+  "rubber": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "dashed_anti_skid_tiles",
+     "dir": "rubber/dashed_anti_skid_tiles",
+     "source": "polyhaven",
+     "tile_m": 1.7999975681304932,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13203021
+    },
+    {
+     "id": "Rubber001",
+     "dir": "rubber/Rubber001",
+     "source": "ambientcg",
+     "tile_m": 0.75,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19638722
+    },
+    {
+     "id": "Rubber002",
+     "dir": "rubber/Rubber002",
+     "source": "ambientcg",
+     "tile_m": 0.75,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20837662
+    },
+    {
+     "id": "Rubber003",
+     "dir": "rubber/Rubber003",
+     "source": "ambientcg",
+     "tile_m": 0.75,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 23120789
+    },
+    {
+     "id": "rubber_tiles",
+     "dir": "rubber/rubber_tiles",
+     "source": "polyhaven",
+     "tile_m": 1.9999996423721313,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10114496
+    },
+    {
+     "id": "rubberized_track",
+     "dir": "rubber/rubberized_track",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18747471
+    },
+    {
+     "id": "running_track",
+     "dir": "rubber/running_track",
+     "source": "polyhaven",
+     "tile_m": 2.419999837875366,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15509613
+    },
+    {
+     "id": "tc_plastic_014",
+     "dir": "rubber/tc_plastic_014",
+     "source": "matsynth",
+     "tile_m": 1.7999975681304932,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24490330
+    },
+    {
+     "id": "tc_plastic_015",
+     "dir": "rubber/tc_plastic_015",
+     "source": "matsynth",
+     "tile_m": 1.7999975681304932,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 24832604
+    },
+    {
+     "id": "tc_plastic_022",
+     "dir": "rubber/tc_plastic_022",
+     "source": "matsynth",
+     "tile_m": 1.7999975681304932,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11915348
+    }
+   ],
+   "n": 10
+  },
+  "rusted_metal": {
+   "cls": "painted",
+   "note": "",
+   "refs": [
+    {
+     "id": "Metal063",
+     "dir": "rusted_metal/Metal063",
+     "source": "ambientcg",
+     "tile_m": 1.9999998211860657,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15542603
+    },
+    {
+     "id": "metal_plate_02",
+     "dir": "rusted_metal/metal_plate_02",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10405162
+    },
+    {
+     "id": "Rust001",
+     "dir": "rusted_metal/Rust001",
+     "source": "ambientcg",
+     "tile_m": 1.9999998211860657,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 3778892
+    },
+    {
+     "id": "Rust003",
+     "dir": "rusted_metal/Rust003",
+     "source": "ambientcg",
+     "tile_m": 1.9999998211860657,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17918365
+    },
+    {
+     "id": "Rust004",
+     "dir": "rusted_metal/Rust004",
+     "source": "ambientcg",
+     "tile_m": 1.9999998211860657,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17937087
+    },
+    {
+     "id": "Rust005",
+     "dir": "rusted_metal/Rust005",
+     "source": "ambientcg",
+     "tile_m": 1.9999998211860657,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20459659
+    },
+    {
+     "id": "Rust006",
+     "dir": "rusted_metal/Rust006",
+     "source": "ambientcg",
+     "tile_m": 1.9999998211860657,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18090460
+    },
+    {
+     "id": "rust_coarse_01",
+     "dir": "rusted_metal/rust_coarse_01",
+     "source": "polyhaven",
+     "tile_m": 2.1999998092651367,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15878771
+    },
+    {
+     "id": "rusty_metal_02",
+     "dir": "rusted_metal/rusty_metal_02",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8145445
+    },
+    {
+     "id": "rusty_metal_03",
+     "dir": "rusted_metal/rusty_metal_03",
+     "source": "polyhaven",
+     "tile_m": 1.3500001430511475,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11621579
+    },
+    {
+     "id": "rusty_metal_04",
+     "dir": "rusted_metal/rusty_metal_04",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 15069060
+    },
+    {
+     "id": "rusty_metal_sheet",
+     "dir": "rusted_metal/rusty_metal_sheet",
+     "source": "polyhaven",
+     "tile_m": 1.9999996423721313,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11628433
+    }
+   ],
+   "n": 12
+  },
+  "tiles": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "floor_tiles_08",
+     "dir": "tiles/floor_tiles_08",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 6962430
+    },
+    {
+     "id": "interior_tiles",
+     "dir": "tiles/interior_tiles",
+     "source": "polyhaven",
+     "tile_m": 1.8999998569488525,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10240181
+    },
+    {
+     "id": "long_white_tiles",
+     "dir": "tiles/long_white_tiles",
+     "source": "polyhaven",
+     "tile_m": 1.2699999809265137,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10855961
+    },
+    {
+     "id": "rounded_square_tiled_wall",
+     "dir": "tiles/rounded_square_tiled_wall",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13992508
+    },
+    {
+     "id": "tiled_floor_001",
+     "dir": "tiles/tiled_floor_001",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 7704252
+    },
+    {
+     "id": "Tiles027",
+     "dir": "tiles/Tiles027",
+     "source": "ambientcg",
+     "tile_m": 1.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19858034
+    },
+    {
+     "id": "Tiles028",
+     "dir": "tiles/Tiles028",
+     "source": "ambientcg",
+     "tile_m": 1.3,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20093022
+    },
+    {
+     "id": "Tiles038",
+     "dir": "tiles/Tiles038",
+     "source": "ambientcg",
+     "tile_m": 1.1,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9817308
+    },
+    {
+     "id": "Tiles073",
+     "dir": "tiles/Tiles073",
+     "source": "ambientcg",
+     "tile_m": 0.75,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14536629
+    },
+    {
+     "id": "Tiles130",
+     "dir": "tiles/Tiles130",
+     "source": "ambientcg",
+     "tile_m": 2.3,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8494081
+    },
+    {
+     "id": "Tiles131",
+     "dir": "tiles/Tiles131",
+     "source": "ambientcg",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 22063950
+    },
+    {
+     "id": "worn_tile_floor",
+     "dir": "tiles/worn_tile_floor",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14330547
+    }
+   ],
+   "n": 12
+  },
+  "wood_painted": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "black_painted_planks",
+     "dir": "wood_painted/black_painted_planks",
+     "source": "polyhaven",
+     "tile_m": 1.5999999046325684,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10811136
+    },
+    {
+     "id": "blue_painted_planks",
+     "dir": "wood_painted/blue_painted_planks",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9270915
+    },
+    {
+     "id": "brown_planks_05",
+     "dir": "wood_painted/brown_planks_05",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8321821
+    },
+    {
+     "id": "green_rough_planks",
+     "dir": "wood_painted/green_rough_planks",
+     "source": "polyhaven",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9073461
+    },
+    {
+     "id": "PaintedWood001",
+     "dir": "wood_painted/PaintedWood001",
+     "source": "ambientcg",
+     "tile_m": 1.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20229615
+    },
+    {
+     "id": "PaintedWood003",
+     "dir": "wood_painted/PaintedWood003",
+     "source": "ambientcg",
+     "tile_m": 1.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19450225
+    },
+    {
+     "id": "PaintedWood005",
+     "dir": "wood_painted/PaintedWood005",
+     "source": "ambientcg",
+     "tile_m": 1.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 16847782
+    },
+    {
+     "id": "PaintedWood007C",
+     "dir": "wood_painted/PaintedWood007C",
+     "source": "ambientcg",
+     "tile_m": 1.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18579479
+    },
+    {
+     "id": "PaintedWood008C",
+     "dir": "wood_painted/PaintedWood008C",
+     "source": "ambientcg",
+     "tile_m": 1.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18642532
+    },
+    {
+     "id": "PaintedWood009C",
+     "dir": "wood_painted/PaintedWood009C",
+     "source": "ambientcg",
+     "tile_m": 1.25,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18642622
+    },
+    {
+     "id": "weathered_brown_planks",
+     "dir": "wood_painted/weathered_brown_planks",
+     "source": "polyhaven",
+     "tile_m": 1.7999999523162842,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 5412447
+    },
+    {
+     "id": "wood_peeling_paint_weathered",
+     "dir": "wood_painted/wood_peeling_paint_weathered",
+     "source": "polyhaven",
+     "tile_m": 0.7619999647140503,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11376597
+    }
+   ],
+   "n": 12
+  },
+  "wood_planks": {
+   "cls": "dielectric",
+   "note": "",
+   "refs": [
+    {
+     "id": "brown_planks_03",
+     "dir": "wood_planks/brown_planks_03",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9159731
+    },
+    {
+     "id": "japanese_cedar_planks",
+     "dir": "wood_planks/japanese_cedar_planks",
+     "source": "polyhaven",
+     "tile_m": 1.130000114440918,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14683320
+    },
+    {
+     "id": "Planks007",
+     "dir": "wood_planks/Planks007",
+     "source": "ambientcg",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 17445953
+    },
+    {
+     "id": "Planks022",
+     "dir": "wood_planks/Planks022",
+     "source": "ambientcg",
+     "tile_m": 1.1,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18375633
+    },
+    {
+     "id": "Planks029S",
+     "dir": "wood_planks/Planks029S",
+     "source": "ambientcg",
+     "tile_m": 2.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19762609
+    },
+    {
+     "id": "Planks032",
+     "dir": "wood_planks/Planks032",
+     "source": "ambientcg",
+     "tile_m": 1.5,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 20182308
+    },
+    {
+     "id": "Planks038",
+     "dir": "wood_planks/Planks038",
+     "source": "ambientcg",
+     "tile_m": 1.1,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9349152
+    },
+    {
+     "id": "Planks039",
+     "dir": "wood_planks/Planks039",
+     "source": "ambientcg",
+     "tile_m": 1.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8125561
+    },
+    {
+     "id": "rough_pine_door",
+     "dir": "wood_planks/rough_pine_door",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8617172
+    },
+    {
+     "id": "rough_wood",
+     "dir": "wood_planks/rough_wood",
+     "source": "polyhaven",
+     "tile_m": 0.5,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 8917900
+    },
+    {
+     "id": "wood_planks_dirt",
+     "dir": "wood_planks/wood_planks_dirt",
+     "source": "polyhaven",
+     "tile_m": 2.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 11810241
+    },
+    {
+     "id": "wood_shutter",
+     "dir": "wood_planks/wood_shutter",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 10253797
+    }
+   ],
+   "n": 12
+  },
+  "wood_siding": {
+   "cls": "dielectric",
+   "note": "j1-closeout: lap / clapboard / board siding (ambientCG Wood Siding + Poly Haven Clapboard & Siding + painted plank walls), not loose painted planks",
+   "refs": [
+    {
+     "id": "brown_planks_04",
+     "dir": "wood_siding/brown_planks_04",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 3637000
+    },
+    {
+     "id": "brown_planks_07",
+     "dir": "wood_siding/brown_planks_07",
+     "source": "polyhaven",
+     "tile_m": 1.0,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 6708898
+    },
+    {
+     "id": "weathered_plank_siding",
+     "dir": "wood_siding/weathered_plank_siding",
+     "source": "polyhaven",
+     "tile_m": 1.5700000524520874,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 9578892
+    },
+    {
+     "id": "WoodSiding001",
+     "dir": "wood_siding/WoodSiding001",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 14533792
+    },
+    {
+     "id": "WoodSiding005",
+     "dir": "wood_siding/WoodSiding005",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12831750
+    },
+    {
+     "id": "WoodSiding006",
+     "dir": "wood_siding/WoodSiding006",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 12791676
+    },
+    {
+     "id": "WoodSiding007",
+     "dir": "wood_siding/WoodSiding007",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13363692
+    },
+    {
+     "id": "WoodSiding008",
+     "dir": "wood_siding/WoodSiding008",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": true,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "metallic",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13181460
+    },
+    {
+     "id": "WoodSiding010",
+     "dir": "wood_siding/WoodSiding010",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19352856
+    },
+    {
+     "id": "WoodSiding011",
+     "dir": "wood_siding/WoodSiding011",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "height",
+      "normal"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 13650150
+    },
+    {
+     "id": "WoodSiding012",
+     "dir": "wood_siding/WoodSiding012",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 19705103
+    },
+    {
+     "id": "WoodSiding013",
+     "dir": "wood_siding/WoodSiding013",
+     "source": "ambientcg",
+     "tile_m": 1.4,
+     "tile_m_estimated": false,
+     "maps": [
+      "albedo",
+      "ao",
+      "height",
+      "normal",
+      "roughness"
+     ],
+     "normal_convention": "opengl",
+     "bytes": 18473474
+    }
+   ],
+   "n": 12
+  }
+ },
+ "excluded_library_ids": [
+  "Asphalt026A",
+  "Asphalt031",
+  "Bark002",
+  "Bark002",
+  "Bricks097",
+  "Cardboard003",
+  "Concrete034",
+  "CorrugatedSteel005",
+  "DiamondPlate008C",
+  "Fabric048",
+  "Gravel043",
+  "Ground013",
+  "Ground110",
+  "Leather033A",
+  "Metal055A",
+  "Metal064",
+  "PaintedMetal012",
+  "PaintedMetal012",
+  "PaintedMetal012",
+  "Planks037A",
+  "Plastic004",
+  "Rock030",
+  "Rock035",
+  "Rubber004",
+  "Rust009",
+  "ScatteredLeaves004",
+  "Tiles040",
+  "WoodSiding009",
+  "WoodSiding009"
+ ],
+ "total_bytes": 4869236955
+}

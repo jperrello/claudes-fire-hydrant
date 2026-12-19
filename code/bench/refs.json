@@ -1,0 +1,37 @@
+{
+ "_doc": "C21 bench: pilot assets and their professional CC0 references. Raw downloads go to assetgen/reference/<key>/raw/<id>/ (git-ignored) via `python assetgen/bench/fetch_refs.py`. Per ref: `keep` = regex (re.search on the object name, .NNN suffix stripped) of objects to keep (others hidden, e.g. the clean twin of a clean/worn pair), `yaw_deg` = optional turn about Z so the ref shows its front to the 3/4 camera like ours (front = -Y), `real_size_m` = the real-world height the ref is scaled to (null = as authored, Poly Haven models are authored in metres at real size), `focus` = optional world-space point (metres, Blender Z up, after scaling and grounding) for the ~0.5 m detail crop (null = auto: the most textured area).",
+ "assets": {
+  "hydrant": {
+   "glb": "godot/assets/gen/props/hydrant.glb",
+   "focus": null,
+   "refs": [
+    {"id": "fire_hydrant", "source": "polyhaven", "res": "4k", "keep": "_aged$", "real_size_m": null, "focus": null,
+     "why": "red street fire hydrant, chipped paint, rusted caps and chain: same object, same condition"}
+   ]
+  },
+  "ammo_crate_stack": {
+   "glb": "godot/assets/gen/props/ammo_crate_stack.glb",
+   "focus": null,
+   "refs": [
+    {"id": "wooden_military_crate", "source": "polyhaven", "res": "4k", "keep": null, "real_size_m": null, "focus": null,
+     "why": "green wooden military crate, metal straps and latches, stencils, weathered paint: same build as ours"},
+    {"id": "old_military_crate", "source": "polyhaven", "res": "4k", "keep": "_a$", "real_size_m": null, "focus": null,
+     "why": "old green military crate, worn wood, chipped paint, latches, stencils (closed variant only)"},
+    {"id": "ammo_box", "source": "polyhaven", "res": "4k", "keep": null, "real_size_m": null, "focus": null,
+     "why": "metal ammo can, olive drab, stencils, rust, dents: tests the painted-steel read of our latches / small crates"}
+   ]
+  },
+  "containment_tank": {
+   "glb": "godot/assets/gen/ugprops/containment_tank.glb",
+   "focus": null,
+   "refs": [
+    {"id": "chemistry_set", "source": "polyhaven", "res": "4k", "keep": "(beaker_large|clamp|clamp_stand)$", "real_size_m": null, "focus": null,
+     "why": "no CC0 sci-fi containment tank exists; closest test of glass + metal: the large beaker in its clamp stand (the set ships laid out flat, so only those three parts are kept)"},
+    {"id": "Lantern_01", "source": "polyhaven", "res": "4k", "keep": null, "real_size_m": null, "focus": null,
+     "why": "glass cylinder held in a metal cage with top / bottom caps: the tank's construction at small scale"},
+    {"id": "propane_tank", "source": "polyhaven", "res": "4k", "keep": null, "real_size_m": null, "focus": null,
+     "why": "weathered painted metal cylinder, chipped paint, dents, brass valve: the tank's painted base / cap read"}
+   ]
+  }
+ }
+}

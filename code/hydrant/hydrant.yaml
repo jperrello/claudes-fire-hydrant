@@ -1,0 +1,21 @@
+# C15 part spec (blockout) for hydrant (M-HP hero prop): US dry-barrel fire hydrant, 0.78 m (operating nut top).
+# Real-world refs: Mueller / AVK style, barrel OD ~0.20 m, ground flange ~0.30 m, bonnet flange ~0.28 m,
+# 4.5" pumper nozzle (cap ~0.15 m) to -Y, two 2.5" hose nozzles (caps ~0.10 m) to +-X. Chains are detail (not scored).
+asset: hydrant
+family: civil
+glb: godot/assets/gen/props/hydrant.glb
+builder: assetgen/src/props/street.py
+size: [0.35, 0.36, 0.78]
+tri_budget: 6400
+front: -Y
+# The casting leans ~1.4 deg (builder: rot(x=1.1, y=-0.8) about the ground contact): upper part boxes are shifted
+# by that lean (x -z sin 0.8, y -z sin 1.1). Hose_L mirrors Hose_R in x (lean offset ~0.006 m, within tolerance).
+parts:
+  Flange:  {parent: null, bbox: {x: [-0.150, 0.150], y: [-0.150, 0.150], z: [0.000, 0.045]}, prim: cyl, axis: z}
+  Barrel:  {parent: Flange, bbox: {x: [-0.112, 0.112], y: [-0.112, 0.112], z: [0.045, 0.555]}, prim: cyl, axis: z}
+  Collar:  {parent: Barrel, bbox: {x: [-0.148, 0.132], y: [-0.151, 0.129], z: [0.555, 0.595]}, prim: cyl, axis: z}
+  Bonnet:  {parent: Collar, bbox: {x: [-0.129, 0.111], y: [-0.133, 0.107], z: [0.595, 0.725]}, prim: cyl, axis: z}
+  Nut:     {parent: Bonnet, bbox: {x: [-0.041, 0.019], y: [-0.044, 0.016], z: [0.725, 0.780]}, prim: cyl, axis: z}
+  Pumper:  {parent: Barrel, bbox: {x: [-0.081, 0.069], y: [-0.216, -0.108], z: [0.365, 0.515]}, prim: cyl, axis: y}
+  Hose_R:  {parent: Barrel, bbox: {x: [0.094, 0.170], y: [-0.059, 0.041], z: [0.410, 0.510]}, prim: cyl, axis: x}
+  Hose_L:  {mirror_of: Hose_R}

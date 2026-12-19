@@ -1,0 +1,353 @@
+{
+ "base": "fire_hydrant",
+ "kind": "ref",
+ "source": "assetgen/reference/hydrant/raw/fire_hydrant/fire_hydrant_4k.gltf",
+ "bench_hash": "603724a208f3e440399886ab445e443345dcfb75",
+ "settings": {
+  "engine": "BLENDER_EEVEE",
+  "raytracing": false,
+  "samples": 64,
+  "normal_samples": 16,
+  "shadow_rays": 2,
+  "shadow_steps": 6,
+  "view_transform": "AgX",
+  "ambient": 0.42,
+  "key_energy": 3.0,
+  "key_angle_deg": 3.0,
+  "key_off_deg": 65.0,
+  "ground": 0.2,
+  "res": 1024,
+  "whole_az": 35.0,
+  "whole_el": 24.0,
+  "far_m": 20.0,
+  "far_eye_m": 1.7,
+  "far_vfov": 62.0,
+  "crop_res": 512,
+  "crop_m_small": 0.25,
+  "crop_small_below_m": 1.5,
+  "crop_views": {
+   "front": [
+    0.0,
+    0.0
+   ],
+   "back": [
+    180.0,
+    0.0
+   ],
+   "left": [
+    -90.0,
+    0.0
+   ],
+   "right": [
+    90.0,
+    0.0
+   ],
+   "top34": [
+    35.0,
+    55.0
+   ],
+   "low34": [
+    215.0,
+    8.0
+   ]
+  },
+  "crop_stride": 0.5,
+  "min_cover": 0.4,
+  "cover_rays": 16,
+  "swatch_res": 1024,
+  "swatch_rake_deg": 60.0,
+  "ladder_version": 2,
+  "knobs": {
+   "albedo": [
+    1,
+    1.189,
+    1.414,
+    2,
+    2.828,
+    4,
+    5.657,
+    8,
+    16,
+    32,
+    64
+   ],
+   "detail": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ],
+   "normal": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ],
+   "rough": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ],
+   "edge": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ],
+   "wear": [
+    1,
+    0.75,
+    0.5,
+    0.25,
+    0
+   ]
+  },
+  "albedo_max_div": 64,
+  "detail_lowpass_div": 64,
+  "rungs": 11,
+  "rung_t": [
+   0.0,
+   0.299,
+   0.375,
+   0.454,
+   0.53,
+   0.599,
+   0.66,
+   0.723,
+   0.788,
+   0.872,
+   1.0
+  ],
+  "seed": 0
+ },
+ "blender": "Blender 5.1.2",
+ "inputs": {
+  "ref_sha1": "f3e9d2fc0ca8a2cee08a11d9174dabf89e3b0487",
+  "keep": "_aged$"
+ },
+ "knobs": [
+  "albedo",
+  "detail",
+  "normal",
+  "rough",
+  "edge"
+ ],
+ "crop_m": 0.25,
+ "m_per_px": 0.00048828125,
+ "size_m": [
+  0.2746,
+  0.3177,
+  0.7995
+ ],
+ "rungs": {
+  "L0": {
+   "albedo": 64.0,
+   "detail": 0.0,
+   "normal": 0.0,
+   "rough": 0.0,
+   "edge": 0.0
+  },
+  "L1": {
+   "albedo": 18.4558,
+   "detail": 0.299,
+   "normal": 0.299,
+   "rough": 0.299,
+   "edge": 0.299
+  },
+  "L2": {
+   "albedo": 13.4543,
+   "detail": 0.375,
+   "normal": 0.375,
+   "rough": 0.375,
+   "edge": 0.375
+  },
+  "L3": {
+   "albedo": 9.6867,
+   "detail": 0.454,
+   "normal": 0.454,
+   "rough": 0.454,
+   "edge": 0.454
+  },
+  "L4": {
+   "albedo": 7.0616,
+   "detail": 0.53,
+   "normal": 0.53,
+   "rough": 0.53,
+   "edge": 0.53
+  },
+  "L5": {
+   "albedo": 5.3,
+   "detail": 0.599,
+   "normal": 0.599,
+   "rough": 0.599,
+   "edge": 0.599
+  },
+  "L6": {
+   "albedo": 4.1125,
+   "detail": 0.66,
+   "normal": 0.66,
+   "rough": 0.66,
+   "edge": 0.66
+  },
+  "L7": {
+   "albedo": 3.1645,
+   "detail": 0.723,
+   "normal": 0.723,
+   "rough": 0.723,
+   "edge": 0.723
+  },
+  "L8": {
+   "albedo": 2.415,
+   "detail": 0.788,
+   "normal": 0.788,
+   "rough": 0.788,
+   "edge": 0.788
+  },
+  "L9": {
+   "albedo": 1.7029,
+   "detail": 0.872,
+   "normal": 0.872,
+   "rough": 0.872,
+   "edge": 0.872
+  },
+  "L10": {
+   "albedo": 1.0,
+   "detail": 1.0,
+   "normal": 1.0,
+   "rough": 1.0,
+   "edge": 1.0
+  },
+  "knob_albedo_1.189": {
+   "albedo": 1.189
+  },
+  "knob_albedo_1.414": {
+   "albedo": 1.414
+  },
+  "knob_albedo_2": {
+   "albedo": 2
+  },
+  "knob_albedo_2.828": {
+   "albedo": 2.828
+  },
+  "knob_albedo_4": {
+   "albedo": 4
+  },
+  "knob_albedo_5.657": {
+   "albedo": 5.657
+  },
+  "knob_albedo_8": {
+   "albedo": 8
+  },
+  "knob_albedo_16": {
+   "albedo": 16
+  },
+  "knob_albedo_32": {
+   "albedo": 32
+  },
+  "knob_albedo_64": {
+   "albedo": 64
+  },
+  "knob_detail_0.75": {
+   "detail": 0.75
+  },
+  "knob_detail_0.5": {
+   "detail": 0.5
+  },
+  "knob_detail_0.25": {
+   "detail": 0.25
+  },
+  "knob_detail_0": {
+   "detail": 0
+  },
+  "knob_normal_0.75": {
+   "normal": 0.75
+  },
+  "knob_normal_0.5": {
+   "normal": 0.5
+  },
+  "knob_normal_0.25": {
+   "normal": 0.25
+  },
+  "knob_normal_0": {
+   "normal": 0
+  },
+  "knob_rough_0.75": {
+   "rough": 0.75
+  },
+  "knob_rough_0.5": {
+   "rough": 0.5
+  },
+  "knob_rough_0.25": {
+   "rough": 0.25
+  },
+  "knob_rough_0": {
+   "rough": 0
+  },
+  "knob_edge_0.75": {
+   "edge": 0.75
+  },
+  "knob_edge_0.5": {
+   "edge": 0.5
+  },
+  "knob_edge_0.25": {
+   "edge": 0.25
+  },
+  "knob_edge_0": {
+   "edge": 0
+  }
+ },
+ "copies": {
+  "knob_albedo_1": "L10",
+  "knob_detail_1": "L10",
+  "knob_normal_1": "L10",
+  "knob_rough_1": "L10",
+  "knob_edge_1": "L10"
+ },
+ "seconds_per_config": {
+  "L0": 16.5,
+  "L1": 16.7,
+  "L2": 16.6,
+  "L3": 15.0,
+  "L4": 15.3,
+  "L5": 15.3,
+  "L6": 14.7,
+  "L7": 15.5,
+  "L8": 15.4,
+  "L9": 15.0,
+  "L10": 13.9,
+  "knob_albedo_1.189": 14.1,
+  "knob_albedo_1.414": 14.1,
+  "knob_albedo_2": 14.0,
+  "knob_albedo_2.828": 13.8,
+  "knob_albedo_4": 14.8,
+  "knob_albedo_5.657": 14.6,
+  "knob_albedo_8": 14.8,
+  "knob_albedo_16": 15.0,
+  "knob_albedo_32": 14.8,
+  "knob_albedo_64": 14.9,
+  "knob_detail_0.75": 15.6,
+  "knob_detail_0.5": 16.0,
+  "knob_detail_0.25": 15.5,
+  "knob_detail_0": 15.2,
+  "knob_normal_0.75": 15.2,
+  "knob_normal_0.5": 15.2,
+  "knob_normal_0.25": 15.4,
+  "knob_normal_0": 15.4,
+  "knob_rough_0.75": 16.0,
+  "knob_rough_0.5": 16.0,
+  "knob_rough_0.25": 16.4,
+  "knob_rough_0": 16.1,
+  "knob_edge_0.75": 14.3,
+  "knob_edge_0.5": 14.4,
+  "knob_edge_0.25": 14.4,
+  "knob_edge_0": 11.5
+ },
+ "seconds_last_run": 278.3,
+ "time": "2026-12-18 13:46:34",
+ "rung_rule": "ladder v2: L<k>: every knob at t = settings.rung_t[k] (albedo divisor 64^(1-t), detail / normal / rough / edge / wear = t); L10 = original"
+}
