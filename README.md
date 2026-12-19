@@ -9,16 +9,6 @@ This repository is a complete record of how one game asset, a worn US dry-barrel
 - **Agents:** the work was done by a swarm of AI agents (Claude Code) with one orchestrator. Every conversation
   is included.
 
-It is a snapshot taken from a larger game project (game2, a Godot 4.6 game whose assets are all code). Everything
-here is about the hydrant only.
-
-| | |
-|---|---|
-| Final verdict | **9.9 / 10** on the C23 judge (round 4): pairwise position 10.00 (at or above the professional reference in every framing, both display orders), J1 measurements 0 FAIL / 8 WARN |
-| Asset | `asset/hydrant.glb`, 0.78 m tall, 6,388 / 6,400 triangles, 4 library surfaces + a lettering atlas, a 1024 px baked wear-mask texture |
-| Reference | Poly Haven [fire_hydrant](https://polyhaven.com/a/fire_hydrant) by Gonçalo Felício, CC0 1.0 (not redistributed here) |
-| Engine | Blender 5.1 (build), Godot 4.6.3 (game), Python 3.13 + numpy / scipy / torch-CPU (judge) |
-
 ## 1. Build the shape from code, coarse to fine
 
 The builder is `code/hydrant/street.py`, section `# ---- hydrant` (lines 75-363): `build_hydrant()` and its
